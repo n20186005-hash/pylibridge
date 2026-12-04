@@ -1,0 +1,42 @@
+{
+  "porta-panagia": {
+    "source": "https://www.elameteoratrikala.com/en/pyli/see-and-do/byzantine-church-of-porta-panagia",
+    "image": "/nearby/porta-panagia.jpg",
+    "credit": "pdionysso"
+  },
+  "dousiko-monastery": {
+    "source": "https://www.elameteoratrikala.com/en/pyli/see-and-do/monastery-of-agios-vissarionas",
+    "image": "/nearby/dousiko-monastery.jpg",
+    "credit": "ΜΕΝΕΛΑΟΣ ΠΑΠΑΔΗΜΗΤΡΙΟΥ"
+  },
+  "palaiokarya-bridge": {
+    "source": "https://www.elameteoratrikala.com/en/pyli/see-and-do/old-stone-bridge-of-paleokarya",
+    "image": "/nearby/palaiokarya-bridge.jpg",
+    "credit": "jenny_kann"
+  },
+  "pertouli": {
+    "source": "https://www.elameteoratrikala.com/en/elati-pertouli/see-and-do/pertouli-in-the-winter",
+    "image": "/nearby/pertouli.jpg",
+    "credit": "elameteoratrikala"
+  },
+  "elati": {
+    "source": "https://www.elameteoratrikala.com/en/elati-pertouli/see-and-do/eati-in-the-winter",
+    "image": "/nearby/elati.jpg",
+    "credit": "d.tzankatian"
+  },
+  "neraidochori": {
+    "source": "https://www.elameteoratrikala.com/en/elati-pertouli/see-and-do/neraidochori-in-the-winter",
+    "image": "/nearby/neraidochori.jpg",
+    "credit": "geo_batz"
+  },
+  "pertouli-meadows": {
+    "source": "https://www.travel.gr/experiences/elati-pertoyli-long-weekend-ston-anotheyto-orein/",
+    "image": "/nearby/pertouli-meadows.jpg",
+    "credit": "Travel.gr"
+  },
+  "ropoto": {
+    "source": "https://www.euronews.rs/putovanja/novosti/216567/u-grckoj-postoji-crkva-nakrivljenija-od-tornja-u-pizi/vest",
+    "image": "/nearby/ropoto.jpg",
+    "credit": "Euronews Serbia / Profimedia"
+  }
+}

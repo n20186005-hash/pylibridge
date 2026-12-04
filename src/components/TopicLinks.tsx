@@ -1,4 +1,5 @@
 import { TOPICS, CATEGORY_LABELS } from '@/data/topics';
+import { NEARBY_TOPICS } from '@/data/nearby';
 import type { TopicCategory } from '@/data/types';
 
 const ORDER: TopicCategory[] = ['transport', 'nearby', 'food', 'routes', 'history'];
@@ -25,7 +26,7 @@ export default function TopicLinks({ locale }: { locale: string }) {
 
       <div className="space-y-8">
         {ORDER.map((cat) => {
-          const items = TOPICS.filter((tp) => tp.category === cat);
+          const items = TOPICS.filter((tp) => tp.category === cat && !NEARBY_TOPICS.includes(tp));
           if (items.length === 0) return null;
           const label = CATEGORY_LABELS[cat][t];
           return (
