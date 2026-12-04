@@ -46,6 +46,30 @@ const authorities = {
       zh: '院内接待时段由本修道院安排，古迹保护由希腊文化部的地方古物机构负责。',
     },
   },
+  porta: {
+    url: 'https://api.et.gr/apiFEK/2/2026/6405/pdf#page=25',
+    role: {
+      en: 'The Ephorate of Antiquities of Trikala protects the church, and Dousiko Monastery arranges visits inside.',
+      el: 'Η Εφορεία Αρχαιοτήτων Τρικάλων προστατεύει τον ναό και η Μονή Δουσίκου οργανώνει την επίσκεψη στο εσωτερικό.',
+      zh: '特里卡拉古物局负责教堂古迹保护，室内参观由杜西科修道院安排。',
+    },
+  },
+  dousiko: {
+    url: 'https://www.meteorapyligeopark.gr/en/item/monastery-of-dousiko-pyli/',
+    role: {
+      en: 'The Dousiko monastic community arranges services and visitor access.',
+      el: 'Η αδελφότητα της Μονής Δουσίκου οργανώνει τις ακολουθίες και την πρόσβαση των επισκεπτών.',
+      zh: '礼拜与访客接待由杜西科修道院管理。',
+    },
+  },
+  university: {
+    url: 'https://www.auth.gr/press/anakoinosi-apth-schetika-me-ti-leitoyrg/',
+    role: {
+      en: 'Aristotle University of Thessaloniki manages the Pertouli University Forest. The ski centre publishes its own operating notices.',
+      el: 'Το Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης διαχειρίζεται το Πανεπιστημιακό Δάσος Περτουλίου. Το χιονοδρομικό έχει δικές του ανακοινώσεις.',
+      zh: '佩尔图利大学林区由塞萨洛尼基亚里士多德大学管理，滑雪中心另行发布运营公告。',
+    },
+  },
   goura: {
     url: 'https://www.elameteoratrikala.com/en/pyli/see-and-do/holy-monastery-of-gouras',
     role: {
@@ -121,6 +145,15 @@ const authorities = {
 } satisfies Record<string, Authority>;
 
 const group: Record<string, keyof typeof authorities> = {
+  'porta-panagia': 'porta',
+  'dousiko-monastery': 'dousiko',
+  'palaiokarya-bridge': 'pyli',
+  elati: 'pyli',
+  pertouli: 'pyli',
+  'pertouli-meadows': 'university',
+  neraidochori: 'pyli',
+  ropoto: 'pyli',
+  'koziakas-hiking': 'pyli',
   'suspension-footbridge': 'pyli',
   'goura-monastery': 'goura',
   'pyli-folk-museum': 'folk',

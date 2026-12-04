@@ -117,12 +117,12 @@ export const PART2: Topic[] = [
       intro: '波尔塔帕纳吉亚（圣母大门）是 13 世纪的拜占庭遗迹，位于皮利镇以西约 2 公里，可与石桥轻松同游。',
       sections: [
         { id: 'history', title: '历史', body: '建于 1283 年左右，其名字意为“圣母大门”，保存有拜占庭与早期基督教元素，是当地重要纪念物。' },
-        { id: 'visit', title: '参观', body: '从皮利沿路向西约 2 公里，免费开放，建议早到并尊重这是礼拜场所。' },
+        { id: 'visit', title: '参观', body: '从皮利镇过悬索人行桥，沿北岸到教堂。室内参观由杜西科修道院安排，礼拜时保持安静。' },
         { id: 'practical', title: '实用', body: '停车在路边；与石桥、皮利镇午餐可组成半日游。' },
       ],
       faq: [
         { q: '有多老？', a: '约建于 1283 年，属 13 世纪拜占庭建筑。' },
-        { q: '免费吗？', a: '免费开放，请尊重场所。' },
+        { q: '教堂内部如何参观？', a: '先向杜西科修道院预约，河岸公共路段可直接到达。' },
         { q: '离桥近吗？', a: '约 2 公里，同一趟行程即可顺道参观。' },
         { q: '怎么去？', a: '从皮利镇沿路向西约 2 公里，路边可停车。' },
       ],
@@ -137,12 +137,12 @@ export const PART2: Topic[] = [
       sections: [
         { id: 'history', title: 'Ιστορία', body: 'Χτίστηκε τον 13ο αιώνα πάνω σε παλαιότερα ερείπια και αποτελεί ένα από τα σημαντικά βυζαντινά μνημεία της Θεσσαλίας. Ο ναός είναι αφιερωμένος στην Παναγία και διατηρεί μεσοβυζαντινά στοιχεία.' },
         { id: 'visit', title: 'Τι θα δείτε', body: 'Ο επισκέπτης βλέπει τον κυρίως ναό, το τέμπλο και τα ίχνη τοιχογραφιών. Ο περιβάλλων χώρος προσφέρει ησυχία και θέα προς τον Πορταϊκό.' },
-        { id: 'practical', title: 'Πρακτικές πληροφορίες', body: 'Ο χώρος είναι εύκολα προσβάσιμος με αυτοκίνητο από το γεφύρι. Οι ώρες λειτουργίας και επίσκεψης ενδέχεται να αλλάζουν — επιβεβαιώστε τοπικά πριν την επίσκεψη.' },
+        { id: 'practical', title: 'Πρακτικές πληροφορίες', body: 'Από το γεφύρι ο ναός προσεγγίζεται με αυτοκίνητο. Κανονίστε την επίσκεψη στο εσωτερικό με τη Μονή Δουσίκου.' },
       ],
       faq: [
         { q: 'Πόσο απέχει από το γεφύρι;', a: 'Περίπου 2 χλμ., σύντομη διαδρομή με αυτοκίνητο.' },
         { q: 'Είναι ανοιχτή στο κοινό;', a: 'Ο ναός είναι θρησκευτικός χώρος · τηρείτε τον κώδικα ενδυμασίας και σεβαστείτε τις ώρες λειτουργίας.' },
-        { q: 'Υπάρχει εισιτήριο;', a: 'Συνήθως δεν υπάρχει ξεναγός χρέωση, αλλά επιβεβαιώστε τυχόν ωράριο επισκέψιμου τοπικά.' },
+        { q: 'Υπάρχει εισιτήριο;', a: 'Η παραποτάμια πρόσβαση είναι δημόσια. Για την επίσκεψη στο εσωτερικό συνεννοηθείτε με τη Μονή Δουσίκου.' },
         { q: 'Αξίζει μαζί με το γεφύρι;', a: 'Ναι, ο συνδυασμός γέφυρας και βυζαντινής εκκλησίας είναι συμπληρωματικός.' },
       ],
     },
@@ -153,12 +153,12 @@ export const PART2: Topic[] = [
       sections: [
         { id: 'history', title: 'History', body: 'Built in the 13th century on earlier ruins, it is one of Thessaly’s significant Byzantine monuments, dedicated to the Virgin and retaining Middle Byzantine features.' },
         { id: 'visit', title: 'What you will see', body: 'Visitors see the main nave, the templon and traces of frescoes. The grounds are quiet with views toward the Portaikos.' },
-        { id: 'practical', title: 'Practical information', body: 'The site is easily reached by car from the bridge. Opening and visiting hours may vary — confirm locally before you go.' },
+        { id: 'practical', title: 'Practical information', body: 'The church is reached by car from the stone bridge. Arrange entry with Dousiko Monastery before visiting the nave.' },
       ],
       faq: [
         { q: 'How far from the bridge?', a: 'About 2 km, a short drive.' },
         { q: 'Is it open to the public?', a: 'It is a place of worship — dress modestly and respect service hours.' },
-        { q: 'Is there an entrance fee?', a: 'Usually no charged guiding, but confirm any visiting hours locally.' },
+        { q: 'Is there an entrance fee?', a: 'The riverside approach is public. Ask Dousiko Monastery about the arrangements for going inside.' },
         { q: 'Worth combining with the bridge?', a: 'Yes, the bridge and Byzantine church complement each other.' },
       ],
     },
@@ -171,13 +171,13 @@ export const PART2: Topic[] = [
       intro: '杜西科修道院（圣维萨里翁创办）位于皮利镇上方，是这一带重要的宗教与文化纪念物。',
       sections: [
         { id: 'history', title: '历史', body: '由圣维萨里翁相关传统联系，其创立文书于 1536 年获确认，是当地精神生活的中心。' },
-        { id: 'access', title: '如何到达', body: '从皮利镇沿山路向上约数公里，自驾或出租可达，具体路况请确认。' },
+        { id: 'access', title: '如何到达', body: '从皮利经圣维萨里翁村上山，适合自驾或乘出租车。' },
         { id: 'respect', title: '礼仪', body: '作为运作中的修道院，请着装得体、保持安静，并留意开放时间。' },
       ],
       faq: [
         { q: '离皮利远吗？', a: '在皮利镇上方，沿山路数公里，建议自驾或出租。' },
-        { q: '免费吗？', a: '通常免费开放，欢迎随喜；以现场为准。' },
-        { q: '开放时间？', a: '随季节与修道院安排变动，请提前确认。' },
+        { q: '免费吗？', a: '入院和礼拜相关安排请联系杜西科修道院。' },
+        { q: '开放时间？', a: '按院方接待时段到访，给礼拜留出时间。' },
         { q: '和圣维萨里翁有关？', a: '有关，修道院与他的传统紧密相连。' },
       ],
     },
@@ -196,8 +196,8 @@ export const PART2: Topic[] = [
       faq: [
         { q: 'Πού βρίσκεται;', a: 'Κοντά στην Πύλη, με οδική πρόσβαση μέσα στη φύση.' },
         { q: 'Συνδέεται με το γεφύρι;', a: 'Ναι, και τα δύο ίδρυσε ο Άγιος Βησσαρίωνας.' },
-        { q: 'Υπάρχει είσοδος;', a: 'Η είσοδος συνήθως είναι ελεύθερη, αλλά σεβαστείτε τους κανόνες της μονής.' },
-        { q: 'Πότε ανοίγει;', a: 'Το ωράριο μεταβάλλεται · ρωτήστε την Ιερά Μητρόπολη ή την τοπική κοινότητα.' },
+        { q: 'Υπάρχει είσοδος;', a: 'Για την είσοδο και τις προσφορές απευθυνθείτε στη μονή.' },
+        { q: 'Πότε ανοίγει;', a: 'Κανονίστε την επίσκεψη με τη μονή γύρω από τις ακολουθίες.' },
       ],
     },
     en: {
@@ -212,8 +212,8 @@ export const PART2: Topic[] = [
       faq: [
         { q: 'Where is it?', a: 'Near Pyli, reached by road amid nature.' },
         { q: 'Is it connected to the bridge?', a: 'Yes — both were founded by Saint Vissarion.' },
-        { q: 'Is there an entrance fee?', a: 'Entry is usually free, but respect the monastery’s rules.' },
-        { q: 'When is it open?', a: 'Hours vary — ask the Metropolis or local community.' },
+        { q: 'Is there an entrance fee?', a: 'Ask the monastery about admission arrangements and donations.' },
+        { q: 'When is it open?', a: 'Arrange your visit with the monastery around its services.' },
       ],
     },
   },

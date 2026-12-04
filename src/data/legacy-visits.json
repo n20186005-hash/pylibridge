@@ -1,0 +1,317 @@
+{
+  "porta-panagia": {
+    "en": {
+      "route": [
+        "Inspect the masonry from the riverside approach before the church visit.",
+        "If you have arranged entry, take time to look into the nave before walking back along the north bank."
+      ],
+      "photo": "From the public side of the entrance, frame the roof and masonry with the river valley behind.",
+      "faq": {
+        "q": "Can I cross the river on foot from town?",
+        "a": "Use the suspension footbridge from Pyli and follow the north bank to the church."
+      }
+    },
+    "el": {
+      "route": [
+        "Δείτε την τοιχοποιία από την παραποτάμια πρόσβαση πριν μπείτε.",
+        "Αν έχετε κανονίσει είσοδο, δείτε τον κυρίως ναό και γυρίστε από τη βόρεια όχθη."
+      ],
+      "photo": "Από τη δημόσια πλευρά της εισόδου πλαισιώστε τη στέγη και την τοιχοποιία με την κοιλάδα πίσω.",
+      "faq": {
+        "q": "Περνάω τον ποταμό με τα πόδια από την Πύλη;",
+        "a": "Περάστε την κρεμαστή πεζογέφυρα και ακολουθήστε τη βόρεια όχθη προς τον ναό."
+      }
+    },
+    "zh": {
+      "route": [
+        "从河岸入口先看教堂外墙，再按预约入内。",
+        "入内时看中殿，之后沿北岸走回人行桥。"
+      ],
+      "photo": "从公共入口一侧取景，把教堂屋顶、石墙与河谷一同拍入。",
+      "faq": {
+        "q": "能从皮利镇步行过河吗？",
+        "a": "从镇内走悬索人行桥过河，沿北岸步行到教堂。"
+      }
+    }
+  },
+  "dousiko-monastery": {
+    "en": {
+      "route": [
+        "Drive uphill from Agios Vissarion and pause outside the monastery entrance.",
+        "Check the permitted areas with the monastery and return down to the village."
+      ],
+      "photo": "From the approach, frame the enclosure with the mountain slope behind it.",
+      "faq": {
+        "q": "What can women visit?",
+        "a": "The geopark describes an exterior chapel for women. The monastic enclosure is reserved for men."
+      }
+    },
+    "el": {
+      "route": [
+        "Οδηγήστε ανηφορικά από τον Άγιο Βησσαρίωνα και σταθείτε έξω από την είσοδο.",
+        "Ρωτήστε τη μονή για τους επισκέψιμους χώρους και κατεβείτε ξανά στο χωριό."
+      ],
+      "photo": "Από την πρόσβαση βάλτε στο κάδρο τον περίβολο με την πλαγιά πίσω.",
+      "faq": {
+        "q": "Τι μπορούν να επισκεφθούν οι γυναίκες;",
+        "a": "Το γεωπάρκο αναφέρει εξωτερικό παρεκκλήσι για γυναίκες. Η είσοδος στον περίβολο της μονής επιτρέπεται σε άνδρες."
+      }
+    },
+    "zh": {
+      "route": [
+        "从圣维萨里翁自驾上坡，到修道院门外先停一下。",
+        "向院方了解允许参观的区域，再沿原路下山回村。"
+      ],
+      "photo": "从进院路拍围墙，把背后的山坡留在画面里。",
+      "faq": {
+        "q": "女性可以参观哪里？",
+        "a": "地质公园的参观说明列有供女性到访的院外礼拜堂，修道院围墙内仅接待男性。"
+      }
+    }
+  },
+  "palaiokarya-bridge": {
+    "en": {
+      "route": [
+        "Start on the signed approach before Kato Palaiokarya and pick a dry viewpoint.",
+        "View the arch and waterfall from firm ground and retrace the same path."
+      ],
+      "photo": "Use the public path for a view of falling water through the arch and keep off wet boulders.",
+      "faq": {
+        "q": "Can I combine it with the watermill?",
+        "a": "Yes. Use the dedicated map search for the watermill as a second stop."
+      }
+    },
+    "el": {
+      "route": [
+        "Ξεκινήστε από τη σηματοδοτημένη πρόσβαση πριν την Κάτω Παλαιοκαρυά και βρείτε στεγνό σημείο.",
+        "Δείτε το τόξο και τον καταρράκτη από σταθερό έδαφος και επιστρέψτε από τα ίδια βήματα."
+      ],
+      "photo": "Από το δημόσιο μονοπάτι βάλτε το νερό μέσα στο τόξο και αποφύγετε τους βρεγμένους βράχους.",
+      "faq": {
+        "q": "Συνδυάζεται με τον νερόμυλο;",
+        "a": "Ναι. Χρησιμοποιήστε τη χωριστή πινέζα του νερόμυλου για τη δεύτερη στάση."
+      }
+    },
+    "zh": {
+      "route": [
+        "在进入下帕莱奥卡里亚前找石桥路标，从干燥的观景位置起步。",
+        "在稳固路面上看石拱和瀑布，再沿同一条路径返回。"
+      ],
+      "photo": "从公共步道找能通过石拱看见落水的角度，避开湿滑岩石。",
+      "faq": {
+        "q": "能和水磨坊一起看吗？",
+        "a": "可以。看完石桥后单独按水磨坊点位导航。"
+      }
+    }
+  },
+  "elati": {
+    "en": {
+      "route": [
+        "Start in the village centre and walk the lanes past stone houses and guesthouses.",
+        "At the forest edge decide whether to stay in the village or follow a marked trail during daylight."
+      ],
+      "photo": "Frame a stone facade with the fir forest or rising lane behind it.",
+      "faq": {
+        "q": "Where should I meet a walking group?",
+        "a": "Use the village centre as the meeting point and agree on an exact trailhead before leaving."
+      }
+    },
+    "el": {
+      "route": [
+        "Ξεκινήστε από το κέντρο στα στενά με πέτρινα σπίτια και ξενώνες.",
+        "Στην άκρη του δάσους επιλέξτε αν θα μείνετε στον οικισμό ή θα πάρετε σηματοδοτημένο μονοπάτι με φως ημέρας."
+      ],
+      "photo": "Φωτογραφίστε μια πέτρινη πρόσοψη με τα έλατα ή την ανηφόρα πίσω.",
+      "faq": {
+        "q": "Πού να συναντήσω την ομάδα πεζοπορίας;",
+        "a": "Δώστε ραντεβού στο κέντρο και συμφωνήστε για την ακριβή αφετηρία πριν φύγετε."
+      }
+    },
+    "zh": {
+      "route": [
+        "从村中心起步，经过石屋和旅馆，沿巷道向上。",
+        "走到林缘再决定在村里折返，或趁天亮走有标识的步道。"
+      ],
+      "photo": "用上坡巷道或冷杉林作后景，从公共小路拍石砌立面。",
+      "faq": {
+        "q": "在哪里和徒步同伴集合？",
+        "a": "可以先在村中心会合，再一起确认要走的步道入口。"
+      }
+    }
+  },
+  "pertouli": {
+    "en": {
+      "route": [
+        "Begin in Pertouli village and walk up through the public lanes.",
+        "Return to the village road and drive to the meadows only as a separate stop."
+      ],
+      "photo": "From a public lane, use the slope to include layers of roofs below the wooded ridge.",
+      "faq": {
+        "q": "Are the village and meadows the same map stop?",
+        "a": "Use the village pin for the lanes and lodging. Use the meadows pin for the open plateau."
+      }
+    },
+    "el": {
+      "route": [
+        "Ξεκινήστε στον οικισμό και ανηφορίστε από τους δημόσιους δρόμους.",
+        "Γυρίστε στον δρόμο του χωριού και συνεχίστε χωριστά προς τα λιβάδια."
+      ],
+      "photo": "Από δημόσιο δρόμο αξιοποιήστε την κλίση για να φαίνονται στέγες σε επίπεδα κάτω από το δάσος.",
+      "faq": {
+        "q": "Έχουν ίδια πινέζα το χωριό και τα λιβάδια;",
+        "a": "Χρησιμοποιήστε τον οικισμό για τα στενά και τη διαμονή και τα λιβάδια για το ανοιχτό οροπέδιο."
+      }
+    },
+    "zh": {
+      "route": [
+        "从佩尔图利村内起步，沿公共巷道上坡看石屋。",
+        "回到村里公路后，再自驾去草甸，把两处分开安排。"
+      ],
+      "photo": "从坡上的公共巷道拍层层屋顶，让林脊压在画面上方。",
+      "faq": {
+        "q": "村庄和草甸是同一个导航点吗？",
+        "a": "看村巷和住宿用村庄点位，想去开阔台地用草甸专属点位。"
+      }
+    }
+  },
+  "pertouli-meadows": {
+    "en": {
+      "route": [
+        "Begin near an open roadside access point and walk along the firm meadow edge.",
+        "Turn back before wet ground or a signed activity area, or continue to the village by road."
+      ],
+      "photo": "Use a wide frame from the meadow margin to show the open field and its enclosing firs.",
+      "faq": {
+        "q": "Can I use the ski-centre entrance for a meadow walk?",
+        "a": "Choose a signed public meadow access. During ski operations keep clear of active pistes."
+      }
+    },
+    "el": {
+      "route": [
+        "Ξεκινήστε από ανοιχτή πρόσβαση στον δρόμο και περπατήστε στα σταθερά όρια του λιβαδιού.",
+        "Γυρίστε πριν από υγρό έδαφος ή ζώνη δραστηριοτήτων και συνεχίστε οδικώς προς το χωριό."
+      ],
+      "photo": "Από την άκρη του λιβαδιού χωρέστε το ανοιχτό πεδίο και τα έλατα στο κάδρο.",
+      "faq": {
+        "q": "Χρησιμοποιώ την είσοδο του χιονοδρομικού για περίπατο;",
+        "a": "Προτιμήστε σηματοδοτημένη δημόσια πρόσβαση στα λιβάδια και μείνετε έξω από ενεργές πίστες."
+      }
+    },
+    "zh": {
+      "route": [
+        "从公路旁开放入口进入，沿草甸边缘结实的地面走。",
+        "到湿地或标示的活动区前折返，前往村庄则走公路。"
+      ],
+      "photo": "从草甸边缘用宽构图拍开阔地和围合它的冷杉。",
+      "faq": {
+        "q": "能从滑雪场入口走草甸吗？",
+        "a": "优先走有标识的公共草甸入口，滑雪季避开运行中的雪道。"
+      }
+    }
+  },
+  "neraidochori": {
+    "en": {
+      "route": [
+        "Start in the village and take the rising public lane for views of the roofs.",
+        "Turn back before walking out onto unmarked mountain ground."
+      ],
+      "photo": "From the upper lane, frame the village and wooded slope without stepping into gardens.",
+      "faq": {
+        "q": "Can I do this after Pertouli?",
+        "a": "Yes. Continue west from Pertouli by road and save time for a daylight return if driving in winter."
+      }
+    },
+    "el": {
+      "route": [
+        "Ξεκινήστε από το χωριό και ακολουθήστε ανηφορικό δημόσιο δρόμο για θέα στις στέγες.",
+        "Επιστρέψτε πριν βγείτε σε ασήμαντο ορεινό έδαφος."
+      ],
+      "photo": "Από ψηλότερο στενό φωτογραφίστε το χωριό και τη δασωμένη πλαγιά χωρίς να μπείτε σε κήπους.",
+      "faq": {
+        "q": "Συνδυάζεται μετά το Περτούλι;",
+        "a": "Ναι. Συνεχίστε δυτικά οδικώς και τον χειμώνα κρατήστε χρόνο για επιστροφή με φως."
+      }
+    },
+    "zh": {
+      "route": [
+        "由村内走上坡公共小巷，从高处看石屋屋顶。",
+        "出村前折返，山区延伸段只走有标识路线。"
+      ],
+      "photo": "在较高的村巷拍聚落和林坡，取景时避开私人院落。",
+      "faq": {
+        "q": "能接在佩尔图利后面吗？",
+        "a": "可以，从佩尔图利沿公路往西。冬季自驾要留出天亮时返程的时间。"
+      }
+    }
+  },
+  "ropoto": {
+    "en": {
+      "route": [
+        "Stay on the open public road and stop only where there is safe space away from traffic.",
+        "Look across the changed hillside from outside the affected area, then retrace the approach."
+      ],
+      "photo": "Use a longer lens from stable public ground. Keep outside abandoned or tilted buildings.",
+      "faq": {
+        "q": "Can I go inside the tilted church?",
+        "a": "Keep the visit to exterior views from open public areas. The landslide damaged the ground and structures."
+      }
+    },
+    "el": {
+      "route": [
+        "Μείνετε στον ανοιχτό δημόσιο δρόμο και σταθείτε μόνο όπου υπάρχει ασφαλής χώρος μακριά από την κίνηση.",
+        "Δείτε την αλλαγμένη πλαγιά έξω από την πληγείσα περιοχή και γυρίστε από την ίδια πρόσβαση."
+      ],
+      "photo": "Χρησιμοποιήστε τηλεφακό από σταθερό δημόσιο έδαφος. Μην μπαίνετε σε γερμένα ή εγκαταλελειμμένα κτίρια.",
+      "faq": {
+        "q": "Μπαίνω στον γερμένο ναό;",
+        "a": "Περιορίστε την επίσκεψη σε εξωτερική θέα από ανοιχτό δημόσιο χώρο. Η κατολίσθηση έβλαψε έδαφος και κτίρια."
+      }
+    },
+    "zh": {
+      "route": [
+        "沿开放公路前往，只在远离车流且有安全余地的位置停留。",
+        "从受影响区域外围看坡面的变化，再沿公共道路原路返回。"
+      ],
+      "photo": "用长焦在稳定的公共地面取景，留在倾斜建筑和废弃房屋之外。",
+      "faq": {
+        "q": "能进倾斜教堂吗？",
+        "a": "从开放公共空间看外观。滑坡损坏了地面和建筑结构。"
+      }
+    }
+  },
+  "koziakas-hiking": {
+    "en": {
+      "route": [
+        "Pick a marked trail near the Pertouli ski area and set a turnaround before leaving the meadow.",
+        "Follow the signed path only as far as the group can return safely. Retrace it to the same trailhead."
+      ],
+      "photo": "At a wide point on the path, frame the forest edge and slope without stepping off the trail.",
+      "faq": {
+        "q": "Should I aim for the summit on a first visit?",
+        "a": "Begin with an out-and-back walk. Treat Astrapi and the refuge as separate destinations requiring their own time and weather plan."
+      }
+    },
+    "el": {
+      "route": [
+        "Διαλέξτε σηματοδοτημένο μονοπάτι κοντά στο χιονοδρομικό και ορίστε ώρα επιστροφής πριν φύγετε από το λιβάδι.",
+        "Προχωρήστε όσο μπορεί να επιστρέψει με ασφάλεια η ομάδα και γυρίστε στην ίδια αφετηρία."
+      ],
+      "photo": "Από φαρδύ σημείο φωτογραφίστε το όριο του δάσους και την πλαγιά χωρίς να φύγετε από το μονοπάτι.",
+      "faq": {
+        "q": "Να επιδιώξω την κορυφή την πρώτη φορά;",
+        "a": "Ξεκινήστε με διαδρομή επιστροφής και κρατήστε την Αστραπή και το καταφύγιο για χωριστό σχεδιασμό χρόνου και καιρού."
+      }
+    },
+    "zh": {
+      "route": [
+        "从佩尔图利滑雪区附近找标识步道，离开草甸前设好折返时间。",
+        "沿标识上行到团队能安全折返的位置，再原路回步道入口。"
+      ],
+      "photo": "选较宽的步道段拍林缘和山坡，取景时留在步道上。",
+      "faq": {
+        "q": "第一次就要登顶吗？",
+        "a": "先走能原路折返的路段。山屋和阿斯特拉皮峰各自需要单独估算体力、路况和天气。"
+      }
+    }
+  }
+}

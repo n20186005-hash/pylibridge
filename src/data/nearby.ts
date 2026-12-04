@@ -1,6 +1,7 @@
 import type { Topic, TopicContent, TopicFaq } from './types';
 import places from './nearby-places.json';
 import existingMedia from './nearby-media.json';
+import legacyVisits from './legacy-visits.json';
 
 export type GuideLocale = 'en' | 'el' | 'zh';
 type Translation = Record<GuideLocale, string>;
@@ -125,6 +126,7 @@ type PlaceDetails = {
   credit?: string;
   image?: string;
   guide?: VisitGuide;
+  legacy?: Pick<VisitGuide, 'route' | 'photo' | 'faq'>;
   kind: string;
 };
 
@@ -162,5 +164,6 @@ export function getPlaceDetails(topic: Topic, locale: GuideLocale): PlaceDetails
     ...(place ?? (existingMedia as Record<string, Pick<Place, 'image' | 'source' | 'credit' | 'photoSource'>>)[slug]),
     slug, names, area, map, kind,
     guide: place?.guide[locale],
+    legacy: legacyVisits[slug as keyof typeof legacyVisits]?.[locale],
   };
 }
