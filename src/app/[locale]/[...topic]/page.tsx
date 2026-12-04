@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { routing } from '@/i18n/routing';
 import { getTopic, topicSlugs, topicAlternates } from '@/data/topics';
+import { getPlaceDetails, type GuideLocale } from '@/data/nearby';
 import TopicPage from '@/components/TopicPage';
 
 export function generateStaticParams() {
@@ -32,6 +33,7 @@ export async function generateMetadata({
   const self = `https://pylibridge.com/${locale}/${slug}`;
   const alternates = topicAlternates(slug, locale);
   const description = content.intro.slice(0, 160);
+  const place = getPlaceDetails(tpc, locale as GuideLocale);
 
   return {
     title: content.metaTitle,
@@ -47,6 +49,7 @@ export async function generateMetadata({
       siteName: 'Pyli Bridge Guide',
       locale: locale === 'el' ? 'el_GR' : locale === 'zh' ? 'zh_CN' : 'en_US',
       type: 'article',
+      ...(place?.image && { images: [{ url: place.image, alt: place.names[locale as GuideLocale] }] }),
     },
   };
 }

@@ -1,3 +1,9 @@
+import { PlaceVisit } from './PlaceVisit';
+import { getVisitFacts } from '@/data/place-facts';
+import Image from 'next/image';
+import { getPlaceDetails, type GuideLocale } from '@/data/nearby';
+import { PlaceReviews, placeLabels } from './PlacePanel';
+import { MAPS_URL } from '@/lib/site';
 import Header from './Header';
 import Footer from './Footer';
 import { getTopic, CATEGORY_LABELS } from '@/data/topics';
@@ -8,7 +14,21 @@ import { buildWebPageJsonLd, buildBreadcrumbJsonLd, buildFaqJsonLd, SITE_URL } f
 export default function TopicPage({ slug, locale }: { slug: string; locale: string }) {
   const topic = getTopic(slug);
   if (!topic) notFound();
-  const c = topic[locale as 'el' | 'en' | 'zh'];
+  const lang = locale as GuideLocale;
+  const labels = placeLabels[lang];
+  const c = topic[lang];
+  const place = getPlaceDetails(topic, lang);
+  const facts = place && getVisitFacts(place.slug, lang);
+  const legacy = place?.legacy;
+  const faq = legacy ? [
+    ...c.faq,
+    legacy.faq,
+    {
+      q: { en: 'Where should I take a photograph?', el: 'Από πού να φωτογραφίσω;', zh: '在哪个位置取景？' }[lang],
+      a: legacy.photo,
+    },
+  ] : c.faq;
+  const bridgeGuide = slug === 'history/pyli-bridge' || topic.category === 'transport';
   const cat = CATEGORY_LABELS[topic.category as TopicCategory];
   const catLabel = cat?.[locale as 'el' | 'en' | 'zh'] ?? '';
 
@@ -20,10 +40,24 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
     { name: c.h1, url: self },
   ];
 
+  const pageData = buildWebPageJsonLd({ locale, url: self, title: c.metaTitle, description: c.intro });
+  if (place) {
+    delete pageData.datePublished;
+    delete pageData.dateModified;
+    delete pageData.primaryImageOfPage;
+    pageData.about = {
+      '@type': 'TouristAttraction',
+      '@id': `${self}#attraction`,
+      name: place.names[lang],
+      address: { '@type': 'PostalAddress', addressLocality: place.area[lang], addressRegion: 'Thessaly', addressCountry: 'GR' },
+      hasMap: place.map,
+      ...(place.image && { image: `${SITE_URL}${place.image}` }),
+    };
+  }
   const jsonLd = [
-    buildWebPageJsonLd({ locale, url: self, title: c.metaTitle, description: c.intro }),
+    pageData,
     buildBreadcrumbJsonLd(breadcrumb),
-    buildFaqJsonLd(c.faq),
+    buildFaqJsonLd(faq),
   ];
 
   return (
@@ -50,24 +84,47 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
             ))}
           </nav>
           <h1 className="text-3xl font-bold">{c.h1}</h1>
-          <p className="mt-4 text-lg leading-relaxed">{c.intro}</p>
+          <p className="mt-4 text-lg leading-relaxed">{facts?.tagline ?? c.intro}</p>
+          {facts && <p className="mt-3 leading-relaxed">{facts.hours}</p>}
+          {place && <a className="block mt-3 underline" href={place.map}>{labels.readReviews}</a>}
+          {place && <a className="inline-block underline mt-3" href={place.map}>{labels.navigation} {place.names[lang]}</a>}
+          {place?.image && (
+            <figure className="mt-4">
+              <div className="relative aspect-video overflow-hidden rounded-lg">
+                <Image src={place.image} alt={place.names[lang]} fill sizes="(max-width: 768px) 100vw, 736px" className="object-cover" />
+              </div>
+              {place.source && <figcaption className="mt-2 text-sm"><a href={place.photoSource ?? place.source} className="underline">{labels.photo} · {place.credit ?? "Ela Meteora Trikala"}</a></figcaption>}
+            </figure>
+          )}
         </section>
 
-        <section className="max-w-3xl mx-auto px-4 py-6 space-y-8">
+        {place && <PlaceVisit place={place} content={c} locale={lang} />}
+        {bridgeGuide && (
+          <section className="max-w-3xl mx-auto px-4 py-6">
+            <h2 className="text-2xl font-semibold mb-3">{labels.basics}</h2>
+            <p>{labels.bridgeManager}</p>
+            <p className="my-2">{labels.bridgeAccess}</p>
+            <a href={MAPS_URL} className="underline">{labels.map}</a>
+          </section>
+        )}
+
+        {!place && <section className="max-w-3xl mx-auto px-4 py-6 space-y-8">
           {c.sections.map((s) => (
             <article key={s.id} id={s.id}>
               <h2 className="text-2xl font-semibold mb-2">{s.title}</h2>
               <p className="leading-relaxed">{s.body}</p>
             </article>
           ))}
-        </section>
+        </section>}
+
+        {bridgeGuide && <PlaceReviews locale={lang} />}
 
         <section className="max-w-3xl mx-auto px-4 py-6" id="faq">
           <h2 className="text-2xl font-semibold mb-4">
             {locale === 'el' ? 'Συχνές ερωτήσεις' : locale === 'zh' ? '常见问题' : 'Frequently asked questions'}
           </h2>
           <div className="space-y-3">
-            {c.faq.map((f, i) => (
+            {faq.map((f, i) => (
               <details key={i} className="border rounded-lg p-3">
                 <summary className="font-medium cursor-pointer">{f.q}</summary>
                 <p className="mt-2 leading-relaxed">{f.a}</p>
@@ -101,7 +158,11 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
           </section>
         )}
 
-        <section className="max-w-3xl mx-auto px-4 py-6">
+        {slug !== "nearby-attractions" && <section className="max-w-3xl mx-auto px-4 py-6">
+          <a href={`/${locale}/nearby-attractions`} className="underline">{CATEGORY_LABELS.nearby[lang]}</a>
+        </section>}
+
+        {!place && <section className="max-w-3xl mx-auto px-4 py-6">
           <p className="text-sm text-[color:var(--text-secondary,#555)]">
             {locale === 'el' ? (
               <>
@@ -134,7 +195,7 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
               </>
             )}
           </p>
-        </section>
+        </section>}
       </main>
       <Footer />
     </>

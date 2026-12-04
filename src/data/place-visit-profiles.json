@@ -1,0 +1,402 @@
+{
+  "suspension-footbridge": {
+    "kind": "bridge",
+    "policy": "open",
+    "duration": "15–25",
+    "tagline": {
+      "zh": "双塔悬索桥与波尔泰科斯河",
+      "en": "Twin towers over the Portaikos",
+      "el": "Οι δύο πυλώνες πάνω από τον Πορταϊκό"
+    }
+  },
+  "goura-monastery": {
+    "kind": "monastery",
+    "policy": "service",
+    "duration": "30–45",
+    "tagline": {
+      "zh": "伊塔莫斯林坡上的围合院落",
+      "en": "A walled monastery on the slopes of Itamos",
+      "el": "Περίκλειστη μονή στις πλαγιές του Ιτάμου"
+    }
+  },
+  "pyli-folk-museum": {
+    "kind": "museum",
+    "policy": "arranged",
+    "duration": "30–60",
+    "tagline": {
+      "zh": "从工具与器物看村庄旧日生活",
+      "en": "Village life told through tools and household objects",
+      "el": "Η ζωή του χωριού μέσα από εργαλεία και σκεύη"
+    }
+  },
+  "agios-vissarion-lake": {
+    "kind": "lake",
+    "policy": "open",
+    "duration": "20–40",
+    "tagline": {
+      "zh": "山脚水库的倒影与水鸟",
+      "en": "Reflections and waterbirds below Koziakas",
+      "el": "Αντανακλάσεις και υδρόβια πουλιά κάτω από τον Κόζιακα"
+    }
+  },
+  "palaiokarya-watermill": {
+    "kind": "mill",
+    "policy": "working",
+    "duration": "20–35",
+    "tagline": {
+      "zh": "引水槽、石磨坊与传统水洗设施",
+      "en": "A stone mill, water channel and traditional laundry",
+      "el": "Πέτρινος μύλος, αύλακας και παραδοσιακή δριστέλα"
+    }
+  },
+  "lake-gitzi": {
+    "kind": "lake",
+    "policy": "open",
+    "duration": "20–40",
+    "tagline": {
+      "zh": "泉水湖畔的林荫与水鸟",
+      "en": "A spring-fed lake on the Trikala plain",
+      "el": "Πηγαία λίμνη στον κάμπο των Τρικάλων"
+    }
+  },
+  "pertouli-ski-centre": {
+    "kind": "ski",
+    "policy": "ski",
+    "duration": "120–240",
+    "tagline": {
+      "zh": "冷杉林之间的草甸雪道",
+      "en": "Meadow slopes framed by fir trees",
+      "el": "Χιονοδρομικές πίστες ανάμεσα στα έλατα"
+    }
+  },
+  "koziakas-refuge": {
+    "kind": "hut",
+    "policy": "hut",
+    "duration": "150–240",
+    "tagline": {
+      "zh": "E4步道上从冷杉林到岩坡的一站",
+      "en": "A refuge between fir forest and open rock on the E4",
+      "el": "Καταφύγιο στο Ε4 ανάμεσα στα έλατα και τους βράχους"
+    }
+  },
+  "mpei-cave": {
+    "kind": "cave",
+    "policy": "guided",
+    "duration": "60–120",
+    "tagline": {
+      "zh": "科济阿卡斯山的石灰岩洞口",
+      "en": "A limestone cave mouth on Koziakas",
+      "el": "Ασβεστολιθικό σπήλαιο στον Κόζιακα"
+    }
+  },
+  "trikala-central-bridge": {
+    "kind": "bridge",
+    "policy": "open",
+    "duration": "15–25",
+    "tagline": {
+      "zh": "从主广场跨到步行街的铁桥",
+      "en": "An iron bridge between the main square and pedestrian street",
+      "el": "Μεταλλική γέφυρα από την πλατεία στον πεζόδρομο"
+    }
+  },
+  "trikala-fortress": {
+    "kind": "fortress",
+    "policy": "fortress",
+    "duration": "45–75",
+    "tagline": {
+      "zh": "从拜占庭城墙俯瞰特里卡拉",
+      "en": "Trikala from the Byzantine hilltop walls",
+      "el": "Θέα στα Τρίκαλα από τα βυζαντινά τείχη"
+    }
+  },
+  "matsopoulos-mill": {
+    "kind": "mill",
+    "policy": "working",
+    "duration": "35–60",
+    "tagline": {
+      "zh": "多层老厂房里的谷物加工史",
+      "en": "The story of grain milling in a multistorey factory",
+      "el": "Η άλεση σιτηρών σε πολυώροφο εργοστάσιο"
+    }
+  },
+  "agios-georgios-park": {
+    "kind": "park",
+    "policy": "open",
+    "duration": "25–50",
+    "tagline": {
+      "zh": "在树荫、草地与运动场间散步",
+      "en": "Shaded paths, lawns and spaces for sport",
+      "el": "Σκιασμένα μονοπάτια, γκαζόν και χώροι άθλησης"
+    }
+  },
+  "varousi": {
+    "kind": "quarter",
+    "policy": "open",
+    "duration": "30–60",
+    "tagline": {
+      "zh": "城堡下方的坡巷与出挑民居",
+      "en": "Sloping lanes and overhanging houses below the castle",
+      "el": "Ανηφορικά στενά και σπίτια με προεξοχές κάτω από το κάστρο"
+    }
+  },
+  "manavika": {
+    "kind": "quarter",
+    "policy": "open",
+    "duration": "25–45",
+    "tagline": {
+      "zh": "旧蔬果市场的餐馆小巷与壁画",
+      "en": "Market lanes, restaurant tables and a large mural",
+      "el": "Στενά της παλιάς αγοράς, εστιατόρια και μεγάλη τοιχογραφία"
+    }
+  },
+  "tsitsanis-museum": {
+    "kind": "museum",
+    "policy": "tsitsanis",
+    "duration": "45–75",
+    "tagline": {
+      "zh": "旧监狱里的齐察尼斯音乐馆",
+      "en": "The music of Tsitsanis in the former prison",
+      "el": "Η μουσική του Τσιτσάνη στις πρώην φυλακές"
+    }
+  },
+  "kursum-mosque": {
+    "kind": "monument",
+    "policy": "exterior",
+    "duration": "20–35",
+    "tagline": {
+      "zh": "奥斯曼圆顶与小陵墓",
+      "en": "An Ottoman dome and neighbouring mausoleum",
+      "el": "Οθωμανικός τρούλος και γειτονικό μαυσωλείο"
+    }
+  },
+  "trikala-sports-museum": {
+    "kind": "museum",
+    "policy": "arranged",
+    "duration": "35–60",
+    "tagline": {
+      "zh": "从现代奥运到特里卡拉运动员",
+      "en": "From modern Olympic history to Trikala athletes",
+      "el": "Από τη σύγχρονη ολυμπιακή ιστορία στους Τρικαλινούς αθλητές"
+    }
+  },
+  "profitis-ilias-hill": {
+    "kind": "park",
+    "policy": "open",
+    "duration": "35–60",
+    "tagline": {
+      "zh": "老城上方的林坡与小教堂",
+      "en": "A wooded walk and chapel above the old town",
+      "el": "Δασωμένος περίπατος και εκκλησάκι πάνω από την παλιά πόλη"
+    }
+  },
+  "trikala-synagogue": {
+    "kind": "synagogue",
+    "policy": "synagogue",
+    "duration": "20–40",
+    "tagline": {
+      "zh": "旧犹太街区留存的罗马尼奥特会堂",
+      "en": "The surviving Romaniote synagogue in the old Jewish quarter",
+      "el": "Η σωζόμενη ρωμανιώτικη συναγωγή στην παλιά εβραϊκή συνοικία"
+    }
+  },
+  "asklipiou-bridge": {
+    "kind": "bridge",
+    "policy": "open",
+    "duration": "15–25",
+    "tagline": {
+      "zh": "医神雕像守着利泰奥斯河人行桥",
+      "en": "The statue of Asclepius above the Lithaios",
+      "el": "Το άγαλμα του Ασκληπιού πάνω από τον Ληθαίο"
+    }
+  },
+  "kalambaka-dormition-church": {
+    "kind": "church",
+    "policy": "dormition",
+    "duration": "25–45",
+    "tagline": {
+      "zh": "岩壁脚下的拜占庭教堂与大理石讲坛",
+      "en": "A Byzantine basilica and marble pulpit below the rocks",
+      "el": "Βυζαντινή βασιλική και μαρμάρινος άμβωνας κάτω από τους βράχους"
+    }
+  },
+  "great-meteoron": {
+    "kind": "monastery",
+    "policy": "great",
+    "duration": "90–120",
+    "tagline": {
+      "zh": "宽阔岩台上的梅黛奥拉修道院",
+      "en": "Meteora’s largest monastery on a broad rock plateau",
+      "el": "Η μεγαλύτερη μονή των Μετεώρων σε πλατύ βράχο"
+    }
+  },
+  "meteora-holy-trinity": {
+    "kind": "monastery",
+    "policy": "trinity",
+    "duration": "75–105",
+    "tagline": {
+      "zh": "峡谷上方独立岩柱的长阶梯",
+      "en": "A staircase climb to an isolated pillar above the gorge",
+      "el": "Σκαλιά προς απομονωμένο βράχο πάνω από τη χαράδρα"
+    }
+  },
+  "meteora-st-stephen": {
+    "kind": "monastery",
+    "policy": "stephen",
+    "duration": "40–60",
+    "tagline": {
+      "zh": "经过短桥进入岩顶院落",
+      "en": "A short footbridge to a monastery above Kalambaka",
+      "el": "Μικρή γέφυρα προς τη μονή πάνω από την Καλαμπάκα"
+    }
+  },
+  "varlaam-monastery": {
+    "kind": "monastery",
+    "policy": "varlaam",
+    "duration": "60–90",
+    "tagline": {
+      "zh": "岩柱上的教堂与旧吊运设施",
+      "en": "A rock-top church and its historic hoist",
+      "el": "Ναός πάνω στον βράχο και ιστορικός μηχανισμός ανύψωσης"
+    }
+  },
+  "agios-nikolaos-anapafsas": {
+    "kind": "monastery",
+    "policy": "nicholas",
+    "duration": "45–75",
+    "tagline": {
+      "zh": "狭窄岩顶上的多层院落与壁画",
+      "en": "Stacked monastic floors and frescoes on a narrow rock",
+      "el": "Επίπεδα και τοιχογραφίες σε στενό βράχο"
+    }
+  },
+  "rousanou-monastery": {
+    "kind": "monastery",
+    "policy": "rousanou",
+    "duration": "45–70",
+    "tagline": {
+      "zh": "岩柱轮廓里的台阶、小桥和院墙",
+      "en": "Stairs, footbridge and walls along a slender pillar",
+      "el": "Σκαλιά, γεφυράκι και τείχη σε λεπτή στήλη βράχου"
+    }
+  },
+  "meteora-natural-history-museum": {
+    "kind": "museum",
+    "policy": "natural",
+    "duration": "60–90",
+    "tagline": {
+      "zh": "动物栖地展景与真菌生长展",
+      "en": "Animal habitats and the stages of fungi growth",
+      "el": "Βιότοποι ζώων και στάδια ανάπτυξης των μυκήτων"
+    }
+  },
+  "hellenic-culture-museum": {
+    "kind": "museum",
+    "policy": "hellenic",
+    "duration": "45–70",
+    "tagline": {
+      "zh": "从旧课本到复原课堂",
+      "en": "Old schoolbooks and a reconstructed classroom",
+      "el": "Παλιά σχολικά βιβλία και αναπαράσταση τάξης"
+    }
+  },
+  "meteora-geology-museum": {
+    "kind": "museum",
+    "policy": "geology",
+    "duration": "45–70",
+    "tagline": {
+      "zh": "在卡斯特拉基村认读梅黛奥拉岩层",
+      "en": "Read the rocks of Meteora from Kastraki village",
+      "el": "Τα πετρώματα των Μετεώρων μέσα από το μουσείο του Καστρακίου"
+    }
+  },
+  "porta-panagia": {
+    "kind": "church",
+    "policy": "porta",
+    "duration": "30–45",
+    "tagline": {
+      "zh": "波尔泰科斯河畔的拜占庭教堂",
+      "en": "A Byzantine church beside the Portaikos",
+      "el": "Βυζαντινός ναός δίπλα στον Πορταϊκό"
+    }
+  },
+  "dousiko-monastery": {
+    "kind": "monastery",
+    "policy": "dousiko",
+    "duration": "45–60",
+    "tagline": {
+      "zh": "科济阿卡斯山麓的圣维萨里翁修道院",
+      "en": "St Vissarion’s monastery on the Koziakas slopes",
+      "el": "Η μονή του Αγίου Βησσαρίωνα στις πλαγιές του Κόζιακα"
+    }
+  },
+  "palaiokarya-bridge": {
+    "kind": "bridge",
+    "policy": "open",
+    "duration": "25–45",
+    "tagline": {
+      "zh": "石拱桥、瀑布与狭窄河谷",
+      "en": "Stone arch, falling water and a narrow gorge",
+      "el": "Πέτρινο τόξο, καταρράκτης και στενή χαράδρα"
+    }
+  },
+  "elati": {
+    "kind": "village",
+    "policy": "open",
+    "duration": "60–120",
+    "tagline": {
+      "zh": "冷杉林边的石屋与山村街道",
+      "en": "Stone houses and village lanes by the fir forest",
+      "el": "Πέτρινα σπίτια και σοκάκια δίπλα στα έλατα"
+    }
+  },
+  "pertouli": {
+    "kind": "village",
+    "policy": "open",
+    "duration": "45–90",
+    "tagline": {
+      "zh": "科济阿卡斯山坡上的石屋村",
+      "en": "A village of stone houses on the Koziakas slopes",
+      "el": "Πέτρινος οικισμός στις πλαγιές του Κόζιακα"
+    }
+  },
+  "pertouli-meadows": {
+    "kind": "meadow",
+    "policy": "open",
+    "duration": "45–90",
+    "tagline": {
+      "zh": "佩尔图利公路旁的高地草甸",
+      "en": "Open highland meadows by the Pertouli road",
+      "el": "Ορεινά λιβάδια δίπλα στον δρόμο του Περτουλίου"
+    }
+  },
+  "neraidochori": {
+    "kind": "village",
+    "policy": "open",
+    "duration": "45–90",
+    "tagline": {
+      "zh": "佩尔图利以西的山坡聚落",
+      "en": "A hillside village west of Pertouli",
+      "el": "Ορεινός οικισμός δυτικά του Περτουλίου"
+    }
+  },
+  "ropoto": {
+    "kind": "village",
+    "policy": "restricted",
+    "duration": "20–35",
+    "tagline": {
+      "zh": "从通行路段看滑坡留下的村庄地貌",
+      "en": "A landslide landscape viewed from accessible roads",
+      "el": "Τοπίο κατολίσθησης από προσβάσιμους δρόμους"
+    }
+  },
+  "koziakas-hiking": {
+    "kind": "hike",
+    "policy": "guided",
+    "duration": "150–240",
+    "tagline": {
+      "zh": "从冷杉林向科济阿卡斯山的开放山坡走",
+      "en": "From fir forest to the open slopes of Koziakas",
+      "el": "Από τα έλατα στις ανοιχτές πλαγιές του Κόζιακα"
+    }
+  }
+}

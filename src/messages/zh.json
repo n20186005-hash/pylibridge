@@ -34,6 +34,7 @@
       { "id": "gallery", "label": "图库" },
       { "id": "reviews", "label": "评价" },
       { "id": "faq", "label": "常见问题" },
+      { "id": "explore-nearby", "label": "周边游览" },
       { "id": "map", "label": "地图" }
     ]
   },

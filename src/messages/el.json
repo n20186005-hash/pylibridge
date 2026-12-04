@@ -34,6 +34,7 @@
       { "id": "gallery", "label": "Φωτογραφίες" },
       { "id": "reviews", "label": "Κριτικές" },
       { "id": "faq", "label": "Ερωτήσεις" },
+      { "id": "explore-nearby", "label": "Εξερευνήστε γύρω" },
       { "id": "map", "label": "Χάρτης" }
     ]
   },
