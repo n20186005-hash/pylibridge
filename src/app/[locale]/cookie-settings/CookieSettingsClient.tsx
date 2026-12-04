@@ -60,11 +60,16 @@ export default function CookieSettingsClient() {
   const [saved, setSaved] = useState(false);
 
   useEffect(() => {
-    try {
-      const prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
-      if (prefs.analytics) setAnalytics(true);
-      if (prefs.marketing) setMarketing(true);
-    } catch {}
+    const frame = requestAnimationFrame(() => {
+      try {
+        const prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
+        if (prefs.analytics) setAnalytics(true);
+        if (prefs.marketing) setMarketing(true);
+      } catch {
+        // Keep default settings if saved preferences cannot be read.
+      }
+    });
+    return () => cancelAnimationFrame(frame);
   }, []);
 
   function handleSave() {

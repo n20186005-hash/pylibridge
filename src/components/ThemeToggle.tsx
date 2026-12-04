@@ -6,11 +6,13 @@ export default function ThemeToggle() {
   const [dark, setDark] = useState(false);
 
   useEffect(() => {
-    const saved = localStorage.getItem('theme');
-    if (saved === 'dark') {
-      setDark(true);
-      document.documentElement.setAttribute('data-theme', 'dark');
-    }
+    const frame = requestAnimationFrame(() => {
+      if (localStorage.getItem('theme') === 'dark') {
+        setDark(true);
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    });
+    return () => cancelAnimationFrame(frame);
   }, []);
 
   function toggle() {
