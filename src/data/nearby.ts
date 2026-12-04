@@ -1,15 +1,17 @@
-import type { Topic, TopicContent } from './types';
+import type { Topic, TopicContent, TopicFaq } from './types';
 import places from './nearby-places.json';
 import existingMedia from './nearby-media.json';
 
 export type GuideLocale = 'en' | 'el' | 'zh';
 type Translation = Record<GuideLocale, string>;
+type VisitGuide = { about: string; access: string; route: string[]; photo: string; faq: TopicFaq };
 type Place = {
   slug: string;
   kind: string;
   area: string;
   names: Translation;
   lead: Translation;
+  guide: Record<GuideLocale, VisitGuide>;
   source?: string;
   photoSource?: string;
   credit?: string;
@@ -33,57 +35,39 @@ const areas: Record<string, Translation> = {
 
 const copy = {
   en: {
-    visit: 'Visit planning', highlights: 'What to look for', transport: 'Getting there',
-    route: 'Suggested route', photography: 'Photography', stay: 'Where to stay',
-    outdoor: 'Use daylight for the approach and follow posted access signs.',
-    indoor: 'Check visitor hours, admission and any booking requirements before setting out.',
-    faith: 'Check visiting hours and admission before setting off. Bring clothing that covers shoulders and knees and follow signs for photography inside.',
-    hiking: 'Arrange transport for the return before leaving town. Download the map if your route heads into the mountains.',
-    central: 'From Pyli, head towards Trikala. Use your destination pin for the final approach and connect nearby stops on foot where practical.',
-    meteora: 'From Pyli, head for Kalambaka. For a monastery or Kastraki, use the individual destination pin to continue from there.',
-    photoOutdoor: 'Take your first picture from a public path to show the setting, then look for the detail described above. Keep away from road edges and drop-offs.',
-    photoIndoor: 'Check the photography signs inside. The entrance is a useful reference shot for finding the building again.',
-    localBase: 'Stay in Pyli for early visits to the bridge and the Portaikos valley. For a mountain itinerary, look at Elati or Pertouli.',
-    cityBase: 'Stay in central Trikala if you want to combine several city stops on foot.',
-    meteoraBase: 'Use Kalambaka for town sights or Kastraki if you plan to start at the western end of the monastery road.',
-    timeQ: 'How should I plan opening hours and tickets?', mapQ: 'Which map pin should I use?',
-    focusQ: 'What should I see first?', routeQ: 'How do I get here from Pyli?', stayQ: 'Where should I base myself?',
+    visit: 'Visit tips', transport: 'Getting there', photography: 'Photo spots', stay: 'Where to stay',
+    outdoor: 'Walk in daylight and follow signs at the entrance.',
+    indoor: 'Check the venue’s opening hours and admission before setting out.',
+    faith: 'Allow time around services and follow the venue’s dress and photography rules.',
+    localBase: 'Stay in Pyli for the valley, or Elati and Pertouli for the mountain stops.',
+    cityBase: 'Stay in central Trikala to combine the city sights on foot.',
+    meteoraBase: 'Stay in Kalambaka for town visits or Kastraki for the western approach to the monasteries.',
+    focusQ: 'Where should I start at', accessQ: 'What is the easiest approach?', timeQ: 'What should I check before setting out?',
+    finishQ: 'Where does the walk finish?', photoQ: 'Where can I take a photograph?',
     suffix: 'Visitor Guide',
   },
   el: {
-    visit: 'Οργάνωση επίσκεψης', highlights: 'Τι να προσέξετε', transport: 'Πρόσβαση',
-    route: 'Προτεινόμενη διαδρομή', photography: 'Φωτογραφία', stay: 'Διαμονή',
-    outdoor: 'Προτιμήστε το φως της ημέρας για την πρόσβαση και ακολουθήστε τη σήμανση.',
-    indoor: 'Ελέγξτε ωράριο, εισιτήριο και τυχόν κράτηση πριν ξεκινήσετε.',
-    faith: 'Ελέγξτε ωράριο και είσοδο πριν ξεκινήσετε. Φορέστε ρούχα που καλύπτουν ώμους και γόνατα και ακολουθήστε τη σήμανση για φωτογραφίες στο εσωτερικό.',
-    hiking: 'Οργανώστε την επιστροφή πριν φύγετε από τον οικισμό. Κατεβάστε τον χάρτη αν η διαδρομή συνεχίζει στο βουνό.',
-    central: 'Από την Πύλη κατευθυνθείτε προς τα Τρίκαλα. Χρησιμοποιήστε την πινέζα του προορισμού για το τελευταίο τμήμα και συνδέστε κοντινές στάσεις με τα πόδια όπου είναι πρακτικό.',
-    meteora: 'Από την Πύλη κατευθυνθείτε προς την Καλαμπάκα. Για μονή ή για το Καστράκι, συνεχίστε από εκεί με την πινέζα του συγκεκριμένου προορισμού.',
-    photoOutdoor: 'Βγάλτε πρώτα μια φωτογραφία από δημόσιο μονοπάτι για να δείξετε το τοπίο και έπειτα αναζητήστε τη λεπτομέρεια που περιγράφεται παραπάνω. Μείνετε μακριά από άκρες δρόμων και γκρεμούς.',
-    photoIndoor: 'Δείτε τη σήμανση για φωτογράφιση στο εσωτερικό. Μια φωτογραφία της εισόδου βοηθά να αναγνωρίσετε ξανά το κτίριο.',
-    localBase: 'Μείνετε στην Πύλη για πρωινή επίσκεψη στο γεφύρι και στην κοιλάδα του Πορταϊκού. Για ορεινή εκδρομή δείτε την Ελάτη ή το Περτούλι.',
-    cityBase: 'Μείνετε στο κέντρο των Τρικάλων για να συνδυάσετε με τα πόδια περισσότερες στάσεις στην πόλη.',
-    meteoraBase: 'Επιλέξτε την Καλαμπάκα για στάσεις στην πόλη ή το Καστράκι αν ξεκινάτε από το δυτικό άκρο του δρόμου των μονών.',
-    timeQ: 'Τι χρειάζεται να ελέγξω για ωράριο και είσοδο;', mapQ: 'Ποια πινέζα να χρησιμοποιήσω;',
-    focusQ: 'Τι αξίζει να δω πρώτα;', routeQ: 'Πώς έρχομαι από την Πύλη;', stayQ: 'Πού να μείνω;',
+    visit: 'Συμβουλές επίσκεψης', transport: 'Πρόσβαση', photography: 'Σημεία φωτογράφισης', stay: 'Διαμονή',
+    outdoor: 'Προτιμήστε το φως της ημέρας και ακολουθήστε τη σήμανση στην είσοδο.',
+    indoor: 'Ελέγξτε το ωράριο και την είσοδο του χώρου πριν ξεκινήσετε.',
+    faith: 'Υπολογίστε χρόνο γύρω από τις ακολουθίες και τηρήστε τους κανόνες ενδυμασίας και φωτογράφισης.',
+    localBase: 'Μείνετε στην Πύλη για την κοιλάδα ή στην Ελάτη και το Περτούλι για το βουνό.',
+    cityBase: 'Μείνετε στο κέντρο των Τρικάλων για να συνδυάσετε τα αξιοθέατα με τα πόδια.',
+    meteoraBase: 'Μείνετε στην Καλαμπάκα για την πόλη ή στο Καστράκι για τη δυτική πρόσβαση στις μονές.',
+    focusQ: 'Από πού να ξεκινήσω', accessQ: 'Ποια είναι η ευκολότερη πρόσβαση;', timeQ: 'Τι να δω πριν ξεκινήσω;',
+    finishQ: 'Πού καταλήγει η διαδρομή;', photoQ: 'Από πού να φωτογραφίσω;',
     suffix: 'Οδηγός επίσκεψης',
   },
   zh: {
-    visit: '开放与游览安排', highlights: '现场看点', transport: '从皮利出发',
-    route: '建议游览顺序', photography: '拍照机位', stay: '住宿建议',
-    outdoor: '把户外路段安排在白天，入口和通行以现场标识为准。',
-    indoor: '出发前查当天开放时间、门票和预约方式，再安排抵达时间。',
-    faith: '出发前查看开放和入场安排。衣服覆盖肩膀和膝盖，进室内先看拍照标识。',
-    hiking: '离开镇村前安排好返程交通。接下来走山路的话，先把地图下载到手机。',
-    central: '从皮利往特里卡拉方向走。最后一段跟随本页景点点位，到市区后可步行串联较近的站点。',
-    meteora: '从皮利先前往卡兰巴卡。继续上山或去卡斯特拉基时，使用本页景点的专属点位。',
-    photoOutdoor: '先从公共步道拍一张带环境的全景，再找上文提到的细节。选机位时与路沿和陡坎留出距离。',
-    photoIndoor: '入内先看拍照标识。可以从外面拍下入口，便于再次辨认建筑。',
-    localBase: '想一早逛石桥和波尔泰科斯河谷，可住皮利。主玩山区，可看埃拉蒂或佩尔图利的住宿。',
-    cityBase: '想步行串联几处市区景点，可选特里卡拉市中心住宿。',
-    meteoraBase: '主玩市内景点可住卡兰巴卡，从修道院公路西侧出发则可住卡斯特拉基。',
-    timeQ: '出发前怎么安排开放时间和门票？', mapQ: '导航应该用哪个点位？',
-    focusQ: '到现场先看什么？', routeQ: '从皮利怎么过去？', stayQ: '住在哪里更顺路？',
+    visit: '游览建议', transport: '交通与入口', photography: '拍照机位', stay: '住宿建议',
+    outdoor: '在白天走户外路段，留意入口处的通行标识。',
+    indoor: '出发前查看场馆当日开放与入场安排。',
+    faith: '给礼拜和接待安排留时间，按入口告示着装和拍照。',
+    localBase: '主玩河谷可住皮利，走山区线路可住埃拉蒂或佩尔图利。',
+    cityBase: '住特里卡拉市中心，方便步行串联市区景点。',
+    meteoraBase: '看市内景点可住卡兰巴卡，从西侧上修道院公路可住卡斯特拉基。',
+    focusQ: '到现场先看什么？', accessQ: '怎么走到入口？', timeQ: '出发前要看哪些安排？',
+    finishQ: '走到哪里折返或继续？', photoQ: '从哪里取景？',
     suffix: '游览指南',
   },
 };
@@ -91,31 +75,30 @@ const copy = {
 function content(place: Place, locale: GuideLocale): TopicContent {
   const t = copy[locale];
   const name = place.names[locale];
-  const area = areas[place.area][locale];
-  const indoor = place.kind === 'museum' || place.kind === 'faith';
+  const guide = place.guide[locale];
+  const indoor = place.kind === 'museum';
   const visit = place.kind === 'faith' ? t.faith : indoor ? t.indoor : t.outdoor;
-  const city = place.area === 'Trikala';
+  const city = ['Trikala', 'Kefalovryso'].includes(place.area);
   const meteora = ['Kalambaka', 'Kastraki', 'Meteora'].includes(place.area);
-  const directions = city ? t.central : meteora ? t.meteora : t.hiking;
   const stay = city ? t.cityBase : meteora ? t.meteoraBase : t.localBase;
-  const [highlight, ...route] = place.lead[locale].match(/[^.!?。！？]+[.!?。！？]*/gu) ?? [place.lead[locale]];
+  const [intro, ...tips] = place.lead[locale].match(/[^.!?。！？]+[.!?。！？]*/gu) ?? [place.lead[locale]];
   return {
     metaTitle: `${name} | ${t.suffix}`,
     h1: name,
-    intro: highlight.trim(),
+    intro: intro.trim(),
     sections: [
-      { id: 'visit', title: t.visit, body: visit },
-      { id: 'highlights', title: t.highlights, body: route.join('').trim() },
-      { id: 'transport', title: t.transport, body: directions },
-      { id: 'photography', title: t.photography, body: indoor ? t.photoIndoor : t.photoOutdoor },
+      { id: 'visit', title: t.visit, body: tips.join('').trim() },
+      { id: 'transport', title: t.transport, body: guide.access },
+      { id: 'photography', title: t.photography, body: guide.photo },
       { id: 'stay', title: t.stay, body: stay },
     ],
     faq: [
-      { q: t.focusQ, a: place.lead[locale] },
-      { q: t.routeQ, a: directions },
+      { q: locale === 'zh' ? t.focusQ : `${t.focusQ} ${name}${locale === 'el' ? ';' : '?'}`, a: guide.route[0] },
+      { q: t.accessQ, a: guide.access },
       { q: t.timeQ, a: visit },
-      { q: t.mapQ, a: `${name} · ${area}` },
-      { q: t.stayQ, a: stay },
+      { q: t.finishQ, a: guide.route[1] },
+      { q: t.photoQ, a: guide.photo },
+      guide.faq,
     ],
   };
 }
@@ -141,7 +124,7 @@ type PlaceDetails = {
   photoSource?: string;
   credit?: string;
   image?: string;
-  route?: string;
+  guide?: VisitGuide;
   kind: string;
 };
 
@@ -165,11 +148,19 @@ export function getPlaceDetails(topic: Topic, locale: GuideLocale): PlaceDetails
   const [pin, location, kind] = old ?? [place!.names.el, place!.area, place!.kind];
   const names = place?.names ?? { en: topic.en.h1, el: topic.el.h1, zh: topic.zh.h1 };
   const area = areas[location];
-  const query = `${pin}, ${location}, Thessaly, Greece`;
+  const mapNames: Record<string, string> = {
+    'trikala-synagogue': 'Kal Kadosh Yavanim Synagogue, Athanasiou Diakou',
+    'trikala-sports-museum': 'Δημοτικό Ιστορικό Αθλητικό Μουσείο, Καστρακίδειο, Καποδιστρίου',
+    'trikala-central-bridge': 'Κεντρική Γέφυρα Τρικάλων, Πλατεία Ηρώων Πολυτεχνείου',
+    'asklipiou-bridge': 'Γέφυρα Ασκληπιού, Άγαλμα Ασκληπιού, Ληθαίος',
+    'meteora-geology-museum': 'Μουσείο Γεωλογικών Σχηματισμών Μετεώρων, Πλατεία Καστρακίου',
+    'koziakas-refuge': 'Καταφύγιο Κόζιακα Χριστόδουλος Χατζηπέτρος, Μπακόλα',
+  };
+  const query = `${mapNames[slug] ?? pin}, ${location}, Thessaly, Greece`;
   const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
   return {
     ...(place ?? (existingMedia as Record<string, Pick<Place, 'image' | 'source' | 'credit' | 'photoSource'>>)[slug]),
     slug, names, area, map, kind,
-    route: place?.lead[locale],
+    guide: place?.guide[locale],
   };
 }

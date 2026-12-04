@@ -15,7 +15,48 @@
       "el": "Περπατήστε στην πεζογέφυρα των 120 μέτρων, που κατασκευάστηκε το 1981 για πρόσβαση στην Πόρτα Παναγιά. Από την πλευρά της Πύλης φωτογραφίστε τους δύο πυλώνες και τα καλώδια και συνεχίστε στη βόρεια όχθη προς τον ναό.",
       "zh": "从皮利镇走上这座 1981 年建成的 120 米人行桥，跨过波尔泰科斯河就能往波尔塔帕纳吉亚教堂走。先在镇侧拍下双塔与拉索，再沿北岸去教堂。"
     },
-    "credit": "geo_batz"
+    "credit": "geo_batz",
+    "guide": {
+      "en": {
+        "about": "Built in 1981 to connect Pyli to Porta Panagia, the 120-metre pedestrian bridge carries its deck on cables between two slender towers. Look up from the approach to see how the cables fan down to the deck.",
+        "access": "Start on the town side of the Portaikos. Leave the car in town and approach on foot. Keep the crossing clear for people walking in both directions.",
+        "route": [
+          "Compare the cable angles from the town-side entrance.",
+          "Cross and continue along the north bank to the Byzantine church."
+        ],
+        "photo": "Stand back from the bridge entrance so both towers and the deck fit in one frame.",
+        "faq": {
+          "q": "Is this the 1514 stone bridge?",
+          "a": "The 1981 footbridge is the crossing in town for Porta Panagia. The stone arch sits upstream on the Trikala–Arta road."
+        }
+      },
+      "el": {
+        "about": "Η πεζογέφυρα των 120 μέτρων κατασκευάστηκε το 1981 για να ενώσει την Πύλη με την Πόρτα Παναγιά. Από την είσοδο φαίνεται πώς τα καλώδια κατεβαίνουν από τους δύο πυλώνες προς το κατάστρωμα.",
+        "access": "Ξεκινήστε από την πλευρά της Πύλης. Αφήστε το αυτοκίνητο στον οικισμό και πλησιάστε με τα πόδια, αφήνοντας χώρο στη γέφυρα για την κίνηση και προς τις δύο κατευθύνσεις.",
+        "route": [
+          "Παρατηρήστε τις γωνίες των καλωδίων από την είσοδο της Πύλης.",
+          "Περάστε απέναντι και συνεχίστε στη βόρεια όχθη προς τον βυζαντινό ναό."
+        ],
+        "photo": "Σταθείτε λίγο πίσω από την είσοδο για να χωρέσουν στο κάδρο οι δύο πυλώνες και το κατάστρωμα.",
+        "faq": {
+          "q": "Είναι το πέτρινο γεφύρι του 1514;",
+          "a": "Η πεζογέφυρα του 1981 βρίσκεται στον οικισμό. Το παλιό πέτρινο γεφύρι βρίσκεται ανάντη, στον δρόμο Τρικάλων–Άρτας."
+        }
+      },
+      "zh": {
+        "about": "这座120米人行桥建于1981年，让皮利居民过河直达波尔塔帕纳吉亚教堂。在桥头抬眼看，两座细高桥塔上的钢索向下张开，拉住脚下的桥面。",
+        "access": "把车留在皮利镇内，从波尔泰科斯河南岸步行到桥头。两侧都有人过桥，停下来拍照可让出桥面。",
+        "route": [
+          "先在皮利端桥头看钢索倾角。",
+          "走到对岸，沿北岸步行到拜占庭教堂。"
+        ],
+        "photo": "从桥头往后退几步，把双塔和桥面一并收进取景框。",
+        "faq": {
+          "q": "这是1514年修的石桥吗？",
+          "a": "1981年的人行桥在镇内，通往波尔塔帕纳吉亚教堂。老石拱桥在上游的特里卡拉至阿尔塔公路旁。"
+        }
+      }
+    }
   },
   {
     "slug": "goura-monastery",
@@ -33,7 +74,48 @@
       "el": "Ανηφορίστε νοτιοδυτικά της Πύλης προς τη μονή μέσα στο δάσος. Στη διαδρομή κοιτάξτε πίσω προς την πόλη και τον κάμπο και κρατήστε ησυχία στον ναό αν τελείται ακολουθία.",
       "zh": "从皮利往西南上山，古拉修道院就在林间。上山途中可回望镇区与平原，遇到礼拜时在院内轻声慢行。"
     },
-    "credit": "Ilias Ntouvlis"
+    "credit": "Ilias Ntouvlis",
+    "guide": {
+      "en": {
+        "about": "The hill monastery of Goura is documented from 1740 and stands in the wooded foothills of Itamos. The enclosure frames the central church and separates the courtyard from the steep hillside.",
+        "access": "Take the uphill road south-west of Pyli by car. Leave time to pause at the entrance and ask about access if a service is in progress.",
+        "route": [
+          "Look at how the outer walls follow the hillside from the approach.",
+          "Inside the accessible courtyard, face the church before returning downhill to Pyli."
+        ],
+        "photo": "Frame the roofline against the wooded slope from the public approach.",
+        "faq": {
+          "q": "Can I walk up from town?",
+          "a": "The uphill road is the main approach. If walking, plan for the return climb and descent time and use only sections with safe space off traffic."
+        }
+      },
+      "el": {
+        "about": "Η Μονή Γκούρας μαρτυρείται από το 1740 και βρίσκεται στους δασωμένους πρόποδες του Ιτάμου. Ο περίβολος πλαισιώνει το καθολικό και χωρίζει την αυλή από την απότομη πλαγιά.",
+        "access": "Ακολουθήστε οδικώς την ανηφόρα νοτιοδυτικά της Πύλης. Στην είσοδο ρωτήστε για την πρόσβαση αν τελείται ακολουθία.",
+        "route": [
+          "Από την προσέγγιση δείτε πώς ο εξωτερικός τοίχος ακολουθεί την κλίση.",
+          "Στην επισκέψιμη αυλή σταθείτε απέναντι από το καθολικό πριν κατεβείτε προς την Πύλη."
+        ],
+        "photo": "Φωτογραφίστε τις στέγες με φόντο τη δασωμένη πλαγιά από την κοινόχρηστη πρόσβαση.",
+        "faq": {
+          "q": "Ανεβαίνω με τα πόδια από την Πύλη;",
+          "a": "Ο ανηφορικός δρόμος είναι η κύρια πρόσβαση. Αν περπατήσετε, προβλέψτε χρόνο και χρησιμοποιήστε τμήματα με ασφαλή χώρο μακριά από οχήματα."
+        }
+      },
+      "zh": {
+        "about": "古拉修道院至少在1740年已有记载，坐落在伊塔莫斯山脚的林坡。围墙依坡势展开，向内圈出以主教堂为中心的院落。",
+        "access": "从皮利往西南走上山公路，自驾比从镇里步行上坡省力。遇到礼拜，可在入口先问当天开放范围。",
+        "route": [
+          "由进院路看围墙怎样顺着坡面起伏。",
+          "进入开放院落后正对主教堂观察，再沿原路下山。"
+        ],
+        "photo": "从公共进院路拍屋顶轮廓，把背后的林坡留在画面里。",
+        "faq": {
+          "q": "能从镇里走上去吗？",
+          "a": "上山公路是主要入口。打算徒步，要把上下坡都算进时间，并选择人车有安全间距的路段。"
+        }
+      }
+    }
   },
   {
     "slug": "pyli-folk-museum",
@@ -50,6 +132,47 @@
       "en": "Go to Agios Vissarion village for traditional household objects and working tools. Start with the everyday objects before comparing them with the equipment that served rural trades.",
       "el": "Στον Άγιο Βησσαρίωνα δείτε παραδοσιακά οικιακά αντικείμενα και εργαλεία. Ξεκινήστε από τα σκεύη του σπιτιού και συγκρίνετέ τα με τον εξοπλισμό των αγροτικών επαγγελμάτων.",
       "zh": "去圣维萨里翁村看民俗馆的生活器物和传统工具。从家用器具看起，再对照乡村行业用具，能读懂当地人的日常。"
+    },
+    "guide": {
+      "en": {
+        "about": "Collector Nikolaos Mardanis brought together objects that document daily work and domestic life. Compare the pieces set out as a workshop with the smaller household objects to see how tools were adapted to specific jobs.",
+        "access": "Navigate to the museum in Agios Vissarion village. Arrange the indoor visit before driving out of Pyli.",
+        "route": [
+          "Begin at the displays devoted to occupations and tools.",
+          "Finish at the household or coin displays, then walk back through the village lane."
+        ],
+        "photo": "Ask before photographing objects, and use the workshop arrangement for a wide view rather than photographing pieces in isolation.",
+        "faq": {
+          "q": "Is it in central Pyli?",
+          "a": "Look for the collection in Agios Vissarion village. Pair it with the village lake rather than looking for the entrance in central Pyli."
+        }
+      },
+      "el": {
+        "about": "Ο συλλέκτης Νικόλαος Μαρδάνης συγκέντρωσε αντικείμενα της εργασίας και της καθημερινής ζωής. Συγκρίνετε τα εργαλεία στις αναπαραστάσεις εργαστηρίων με τα μικρότερα οικιακά αντικείμενα.",
+        "access": "Αναζητήστε το μουσείο μέσα στον Άγιο Βησσαρίωνα. Κανονίστε την επίσκεψη πριν φύγετε οδικώς από την Πύλη.",
+        "route": [
+          "Ξεκινήστε με τις προθήκες για τα επαγγέλματα και τα εργαλεία.",
+          "Ολοκληρώστε στα οικιακά αντικείμενα ή τα νομίσματα και επιστρέψτε από το στενό του χωριού."
+        ],
+        "photo": "Ρωτήστε πριν φωτογραφίσετε και προτιμήστε ένα γενικό πλάνο της αναπαράστασης του εργαστηρίου.",
+        "faq": {
+          "q": "Είναι στο κέντρο της Πύλης;",
+          "a": "Η συλλογή βρίσκεται στον Άγιο Βησσαρίωνα. Συνδυάστε την με τη λίμνη του χωριού."
+        }
+      },
+      "zh": {
+        "about": "民俗馆从收藏家尼科劳斯·马尔达尼斯的藏品发展而来。看成组陈列的作坊工具时，再回头对照家用器物，可以分辨同一种材料怎样做成不同用途的工具。",
+        "access": "导航到圣维萨里翁村内的民俗馆。从皮利出发前先约好室内参观。",
+        "route": [
+          "从传统职业和工具展看起。",
+          "看完家用器物或钱币展后，原路步行穿过村巷。"
+        ],
+        "photo": "先问馆方是否能拍，再尽量拍下整个作坊场景，保留工具之间的位置关系。",
+        "faq": {
+          "q": "民俗馆在皮利镇中心吗？",
+          "a": "馆在圣维萨里翁村内，适合和村旁水库排在一起。"
+        }
+      }
     }
   },
   {
@@ -68,7 +191,48 @@
       "el": "Η τεχνητή λίμνη του χωριού βρίσκεται κάτω από τις πλαγιές του Κόζιακα. Σταθείτε σε στεγνό σημείο για τις αντανακλάσεις και συνεχίστε στο χωριό ή προς τη Μονή Δουσίκου.",
       "zh": "村里的人工湖位于科济阿卡斯山麓。停在干燥稳固的位置拍水面倒影，再到村里或接着上山去杜西科修道院。"
     },
-    "credit": "joannamas"
+    "credit": "joannamas",
+    "guide": {
+      "en": {
+        "about": "The reservoir was made to support local agriculture and has become a resting place for waterbirds beside the village. The change from the cultivated plain to the wooded lower slopes is especially clear across the water.",
+        "access": "Drive to Agios Vissarion and use the lake pin for the last stretch. Keep to dry established shores, especially after rain.",
+        "route": [
+          "Start from the village-facing bank and find an open view across the water.",
+          "Walk the firm section of shore and turn back where the ground becomes soft."
+        ],
+        "photo": "Use a low position on dry ground to include birds, reflections and the far hillside in the same view.",
+        "faq": {
+          "q": "Is this a swimming stop?",
+          "a": "Plan a shore walk and birdwatching. The lake is an agricultural reservoir."
+        }
+      },
+      "el": {
+        "about": "Η τεχνητή λίμνη εξυπηρετεί τη γεωργία και έχει γίνει σημείο ανάπαυσης για υδρόβια πουλιά δίπλα στον οικισμό. Πέρα από το νερό ξεχωρίζει η μετάβαση από τις καλλιέργειες στη δασωμένη πλαγιά.",
+        "access": "Οδηγήστε στον Άγιο Βησσαρίωνα και χρησιμοποιήστε την πινέζα της λίμνης στο τελευταίο τμήμα. Μείνετε στη στεγνή, σταθερή όχθη, ιδιαίτερα μετά τη βροχή.",
+        "route": [
+          "Ξεκινήστε από την όχθη προς το χωριό και βρείτε ανοιχτή θέα.",
+          "Περπατήστε στο σταθερό έδαφος και γυρίστε εκεί όπου μαλακώνει η όχθη."
+        ],
+        "photo": "Από χαμηλό, στεγνό σημείο βάλτε στο ίδιο κάδρο πουλιά, αντανακλάσεις και πλαγιά.",
+        "faq": {
+          "q": "Είναι στάση για κολύμπι;",
+          "a": "Οργανώστε περίπατο στην όχθη και παρατήρηση πουλιών. Είναι γεωργικός ταμιευτήρας."
+        }
+      },
+      "zh": {
+        "about": "水库原为当地农业供水，如今村旁水面也成了水鸟停歇的地方。隔水望过去，平原耕地怎样过渡到林坡，看得尤其清楚。",
+        "access": "自驾到圣维萨里翁，最后一段跟本页的湖泊点位。雨后尽量只走干燥稳固的岸边。",
+        "route": [
+          "从靠村的一侧找开阔水面。",
+          "沿结实的岸边走一段，到地面发软处掉头。"
+        ],
+        "photo": "在干燥岸边降低机位，让水鸟、倒影和远处林坡同时入画。",
+        "faq": {
+          "q": "适合下水游泳吗？",
+          "a": "把这里排作散步和看水鸟的一站。这是农业水库。"
+        }
+      }
+    }
   },
   {
     "slug": "palaiokarya-watermill",
@@ -86,7 +250,48 @@
       "el": "Αναζητήστε τον νερόμυλο και τον αύλακα δίπλα στο ποτάμι της Παλαιοκαρυάς. Ακολουθήστε με το βλέμμα τη ροή προς τον μύλο πριν πάτε στο ξεχωριστό πέτρινο γεφύρι και τον καταρράκτη.",
       "zh": "在帕莱奥卡里亚河边找水磨坊与引水渠道。先顺着水流看磨坊为何设在这里，再前往另一处景点石桥瀑布。"
     },
-    "credit": "neromylospalaiokarya"
+    "credit": "neromylospalaiokarya",
+    "guide": {
+      "en": {
+        "about": "The stone watermill and the dristela washing installation show two uses of the same river. Look along the channel to see where the flow is diverted toward the machinery.",
+        "access": "Follow the road from Pyli to Kato Palaiokarya. Use the mill destination and keep clear of the channel. Ask on site about a working demonstration.",
+        "route": [
+          "Trace the channel from its upstream side to the mill wall.",
+          "Compare the mill with the washing installation, then make the separate bridge stop by road."
+        ],
+        "photo": "From a dry public path, use the channel as a line leading into the stone building.",
+        "faq": {
+          "q": "What should I look for if the mill is idle?",
+          "a": "Follow the visible channel toward the building. The water route still explains the location of the working parts."
+        }
+      },
+      "el": {
+        "about": "Ο πέτρινος νερόμυλος και η δριστέλα δείχνουν δύο διαφορετικές χρήσεις του ίδιου ποταμού. Ακολουθήστε με το βλέμμα τον αύλακα εκεί όπου το νερό οδηγείται στον μηχανισμό.",
+        "access": "Ακολουθήστε τον δρόμο από την Πύλη προς την Κάτω Παλαιοκαρυά. Χρησιμοποιήστε την πινέζα του μύλου, μείνετε μακριά από τον αύλακα και ρωτήστε για τυχόν επίδειξη.",
+        "route": [
+          "Ακολουθήστε οπτικά το αυλάκι από τα ανάντη μέχρι τον τοίχο.",
+          "Συγκρίνετε τον μύλο με τη δριστέλα και επισκεφθείτε χωριστά το γεφύρι μέσω του δρόμου."
+        ],
+        "photo": "Από στεγνό κοινόχρηστο σημείο χρησιμοποιήστε τον αύλακα ως γραμμή προς το πέτρινο κτίριο.",
+        "faq": {
+          "q": "Τι να δω όταν ο μύλος δεν λειτουργεί;",
+          "a": "Ακολουθήστε οπτικά τον αύλακα προς το κτίριο. Η ροή εξηγεί τη θέση του μηχανισμού."
+        }
+      },
+      "zh": {
+        "about": "石砌水磨坊旁还有传统的水力洗濯设施，一条河在这里有两种用途。先看水如何从河道分进引水槽，再找水流接近设备的位置。",
+        "access": "从皮利开车走下帕莱奥卡里亚方向，最后按磨坊点位导航。离开湿滑水槽边缘，现场可问有没有演示。",
+        "route": [
+          "从上游一侧看引水槽如何接近磨坊墙脚。",
+          "比较磨坊与水洗设施，再走公路去另一处石桥景点。"
+        ],
+        "photo": "在干燥的公共步道上，用水槽作前景引导线，把视线带进石屋。",
+        "faq": {
+          "q": "磨坊没有运转时看什么？",
+          "a": "顺着可见的引水槽看水怎样进入石屋，就能理解设备为什么安在这里。"
+        }
+      }
+    }
   },
   {
     "slug": "lake-gitzi",
@@ -104,7 +309,48 @@
       "el": "Η φυσική λίμνη που τροφοδοτείται από πηγές βρίσκεται στο Κεφαλόβρυσο, λίγο έξω από τα Τρίκαλα. Περπατήστε στην όχθη με τα δέντρα και σταθείτε για να δείτε τα υδρόβια πουλιά πριν επιστρέψετε στο χωριό.",
       "zh": "吉齐湖由泉水补给，位于特里卡拉市外的凯法洛夫里索村。沿树荫下的湖岸走一段，停下来看看水鸟，再返回村里。"
     },
-    "credit": "@maria2579"
+    "credit": "@maria2579",
+    "guide": {
+      "en": {
+        "about": "Spring water feeds this small lake in the Trikala plain. It was once a fishing spot for village residents, and the trees and waterbirds now give the bank much of its character.",
+        "access": "Drive to Kefalovryso from the Trikala side and follow the lake pin for the final turn. The short visit works well between countryside stops.",
+        "route": [
+          "Find an open view from the village-facing side.",
+          "Continue along the bank where the path is firm and return by the same route."
+        ],
+        "photo": "Photograph from the bank with the trees reflected in the water, leaving space around resting birds.",
+        "faq": {
+          "q": "When is a good time for waterbirds?",
+          "a": "Choose a quiet part of the day and bring binoculars. Watch from where the birds carry on feeding undisturbed."
+        }
+      },
+      "el": {
+        "about": "Η μικρή λίμνη του τρικαλινού κάμπου τροφοδοτείται από πηγές. Παλαιότερα ψάρευαν εδώ κάτοικοι του χωριού. Σήμερα τα δέντρα και τα υδρόβια πουλιά χαρακτηρίζουν την όχθη.",
+        "access": "Οδηγήστε προς το Κεφαλόβρυσο από τα Τρίκαλα και ακολουθήστε την πινέζα στην τελευταία στροφή. Η σύντομη στάση ταιριάζει σε διαδρομή στον κάμπο.",
+        "route": [
+          "Βρείτε ανοιχτή θέα από την πλευρά του χωριού.",
+          "Συνεχίστε όσο το έδαφος είναι σταθερό και επιστρέψτε από την ίδια διαδρομή."
+        ],
+        "photo": "Φωτογραφίστε από την όχθη με τις αντανακλάσεις των δέντρων, αφήνοντας χώρο στα πουλιά.",
+        "faq": {
+          "q": "Πότε να παρατηρήσω πουλιά;",
+          "a": "Προτιμήστε ήσυχη ώρα και πάρτε κιάλια. Σταθείτε εκεί όπου τα πουλιά συνεχίζουν ανενόχλητα."
+        }
+      },
+      "zh": {
+        "about": "泉水从地下涌出，汇成特里卡拉平原上的这座小湖。村民过去在这里垂钓，如今岸边成排树木和水鸟是停留时最容易看到的风景。",
+        "access": "从特里卡拉方向开到凯法洛夫里索，最后转弯按湖泊点位。适合放在平原自驾途中作短暂停留。",
+        "route": [
+          "从靠村的一侧找一个开阔的看湖位置。",
+          "沿结实的岸边往前走，到便于折返的地方原路返回。"
+        ],
+        "photo": "把树影和水面一起拍进去，与停歇的水鸟留出距离。",
+        "faq": {
+          "q": "什么时候适合看水鸟？",
+          "a": "选岸边人少的时段，带双筒望远镜，在水鸟能继续安静觅食的距离观察。"
+        }
+      }
+    }
   },
   {
     "slug": "pertouli-ski-centre",
@@ -122,7 +368,48 @@
       "el": "Το χιονοδρομικό βρίσκεται ανάμεσα στην Ελάτη και το Περτούλι, στην άκρη των λιβαδιών. Ελέγξτε τη λειτουργία των αναβατήρων πριν ξεκινήσετε και εκτός χιονοδρομικής περιόδου οργανώστε στάση σε χωριό.",
       "zh": "滑雪中心在埃拉蒂和佩尔图利之间，紧邻高山草甸。出发前先看缆车运营情况，非雪季可以把这一段和山村停留排在一起。"
     },
-    "credit": "juliaklimi"
+    "credit": "juliaklimi",
+    "guide": {
+      "en": {
+        "about": "The ski centre occupies the meadow edge at roughly 1,170 to 1,340 metres. At the base you can see how the open pistes cut across the fir-covered slope and where the lifts rise from the meadow.",
+        "access": "Drive past Elati toward Pertouli and take the signed ski-centre turn. Check daily lift operations, pricing and road conditions on the centre’s site before a winter visit.",
+        "route": [
+          "Start at the base and check which lifts and pistes are operating.",
+          "Use the visitor area to view the slope. Continue to Pertouli village when you finish."
+        ],
+        "photo": "From the permitted viewing area at the base, put the tree line behind the pistes to show the gradient.",
+        "faq": {
+          "q": "Where do I go if the lifts are shut?",
+          "a": "Use the operator’s access notice. If the base is closed, make a separate village stop in Elati or Pertouli."
+        }
+      },
+      "el": {
+        "about": "Το χιονοδρομικό βρίσκεται στην άκρη των λιβαδιών, περίπου στα 1.170 έως 1.340 μέτρα. Από τη βάση φαίνεται πώς οι πίστες ανοίγονται ανάμεσα στα έλατα και από πού ξεκινούν οι αναβατήρες.",
+        "access": "Περάστε την Ελάτη προς το Περτούλι και στρίψτε στη σηματοδοτημένη είσοδο. Πριν από χειμερινή επίσκεψη δείτε λειτουργία αναβατήρων, τιμές και οδικές συνθήκες στην ιστοσελίδα του κέντρου.",
+        "route": [
+          "Από τη βάση δείτε ποιοι αναβατήρες και ποιες πίστες λειτουργούν.",
+          "Παρατηρήστε την πλαγιά από τον χώρο επισκεπτών και συνεχίστε προς το Περτούλι."
+        ],
+        "photo": "Από επιτρεπόμενο σημείο στη βάση βάλτε τη γραμμή του δάσους πίσω από τις πίστες για να φανεί η κλίση.",
+        "faq": {
+          "q": "Πού να πάω με κλειστούς αναβατήρες;",
+          "a": "Δείτε την ενημέρωση του κέντρου. Αν είναι κλειστή και η βάση, επισκεφθείτε την Ελάτη ή το Περτούλι."
+        }
+      },
+      "zh": {
+        "about": "滑雪中心位于海拔约1170至1340米的草甸边。站在底站，可以直接看出雪道怎样切进冷杉林，以及缆车从哪一段草甸升上山坡。",
+        "access": "自驾越过埃拉蒂，沿佩尔图利方向找滑雪中心路标。冬季出发前在雪场网站查当天缆车、票价和路况。",
+        "route": [
+          "先在底站确认当天开放的缆车和雪道。",
+          "从游客区看全坡，结束后再往佩尔图利村走。"
+        ],
+        "photo": "从底站允许停留的位置拍，让林缘成为雪道后景，能看出坡度。",
+        "faq": {
+          "q": "缆车停运还能去哪？",
+          "a": "按雪场当天的通行公告安排行程。底站也关闭时，可改去埃拉蒂或佩尔图利村。"
+        }
+      }
+    }
   },
   {
     "slug": "koziakas-refuge",
@@ -141,7 +428,48 @@
       "zh": "把草甸上方的山屋当作一段独立徒步。离开草甸前确认线路和留宿安排，按日照时间定好折返点。"
     },
     "credit": "Trail Path",
-    "photoSource": "https://www.trailpath.gr/en/astrapi-peak-koziakas-mountain/"
+    "photoSource": "https://www.trailpath.gr/en/astrapi-peak-koziakas-mountain/",
+    "guide": {
+      "en": {
+        "about": "The refuge stands near the E4 route below the Astrapi summit. The compact building sits where the forest begins to open into rock and grass, making a useful place to read the terrain before deciding whether to go farther.",
+        "access": "Drive to the trail approach by the Pertouli ski area. Treat the refuge as a walking destination. If you plan to stay, arrange access and a bed with the refuge first.",
+        "route": [
+          "From the meadow approach, pick up the signed route and set a turnaround time.",
+          "At the refuge terrace, reassess cloud, daylight and footing before continuing or returning."
+        ],
+        "photo": "From the approach path, look back for a frame with the refuge, fir trees and the rising limestone slope.",
+        "faq": {
+          "q": "Is the hut the same as the summit?",
+          "a": "The refuge is a separate stop below Astrapi. Allow extra time and check the weather before attempting the summit."
+        }
+      },
+      "el": {
+        "about": "Το καταφύγιο βρίσκεται κοντά στο Ε4, κάτω από την κορυφή Αστραπή. Το μικρό κτίριο στέκεται στο πέρασμα από το δάσος προς το βραχώδες, ανοιχτό έδαφος.",
+        "access": "Οδηγήστε στην αφετηρία κοντά στο χιονοδρομικό Περτουλίου. Συνεχίστε πεζή. Για διανυκτέρευση συνεννοηθείτε πρώτα με το καταφύγιο.",
+        "route": [
+          "Από τα λιβάδια βρείτε τη σηματοδότηση και ορίστε ώρα επιστροφής.",
+          "Στο καταφύγιο εκτιμήστε ξανά νέφωση, φως και έδαφος πριν συνεχίσετε ή γυρίσετε."
+        ],
+        "photo": "Από το μονοπάτι φωτογραφίστε το κτίριο μαζί με τα έλατα και την ασβεστολιθική πλαγιά.",
+        "faq": {
+          "q": "Το καταφύγιο είναι στην κορυφή;",
+          "a": "Βρίσκεται κάτω από την Αστραπή. Προβλέψτε περισσότερο χρόνο και ελέγξτε τον καιρό πριν συνεχίσετε στην κορυφή."
+        }
+      },
+      "zh": {
+        "about": "山屋位于阿斯特拉皮峰下方，靠近欧洲E4徒步线。这里正是林地过渡到草坡和岩面的地方，适合停下看清接下来会走进怎样的地形。",
+        "access": "开车到佩尔图利滑雪中心附近的步道入口，余下步行。留宿先向山屋确认开放、预订床位。",
+        "route": [
+          "从草甸找有标识的路线，并设好最晚折返时间。",
+          "抵达山屋后重新判断云层、日照和路面，再决定上行还是原路返回。"
+        ],
+        "photo": "在进山屋的步道上回身取景，把山屋、冷杉和上方石灰岩坡放进同一张照片。",
+        "faq": {
+          "q": "山屋就是峰顶吗？",
+          "a": "山屋在阿斯特拉皮峰下方。有意登顶要另外估算时间和天气。"
+        }
+      }
+    }
   },
   {
     "slug": "mpei-cave",
@@ -159,7 +487,48 @@
       "el": "Το σπήλαιο βρίσκεται στο ορεινό τοπίο γύρω από την Ελάτη. Οργανώστε την προσέγγιση με τοπικό οδηγό και σταματήστε στην είσοδο, εκτός αν έχετε οργανώσει σπηλαιολογική επίσκεψη.",
       "zh": "姆佩伊洞穴位于埃拉蒂一带的山地。找当地向导安排进山路线，一般游览走到洞口即可，进洞另约专业探洞活动。"
     },
-    "credit": "Ελικώνιοι Περιπατητές"
+    "credit": "Ελικώνιοι Περιπατητές",
+    "guide": {
+      "en": {
+        "about": "Water dissolved the limestone of Koziakas to form this cave around 1,220 metres above sea level. The dark opening and pale bedrock show where water found a passage through the mountain.",
+        "access": "Start in Elati and arrange the approach with a local guide. Treat the entrance as your walking objective unless you have arranged a guided caving visit.",
+        "route": [
+          "Use the trail access confirmed in Elati and stop at the stable ground outside the opening.",
+          "Look at the rock around the mouth and return by the same marked route."
+        ],
+        "photo": "Photograph the entrance from stable ground with a piece of the pale rock visible beside the opening.",
+        "faq": {
+          "q": "Should I use the map search as a hiking track?",
+          "a": "Use it to identify the destination. Arrange the walking approach in Elati with someone familiar with the terrain."
+        }
+      },
+      "el": {
+        "about": "Το νερό διέλυσε τον ασβεστόλιθο του Κόζιακα και σχημάτισε το σπήλαιο σε υψόμετρο περίπου 1.220 μέτρων. Το σκοτεινό στόμιο και το ανοιχτόχρωμο πέτρωμα δείχνουν τη δίοδο που άνοιξε το νερό.",
+        "access": "Ξεκινήστε από την Ελάτη και κανονίστε την πρόσβαση με τοπικό οδηγό. Βάλτε ως στόχο το στόμιο, εκτός αν έχετε οργανώσει σπηλαιολογική επίσκεψη.",
+        "route": [
+          "Ακολουθήστε την πρόσβαση που επιβεβαιώσατε στην Ελάτη ως το σταθερό έδαφος έξω από την είσοδο.",
+          "Παρατηρήστε το πέτρωμα και επιστρέψτε από την ίδια σηματοδοτημένη διαδρομή."
+        ],
+        "photo": "Φωτογραφίστε από σταθερό έδαφος ώστε να φαίνεται και ο ανοιχτόχρωμος βράχος δίπλα στο στόμιο.",
+        "faq": {
+          "q": "Αρκεί η πινέζα ως πεζοπορική διαδρομή;",
+          "a": "Χρησιμοποιήστε την για τον προορισμό και κανονίστε την πρόσβαση στην Ελάτη με γνώστη της περιοχής."
+        }
+      },
+      "zh": {
+        "about": "水逐步溶蚀科济阿卡斯的石灰岩，在约1220米海拔处穿出洞道。站在外面看暗色洞口与浅色岩壁的交界，容易理解水在山体中找到出口的过程。",
+        "access": "从埃拉蒂出发，向当地向导确认步道入口。普通步行安排到洞口为止，入洞另约有装备的向导。",
+        "route": [
+          "走向导确认的路线，到洞口外稳固的地面停下。",
+          "看洞口旁的岩壁，再循标识原路下山。"
+        ],
+        "photo": "站稳后沿洞口侧方取景，留出一块浅色岩壁衬托洞口。",
+        "faq": {
+          "q": "能直接跟着地图点位徒步吗？",
+          "a": "地图点位用来辨认目的地，实际进山路线在埃拉蒂向熟悉地形的向导确认。"
+        }
+      }
+    }
   },
   {
     "slug": "trikala-central-bridge",
@@ -177,7 +546,48 @@
       "el": "Η κεντρική διάβαση του Ληθαίου λέγεται και Γαλλική Γέφυρα. Πλησιάστε από την οδό Ασκληπιού και κατεβείτε στον παραποτάμιο περίπατο για να δείτε τη γέφυρα από το πλάι.",
       "zh": "利泰奥斯河上的中央桥也叫法国桥。由阿斯克利皮乌步行街走到桥头，再下到河岸步道从侧面看桥身。"
     },
-    "credit": "athanasiosvassos"
+    "credit": "athanasiosvassos",
+    "guide": {
+      "en": {
+        "about": "French engineers completed the crossing in 1888. Its ironwork links the central square with Asklipiou Street, and you can read the span most clearly from the riverbank.",
+        "access": "From Pyli drive to central Trikala, then walk from Plateia Iroon Polytechniou. Asklipiou Street is best approached on foot.",
+        "route": [
+          "Cross from the square to the pedestrian street.",
+          "Follow the riverbank to the separate Asklipiou Bridge."
+        ],
+        "photo": "From the promenade frame the iron parapet and its reflection together.",
+        "faq": {
+          "q": "How do I tell it apart from Asklipiou Bridge?",
+          "a": "The Central Bridge links the main square to the pedestrian street. Look for the Asclepius statue on the separate crossing nearby."
+        }
+      },
+      "el": {
+        "about": "Γάλλοι μηχανικοί ολοκλήρωσαν τη γέφυρα το 1888. Η μεταλλική κατασκευή συνδέει την κεντρική πλατεία με την Ασκληπιού και διακρίνεται καλύτερα από την όχθη.",
+        "access": "Από την Πύλη οδηγήστε στο κέντρο των Τρικάλων και περπατήστε από την πλατεία Ηρώων Πολυτεχνείου. Η Ασκληπιού προσεγγίζεται καλύτερα με τα πόδια.",
+        "route": [
+          "Περάστε από την πλατεία στον πεζόδρομο.",
+          "Συνεχίστε στην όχθη προς τη χωριστή Γέφυρα Ασκληπιού."
+        ],
+        "photo": "Από τον περίπατο βάλτε στο κάδρο το μεταλλικό κιγκλίδωμα και την αντανάκλασή του.",
+        "faq": {
+          "q": "Πώς τη διακρίνω από τη Γέφυρα Ασκληπιού;",
+          "a": "Η Κεντρική Γέφυρα συνδέει την πλατεία με τον πεζόδρομο. Το άγαλμα βρίσκεται στη χωριστή γειτονική διάβαση."
+        }
+      },
+      "zh": {
+        "about": "法国工程师于1888年完成这座桥。它把中央广场和阿斯克利皮乌街连起来，站在河岸侧看，更容易分辨铁构件与桥面怎样接合。",
+        "access": "从皮利开车到特里卡拉市中心，再由理工学院英雄广场步行前往。阿斯克利皮乌街适合留给步行。",
+        "route": [
+          "从中央广场过桥至步行街。",
+          "沿河再走到独立的阿斯克利皮乌桥。"
+        ],
+        "photo": "在河岸步道把铁栏杆和水面倒影放在同一张图里。",
+        "faq": {
+          "q": "怎样区分中央桥和阿斯克利皮乌桥？",
+          "a": "连着广场和步行街的是中央桥。有医神雕像的是旁边另一座桥。"
+        }
+      }
+    }
   },
   {
     "slug": "trikala-fortress",
@@ -195,7 +605,48 @@
       "el": "Ανηφορίστε από το Βαρούσι προς το φρούριο πάνω από την παλιά πόλη. Ακολουθήστε τα τείχη προς το ρολόι για θέα στα Τρίκαλα και κατεβείτε ξανά στα παλιά στενά.",
       "zh": "从瓦鲁西老城上坡到城堡，沿城墙朝钟楼走，可以俯瞰特里卡拉。看完走原坡下山接老城街巷。"
     },
-    "credit": "fotis_passos"
+    "credit": "fotis_passos",
+    "guide": {
+      "en": {
+        "about": "The Byzantine fortress occupies the hill above the old quarter. Its walls and the much later clock tower show how the same hill served defence and then became a landmark for the city below.",
+        "access": "Walk up from Varousi in shoes suited to sloping stone. Allow enough daylight for the descent and check access to the tower separately.",
+        "route": [
+          "Climb from Varousi to the outer wall.",
+          "Follow the open route toward the clock tower, then return downhill before dark."
+        ],
+        "photo": "Look for a terrace view with the clock tower at one side and the roofs below.",
+        "faq": {
+          "q": "What if the clock tower is closed?",
+          "a": "Keep the walls and the hill approach on your walk. Check the tower entrance separately when it is your main reason for visiting."
+        }
+      },
+      "el": {
+        "about": "Το βυζαντινό φρούριο δεσπόζει πάνω από το Βαρούσι. Τα τείχη και το μεταγενέστερο ρολόι δείχνουν πώς ο αμυντικός λόφος έγινε ορόσημο της πόλης.",
+        "access": "Ανηφορίστε από το Βαρούσι με παπούτσια κατάλληλα για πέτρα. Προβλέψτε φως για την κατάβαση και ελέγξτε χωριστά την πρόσβαση στο ρολόι.",
+        "route": [
+          "Ανεβείτε από το Βαρούσι μέχρι το εξωτερικό τείχος.",
+          "Ακολουθήστε την ανοιχτή διαδρομή προς το ρολόι και κατεβείτε πριν νυχτώσει."
+        ],
+        "photo": "Από ανοιχτό σημείο βάλτε το ρολόι στο πλάι του κάδρου και τις στέγες χαμηλά.",
+        "faq": {
+          "q": "Τι κάνω αν το ρολόι είναι κλειστό;",
+          "a": "Κρατήστε στον περίπατο τα τείχη και την ανηφόρα. Ελέγξτε χωριστά την είσοδο αν το ρολόι είναι ο βασικός σας στόχος."
+        }
+      },
+      "zh": {
+        "about": "拜占庭城堡占据老城上方的山丘。旧城墙是防御工事，后建的钟楼则成了山下城市的地标，站在坡上能同时看见两段历史。",
+        "access": "穿适合石坡的鞋，从瓦鲁西步行上山。单独确认钟楼是否开放，并在天黑前下坡。",
+        "route": [
+          "从瓦鲁西走到外城墙。",
+          "沿开放通道去钟楼，再趁天亮回老城。"
+        ],
+        "photo": "找开阔的平台，让钟楼居于画面一侧，把山下屋顶留在下方。",
+        "faq": {
+          "q": "钟楼不开放还值得上去吗？",
+          "a": "可把重点放在上山路和可到达的城墙段。专程看钟楼则提前查入口开放。"
+        }
+      }
+    }
   },
   {
     "slug": "matsopoulos-mill",
@@ -213,7 +664,48 @@
       "el": "Δείτε πρώτα το μέγεθος των κτιρίων του παλιού βιομηχανικού μύλου και έπειτα περπατήστε στον περιβάλλοντα χώρο. Την περίοδο του Μύλου των Ξωτικών ακολουθήστε την είσοδο και το πρόγραμμα της γιορτής.",
       "zh": "先在外面看老工业磨坊建筑的体量，再逛周围园区。遇到精灵磨坊节期间，按活动入口和场次安排停留。"
     },
-    "credit": "thbiris"
+    "credit": "thbiris",
+    "guide": {
+      "en": {
+        "about": "Ioannis Matsopoulos gave the industrial complex to the city. Its machinery helps explain how grain moved through a multistorey mill. From outside, count the window levels to see the scale of the operation.",
+        "access": "Use the Matsopoulos Mill entrance on the south-west side of the centre. Look for event-specific access during the Mill of the Elves festival.",
+        "route": [
+          "Walk the outer frontage and look at the brick and stone details.",
+          "Continue to the machinery exhibition when open, then return through the park."
+        ],
+        "photo": "Take the exterior from across the forecourt to fit the building’s height in one shot.",
+        "faq": {
+          "q": "Can I see the mill during the Christmas event?",
+          "a": "Festival access and the industrial exhibition have separate arrangements. Check the event programme if your main goal is the old machinery."
+        }
+      },
+      "el": {
+        "about": "Ο Ιωάννης Ματσόπουλος δώρισε το βιομηχανικό συγκρότημα στην πόλη. Τα μηχανήματα δείχνουν πώς περνούσε το σιτάρι από τα επίπεδα του μύλου. Μετρήστε τις σειρές παραθύρων για να φανεί η κλίμακα.",
+        "access": "Χρησιμοποιήστε την είσοδο νοτιοδυτικά του κέντρου. Στον Μύλο των Ξωτικών ακολουθήστε τη σήμανση της εκδήλωσης.",
+        "route": [
+          "Περπατήστε στην πρόσοψη και δείτε τη συνύπαρξη πλίνθων και πέτρας.",
+          "Δείτε τα μηχανήματα όταν είναι ανοιχτά και επιστρέψτε μέσα από το πάρκο."
+        ],
+        "photo": "Φωτογραφίστε απέναντι από την πρόσοψη για να χωρέσει όλο το ύψος.",
+        "faq": {
+          "q": "Μπορώ να δω τον μύλο στη γιορτή των Χριστουγέννων;",
+          "a": "Η γιορτή και η βιομηχανική έκθεση έχουν χωριστές ρυθμίσεις. Δείτε το πρόγραμμα αν σας ενδιαφέρουν τα μηχανήματα."
+        }
+      },
+      "zh": {
+        "about": "约安尼斯·马措普洛斯将工业建筑群赠给市政府。馆内机械讲清谷物怎样在多层磨坊里一层层加工，室外则可从成排窗户看出当年厂房的规模。",
+        "access": "从特里卡拉市中心往西南到磨坊入口。精灵磨坊节期间按活动标识进场。",
+        "route": [
+          "沿外立面走，近看砖和石材的交接。",
+          "机械展开放时进去看看，再穿园区返回。"
+        ],
+        "photo": "在前院对面拍全立面，给多层窗户留够画面高度。",
+        "faq": {
+          "q": "圣诞活动期间能看磨坊吗？",
+          "a": "节庆入园和工业展参观各有安排。主要想看老机械的话，先看活动期间的开放项目。"
+        }
+      }
+    }
   },
   {
     "slug": "agios-georgios-park",
@@ -231,7 +723,48 @@
       "el": "Χρησιμοποιήστε αυτόν τον χώρο πρασίνου για ένα διάλειμμα ανάμεσα στα αξιοθέατα της πόλης. Ξεκινήστε με μικρό περίπατο κάτω από τα δέντρα και συνεχίστε σε μεγαλύτερο γύρο αν θέλετε περισσότερο χρόνο έξω.",
       "zh": "城市观光中想歇脚，可以在这里的树荫下走一小段。同行者想多待一会儿，再沿园路多绕一圈。"
     },
-    "credit": "argyrokaranika"
+    "credit": "argyrokaranika",
+    "guide": {
+      "en": {
+        "about": "This Trikala recreation park combines tall shade trees and lawns with areas for exercise. The tree-lined paths give families an easy break between the city's built-up streets and its river sights.",
+        "access": "From central Trikala use the park pin and enter at an open public access point. Plan a daytime visit with children or a picnic.",
+        "route": [
+          "Begin on a shaded path near the entrance.",
+          "Loop by the open lawn and return along the main path."
+        ],
+        "photo": "From a path beside the lawn include a tree trunk on one side to frame the open green space.",
+        "faq": {
+          "q": "Which route works for a short family break?",
+          "a": "Start on the path closest to the lawn and return to the same entrance, leaving the sports areas to a longer stop."
+        }
+      },
+      "el": {
+        "about": "Το πάρκο συνδυάζει ψηλά σκιερά δέντρα, χλοοτάπητες και χώρους άσκησης. Οι διαδρομές ανάμεσα στα δέντρα προσφέρουν εύκολη στάση από την πόλη και το ποτάμι.",
+        "access": "Από το κέντρο χρησιμοποιήστε την πινέζα και μπείτε από ανοιχτή δημόσια είσοδο. Για παιδιά ή πικνίκ προτιμήστε την ημέρα.",
+        "route": [
+          "Αρχίστε από σκιασμένο μονοπάτι στην είσοδο.",
+          "Κάντε γύρο δίπλα στο γκαζόν και επιστρέψτε από τον κύριο διάδρομο."
+        ],
+        "photo": "Πλαισιώστε το γκαζόν με έναν κορμό στο πλάι του κάδρου.",
+        "faq": {
+          "q": "Ποια διαδρομή κάνει για σύντομη οικογενειακή στάση;",
+          "a": "Περπατήστε στο μονοπάτι δίπλα στο γκαζόν και γυρίστε από την ίδια είσοδο. Κρατήστε τους αθλητικούς χώρους για μεγαλύτερη στάση."
+        }
+      },
+      "zh": {
+        "about": "公园把高树、草坪与运动空间放在一起。市区看完建筑或沿河走累了，可以在连续的树荫下放慢步子。",
+        "access": "从特里卡拉市中心用公园点位导航，走开放的公共入口。带孩子或想野餐，留一段白天时间。",
+        "route": [
+          "由入口附近的树荫步道起步。",
+          "绕开阔草地走一圈，再从主路返回。"
+        ],
+        "photo": "从草坪边的步道拍，留一根近处树干给开阔草地作边框。",
+        "faq": {
+          "q": "带孩子短暂停留走哪段？",
+          "a": "选离草坪最近的步道，从同一个门进出。运动区留给时间更宽裕的时候。"
+        }
+      }
+    }
   },
   {
     "slug": "varousi",
@@ -249,7 +782,48 @@
       "el": "Ανεβείτε στα σοκάκια κάτω από το φρούριο και κοιτάξτε τις προεξοχές στους ορόφους των παραδοσιακών σπιτιών. Είναι συνοικία κατοικίας, οπότε φωτογραφίστε τις λεπτομέρειες από τον δημόσιο δρόμο.",
       "zh": "沿城堡下方的小巷上坡，留意传统住宅挑出的上层。这里是居民区，从公共街道拍建筑细节即可。"
     },
-    "credit": "vasoxalimourda"
+    "credit": "vasoxalimourda",
+    "guide": {
+      "en": {
+        "about": "Below the fortress, traditional houses stand close on narrow sloping lanes. Look at the stone lower walls and upper floors that project into the street, giving a little more room upstairs.",
+        "access": "Walk uphill from central Trikala. The lanes are better explored on foot, and the houses are still homes.",
+        "route": [
+          "Take a lower lane toward the fortress and keep to the public street.",
+          "At a bend look back down the lane, then continue toward the castle approach."
+        ],
+        "photo": "Use a bend where two projecting upper floors frame the sky, keeping windows and residents out of close-up shots.",
+        "faq": {
+          "q": "Is Varousi a through-route to the castle?",
+          "a": "Yes. Choose an uphill lane and allow time for the uneven stones. Follow the public route where small lanes end at private doors."
+        }
+      },
+      "el": {
+        "about": "Κάτω από το κάστρο τα παραδοσιακά σπίτια πυκνώνουν στα επικλινή στενά. Δείτε την πέτρινη βάση και τους ορόφους που προεξέχουν για περισσότερο χώρο.",
+        "access": "Ανηφορίστε με τα πόδια από το κέντρο. Τα στενά είναι για περίπατο και τα σπίτια κατοικούνται.",
+        "route": [
+          "Πάρτε ένα χαμηλό στενό προς το κάστρο και μείνετε στον δημόσιο δρόμο.",
+          "Σε μια στροφή κοιτάξτε πίσω και συνεχίστε προς την πρόσβαση του κάστρου."
+        ],
+        "photo": "Βρείτε στροφή όπου δύο προεξοχές πλαισιώνουν τον ουρανό και αποφύγετε κοντινά σε παράθυρα και κατοίκους.",
+        "faq": {
+          "q": "Περνάω από το Βαρούσι για το κάστρο;",
+          "a": "Ναι. Διαλέξτε ανηφορικό στενό, υπολογίστε το ανώμαλο έδαφος και μείνετε στους δημόσιους δρόμους."
+        }
+      },
+      "zh": {
+        "about": "城堡下方，传统民居贴着狭窄坡巷排开。看石砌底层和伸到街上的上层，两栋房子之间的天空越走越窄，也能看出当年怎样在有限地面上多腾一点居住空间。",
+        "access": "从特里卡拉市中心徒步上坡。小巷适合走路，沿途房屋仍是居民的家。",
+        "route": [
+          "从低处选一条朝城堡方向的小巷，沿公共路面上行。",
+          "到转角回望巷道，再接城堡入口方向。"
+        ],
+        "photo": "找两个出挑上层夹住天空的转角，避开对着窗户和居民近拍。",
+        "faq": {
+          "q": "瓦鲁西能接上城堡吗？",
+          "a": "可以选一条上坡巷走过去。旧石路凹凸不平，遇到民居门口就走可通行的公共街道。"
+        }
+      }
+    }
   },
   {
     "slug": "manavika",
@@ -267,7 +841,48 @@
       "el": "Κάντε στάση για φαγητό στην παλιά συνοικία της λαχαναγοράς. Περπατήστε στα στενά με τα εστιατόρια, αναζητήστε τη μεγάλη τοιχογραφία και συνεχίστε προς το Βαρούσι ή τον Ληθαίο.",
       "zh": "把过去的蔬果市场街区安排成用餐站。先逛餐馆小巷，找街上的大型壁画，吃完可往瓦鲁西老城或利泰奥斯河继续走。"
     },
-    "credit": "giannis_chatzopoulos"
+    "credit": "giannis_chatzopoulos",
+    "guide": {
+      "en": {
+        "about": "The quarter takes its name from its produce shops. Old market lanes now lead past restaurants and a large mural that plays with the proportions of a real building facade.",
+        "access": "Walk in from the Central Bridge rather than trying to park in the small lanes. For a quieter architectural walk, arrive before the main dinner rush.",
+        "route": [
+          "Enter the former market lanes and find the mural.",
+          "Double back for a meal or continue uphill toward Varousi."
+        ],
+        "photo": "Step back across the lane so the mural and the edge of the real wall appear together.",
+        "faq": {
+          "q": "Can I combine the mural with a meal?",
+          "a": "Visit the mural before choosing a table. The restaurant lanes and the mural fit in one short walking circuit."
+        }
+      },
+      "el": {
+        "about": "Τα Μανάβικα πήραν το όνομά τους από τα καταστήματα οπωροκηπευτικών. Στα στενά της παλιάς αγοράς υπάρχουν εστιατόρια και μια μεγάλη τοιχογραφία που μιμείται την πρόσοψη κτιρίου.",
+        "access": "Ελάτε πεζή από την Κεντρική Γέφυρα. Για πιο ήσυχη βόλτα προτιμήστε την ώρα πριν γεμίσουν τα εστιατόρια.",
+        "route": [
+          "Μπείτε στα στενά της παλιάς αγοράς και βρείτε την τοιχογραφία.",
+          "Γυρίστε για φαγητό ή ανηφορίστε προς το Βαρούσι."
+        ],
+        "photo": "Περάστε απέναντι ώστε να φαίνεται η ζωγραφιά μαζί με την άκρη του πραγματικού τοίχου.",
+        "faq": {
+          "q": "Συνδυάζεται η τοιχογραφία με φαγητό;",
+          "a": "Δείτε την τοιχογραφία πριν καθίσετε. Τα εστιατόρια και η ζωγραφιά χωρούν στον ίδιο σύντομο περίπατο."
+        }
+      },
+      "zh": {
+        "about": "马纳维卡这个名字来自过去卖蔬果的店铺。旧市场巷子如今通向餐馆，一幅大壁画把墙画成仿佛真有窗户和阳台的立面。",
+        "access": "由中央桥步行进入。若想慢慢看街景，选餐馆晚餐高峰前。",
+        "route": [
+          "走进旧市场街巷找壁画。",
+          "回头就餐，或继续往瓦鲁西老城上坡。"
+        ],
+        "photo": "退到街对面，把壁画连同真实墙面的边缘一起拍进去。",
+        "faq": {
+          "q": "壁画和用餐怎么排？",
+          "a": "先走一圈找壁画，再挑想坐的餐馆。两处都在同一片旧市场街巷里。"
+        }
+      }
+    }
   },
   {
     "slug": "tsitsanis-museum",
@@ -285,7 +900,48 @@
       "el": "Γνωρίστε τον Τρικαλινό μουσικό Βασίλη Τσιτσάνη στο συγκρότημα των πρώην φυλακών. Αφιερώστε χρόνο στα μουσικά εκθέματα και κρατήστε το κοντινό Κουρσούμ Τζαμί για ξεχωριστή στάση.",
       "zh": "在旧监狱建筑群里了解特里卡拉音乐家瓦西利斯·齐察尼斯。给音乐展陈多留一点时间，再另走一站去附近的库尔苏姆清真寺。"
     },
-    "credit": "simos__dimitrios"
+    "credit": "simos__dimitrios",
+    "guide": {
+      "en": {
+        "about": "The museum presents Vassilis Tsitsanis and the music associated with him inside Trikala’s former prison complex. The preserved fabric of the old buildings gives the music displays an unusual setting.",
+        "access": "Walk from the Lithaios toward the former prison complex. Look up the centre’s hours and allow a separate stop for the mosque next door.",
+        "route": [
+          "Identify the entrance to the music museum inside the complex.",
+          "Spend time with the exhibits, then look at the surrounding buildings from the courtyard."
+        ],
+        "photo": "From the public courtyard photograph the museum frontage with part of the old complex in frame.",
+        "faq": {
+          "q": "Should I use the mosque entrance?",
+          "a": "Use the museum entrance in the former prison complex. The Ottoman mosque is a separate visit beside it."
+        }
+      },
+      "el": {
+        "about": "Το μουσείο παρουσιάζει τον Βασίλη Τσιτσάνη και τη μουσική του στο συγκρότημα των πρώην φυλακών. Τα διατηρημένα κτίρια δίνουν ιδιαίτερο πλαίσιο στα μουσικά εκθέματα.",
+        "access": "Περπατήστε από τον Ληθαίο προς τις πρώην φυλακές. Δείτε το ωράριο του κέντρου και υπολογίστε χωριστή στάση στο γειτονικό τζαμί.",
+        "route": [
+          "Βρείτε την είσοδο του μουσείου στο συγκρότημα.",
+          "Δείτε τα εκθέματα και μετά παρατηρήστε τα γύρω κτίρια από την αυλή."
+        ],
+        "photo": "Από τη δημόσια αυλή φωτογραφίστε την πρόσοψη μαζί με μέρος του παλιού συγκροτήματος.",
+        "faq": {
+          "q": "Να μπω από το τζαμί;",
+          "a": "Χρησιμοποιήστε την είσοδο του μουσείου στις πρώην φυλακές. Το οθωμανικό τέμενος είναι χωριστή επίσκεψη δίπλα."
+        }
+      },
+      "zh": {
+        "about": "馆内讲的是瓦西利斯·齐察尼斯和他的音乐，展览设在特里卡拉旧监狱建筑群内。先认清旧建筑的格局，再进展厅，会感受到老房子与室内音乐展陈的变化。",
+        "access": "从利泰奥斯河步行到旧监狱建筑群。先查展馆开放时间，隔壁清真寺单独留一站。",
+        "route": [
+          "进建筑群后先找音乐馆入口。",
+          "慢慢看音乐展，出来再从院落看周围旧建筑。"
+        ],
+        "photo": "在公共院落取景，把展馆正面和一部分旧建筑群放在同一画面。",
+        "faq": {
+          "q": "博物馆从清真寺进去吗？",
+          "a": "音乐馆走旧监狱建筑群的馆方入口。清真寺就在附近，可以另走一站。"
+        }
+      }
+    }
   },
   {
     "slug": "kursum-mosque",
@@ -303,7 +959,48 @@
       "el": "Το οθωμανικό μνημείο ονομάζεται και Τζαμί του Οσμάν Σαχ. Περπατήστε εξωτερικά για να δείτε τον μεγάλο τρούλο και παρατηρήστε το μαυσωλείο δίπλα του.",
       "zh": "这座奥斯曼时期清真寺也叫奥斯曼沙阿清真寺。从室外绕看大圆顶，留意旁边的陵墓。"
     },
-    "credit": "tsironispanagiotis"
+    "credit": "tsironispanagiotis",
+    "guide": {
+      "en": {
+        "about": "The Ottoman mosque bears the name of Osman Shah and is known for the large lead-covered dome. The small neighbouring mausoleum gives a useful comparison of scale and form.",
+        "access": "Approach on foot from the Tsitsanis Museum area. Plan for exterior viewing and follow the heritage authority’s opening notice if you intend to enter.",
+        "route": [
+          "First view the whole dome from the open space outside.",
+          "Move to the side to see the mausoleum, then continue toward the river."
+        ],
+        "photo": "Photograph from across the lawn so both buildings appear with space between them.",
+        "faq": {
+          "q": "What is the small building beside the mosque?",
+          "a": "It is a mausoleum. From the outside, compare its roof and masonry with the much larger prayer hall."
+        }
+      },
+      "el": {
+        "about": "Το οθωμανικό τέμενος του Οσμάν Σαχ ξεχωρίζει για τον μεγάλο μολυβδοσκέπαστο τρούλο του. Το μικρό γειτονικό μαυσωλείο προσφέρεται για σύγκριση κλίμακας και μορφής.",
+        "access": "Ελάτε πεζή από την περιοχή του Μουσείου Τσιτσάνη. Δείτε το εξωτερικό και συμβουλευτείτε την ανακοίνωση της αρχαιολογικής υπηρεσίας αν θέλετε να μπείτε.",
+        "route": [
+          "Δείτε ολόκληρο τον τρούλο από τον ανοιχτό χώρο.",
+          "Πηγαίνετε στο πλάι για το μαυσωλείο και συνεχίστε προς το ποτάμι."
+        ],
+        "photo": "Από την απέναντι πλευρά του γκαζόν χωρέστε και τα δύο κτίρια με χώρο ανάμεσά τους.",
+        "faq": {
+          "q": "Τι είναι το μικρό κτίσμα δίπλα στο τζαμί;",
+          "a": "Είναι μαυσωλείο. Συγκρίνετε εξωτερικά τη στέγη και την τοιχοποιία με τον μεγαλύτερο χώρο προσευχής."
+        }
+      },
+      "zh": {
+        "about": "这座奥斯曼清真寺以奥斯曼沙阿命名，最醒目的是覆铅大圆顶。旁边体量小得多的陵墓，正好可以比较两座建筑的形态与尺度。",
+        "access": "从齐察尼斯博物馆一带步行前往，先安排外观游览。打算入内时看古物局的开放公告。",
+        "route": [
+          "从外面开阔处看完整的大圆顶。",
+          "走到侧面看陵墓，再向河边继续。"
+        ],
+        "photo": "隔草坪取景，让圆顶和陵墓之间留出空隙，以便看清各自轮廓。",
+        "faq": {
+          "q": "清真寺旁的小建筑是什么？",
+          "a": "那是陵墓。从外面就能比较它的屋顶和墙体与大礼拜厅的区别。"
+        }
+      }
+    }
   },
   {
     "slug": "trikala-sports-museum",
@@ -321,7 +1018,48 @@
       "el": "Συνδέστε την εποχή των σύγχρονων Ολυμπιακών Αγώνων με τις ιστορίες Τρικαλινών αθλητών. Ξεκινήστε από το χρονολόγιο και συγκρίνετε αναμνηστικά από διαφορετικές γενιές.",
       "zh": "在馆里把现代奥运史和特里卡拉本地运动员的经历串起来。先按时间线看，再比较不同年代的纪念物。"
     },
-    "credit": "Δήμος Τρικκαίων"
+    "credit": "Δήμος Τρικκαίων",
+    "guide": {
+      "en": {
+        "about": "The municipal collection in the two-storey Kastrakideio follows local sport from football to mountaineering. The exhibits place Trikala athletes in the context of modern Olympic history.",
+        "access": "Use the Kastrakideio address on Kapodistriou Street and check the museum’s opening before making a separate trip.",
+        "route": [
+          "Identify the museum signage on the street facade.",
+          "Follow the displays from the historical material to individual athletic achievements."
+        ],
+        "photo": "Across the street take a photograph of the facade and sign, then check the rules for display photography.",
+        "faq": {
+          "q": "Is there a museum building name to look for?",
+          "a": "Look for Kastrakideio on Kapodistriou Street, then check the signage for the municipal sports collection."
+        }
+      },
+      "el": {
+        "about": "Η δημοτική συλλογή στο διώροφο Καστρακίδειο καλύπτει τον τοπικό αθλητισμό από το ποδόσφαιρο μέχρι την ορειβασία. Τα εκθέματα συνδέουν τους Τρικαλινούς αθλητές με τη σύγχρονη ολυμπιακή ιστορία.",
+        "access": "Χρησιμοποιήστε τη διεύθυνση στην οδό Καποδιστρίου και ελέγξτε το ωράριο πριν πάτε ειδικά για το μουσείο.",
+        "route": [
+          "Βρείτε τη σήμανση του μουσείου στην πρόσοψη.",
+          "Περάστε από τα ιστορικά τεκμήρια στα ατομικά επιτεύγματα."
+        ],
+        "photo": "Φωτογραφίστε την πρόσοψη από απέναντι και δείτε τους κανόνες για φωτογραφίες στα εκθέματα.",
+        "faq": {
+          "q": "Ποιο όνομα κτιρίου να αναζητήσω;",
+          "a": "Αναζητήστε το Καστρακίδειο στην Καποδιστρίου και δείτε τη σήμανση της δημοτικής αθλητικής συλλογής."
+        }
+      },
+      "zh": {
+        "about": "市立馆藏设在两层的卡斯特拉基迪奥大楼里。展览从足球讲到登山，把特里卡拉运动员的成绩放在现代奥运历史中看。",
+        "access": "按卡波迪斯特里乌街的博物馆点位找两层楼，专程前往前先查开馆。",
+        "route": [
+          "从街上辨认外墙的馆名。",
+          "看过历史资料，再接着看当地选手的个人成就。"
+        ],
+        "photo": "从街对面拍外立面和馆名，进馆再按展柜拍照规则走。",
+        "faq": {
+          "q": "找馆时要认哪座楼？",
+          "a": "去卡波迪斯特里乌街找卡斯特拉基迪奥大楼，再看门外的市立体育馆藏标识。"
+        }
+      }
+    }
   },
   {
     "slug": "profitis-ilias-hill",
@@ -339,7 +1077,48 @@
       "el": "Ανηφορίστε στον δασωμένο λόφο πάνω από τα Τρίκαλα για μια ήσυχη βόλτα. Διαλέξτε σύντομη διαδρομή με επιστροφή γύρω από το εκκλησάκι και αφήστε χρόνο για την ανάβαση από την παλιά πόλη.",
       "zh": "上到树木覆盖的山丘，在市区上方换个节奏。绕小教堂附近走一段原路往返，从老城出发要给上坡多留时间。"
     },
-    "credit": "areti___p"
+    "credit": "areti___p",
+    "guide": {
+      "en": {
+        "about": "The wooded hill north of the centre is named for Prophet Elijah. Its chapel and paths make this a quieter stop after the busy lanes below.",
+        "access": "Walk uphill from the old town if you want the climb. For a shorter loop, begin near the chapel and return by the same path.",
+        "route": [
+          "Use the chapel as the landmark for your turnaround.",
+          "Walk a short stretch under the trees and retrace it to the approach."
+        ],
+        "photo": "Frame the path as it rises between the trunks, with the chapel in the distance if visible.",
+        "faq": {
+          "q": "Can I pair this walk with the fortress?",
+          "a": "Yes. Walk the fortress first, then allow a separate uphill stretch for the wooded hill and a daylight return."
+        }
+      },
+      "el": {
+        "about": "Ο δασωμένος λόφος βόρεια του κέντρου φέρει το όνομα του Προφήτη Ηλία. Το εκκλησάκι και τα μονοπάτια προσφέρουν ήρεμη στάση μετά τα στενά της πόλης.",
+        "access": "Ανηφορίστε από την παλιά πόλη ή αρχίστε κοντά στο εκκλησάκι για πιο σύντομο περίπατο με επιστροφή.",
+        "route": [
+          "Χρησιμοποιήστε το εκκλησάκι ως σημείο αναφοράς.",
+          "Περπατήστε λίγο κάτω από τα δέντρα και γυρίστε από το ίδιο μονοπάτι."
+        ],
+        "photo": "Φωτογραφίστε την ανηφόρα ανάμεσα στους κορμούς και βάλτε το εκκλησάκι μακριά στο κάδρο αν φαίνεται.",
+        "faq": {
+          "q": "Συνδυάζεται με το φρούριο;",
+          "a": "Ναι. Δείτε πρώτα το φρούριο και υπολογίστε χωριστή ανηφόρα για τον δασωμένο λόφο και επιστροφή με φως."
+        }
+      },
+      "zh": {
+        "about": "市中心北侧这座林坡因先知以利亚得名。小教堂和林间步道提供了从老城街巷走向安静林地的一段短行程。",
+        "access": "想走上坡就从老城起步。想走短线可从小教堂附近开始，循原路折返。",
+        "route": [
+          "先认准小教堂作为参照。",
+          "在树下走一小段，再循原来的步道回入口。"
+        ],
+        "photo": "从树干之间拍上坡路径，能看见小教堂时可把它放在远景。",
+        "faq": {
+          "q": "能和城堡排成一段步行吗？",
+          "a": "可以先看城堡，再为林坡单独留出一段上坡时间，趁天亮回市区。"
+        }
+      }
+    }
   },
   {
     "slug": "trikala-synagogue",
@@ -356,6 +1135,47 @@
       "en": "This synagogue is a point of reference for the city's Jewish community. Arrange an interior visit with the community and use the surrounding streets to place the building in the old city.",
       "el": "Η συναγωγή αποτελεί σημείο αναφοράς για την εβραϊκή κοινότητα της πόλης. Κανονίστε επίσκεψη στο εσωτερικό με την κοινότητα και περπατήστε στα γύρω στενά της παλιάς πόλης.",
       "zh": "犹太会堂是了解当地犹太社群的地点。入内参观可先联系社群，再走走周围老街，看看会堂与街区的关系。"
+    },
+    "guide": {
+      "en": {
+        "about": "Kal Kadosh Yavanim is the surviving Romaniote synagogue of the former Jewish quarter. Rebuilt in the early twentieth century and subsequently restored, its simple stone exterior stands on Athanasiou Diakou Street.",
+        "access": "Walk into the former Jewish quarter from the centre. Ask the Jewish Community of Trikala about interior visits before you go.",
+        "route": [
+          "Find the facade on Athanasiou Diakou Street.",
+          "Follow the public streets toward Kondyli to see the setting of the old quarter."
+        ],
+        "photo": "From the street frame the full facade discreetly and follow the community’s instructions indoors.",
+        "faq": {
+          "q": "What name identifies the synagogue?",
+          "a": "Look for Kal Kadosh Yavanim, the Romaniote congregation’s synagogue on Athanasiou Diakou Street."
+        }
+      },
+      "el": {
+        "about": "Η Καλ Καντός Γιαβανίμ είναι η σωζόμενη ρωμανιώτικη συναγωγή της παλιάς εβραϊκής συνοικίας. Ανοικοδομήθηκε στις αρχές του 20ού αιώνα και αργότερα αποκαταστάθηκε. Η λιτή πέτρινη πρόσοψη βρίσκεται στην Αθανασίου Διάκου.",
+        "access": "Περπατήστε από το κέντρο και ρωτήστε την Ισραηλιτική Κοινότητα Τρικάλων πριν πάτε για το εσωτερικό.",
+        "route": [
+          "Βρείτε την πρόσοψη στην Αθανασίου Διάκου.",
+          "Συνεχίστε από δημόσιους δρόμους προς την Κονδύλη για να δείτε την παλιά συνοικία."
+        ],
+        "photo": "Φωτογραφίστε διακριτικά την πρόσοψη από τον δρόμο και ακολουθήστε τις οδηγίες της κοινότητας στο εσωτερικό.",
+        "faq": {
+          "q": "Με ποιο όνομα θα τη βρω;",
+          "a": "Αναζητήστε την Καλ Καντός Γιαβανίμ, τη ρωμανιώτικη συναγωγή στην Αθανασίου Διάκου."
+        }
+      },
+      "zh": {
+        "about": "卡尔卡多什亚瓦尼姆是旧犹太街区留存的罗马尼奥特会堂，20世纪初重建，后来又经修复。朴素的石砌外墙正对阿塔纳西乌·迪亚库街。",
+        "access": "从市中心步行进旧犹太街区。想入内，提前联系特里卡拉犹太社群。",
+        "route": [
+          "在阿塔纳西乌·迪亚库街找到石砌正面。",
+          "走公共街道往孔迪利街，辨认老街区的格局。"
+        ],
+        "photo": "从街上低调拍下完整立面，馆内遵从社群的拍照安排。",
+        "faq": {
+          "q": "地图用哪个旧名称识别会堂？",
+          "a": "找阿塔纳西乌·迪亚库街上的 Kal Kadosh Yavanim，即罗马尼奥特犹太会堂。"
+        }
+      }
     }
   },
   {
@@ -374,7 +1194,48 @@
       "el": "Αναζητήστε το άγαλμα του Ασκληπιού πάνω από τον Ληθαίο. Ελάτε από την Κεντρική Γέφυρα μέσω του παραποτάμιου περιπάτου και σταθείτε στην όχθη για να δείτε μαζί το άγαλμα και το νερό.",
       "zh": "在这处利泰奥斯河渡点找医神阿斯克勒庇俄斯雕像。从中央桥沿河岸走来，到岸边停一停，把雕像和河水一起收进视野。"
     },
-    "credit": "@thankouk_"
+    "credit": "@thankouk_",
+    "guide": {
+      "en": {
+        "about": "The footbridge takes its identity from the statue of Asclepius, the healing god associated with ancient Trikke. The neighbouring Central Bridge gives a clear opposing view of sculpture, bridge and the river below.",
+        "access": "Go on foot along the Lithaios from the central square. Use the Asclepius statue as the landmark for the correct crossing.",
+        "route": [
+          "Look over from the Central Bridge to pick out the statue.",
+          "Follow the bank to the statue bridge and turn back toward the central span."
+        ],
+        "photo": "Take the side view from the riverbank, keeping the sculpture above the line of the parapet.",
+        "faq": {
+          "q": "Which side has the clearest statue view?",
+          "a": "Look across from the Central Bridge first. The statue and water read clearly from the opposite side."
+        }
+      },
+      "el": {
+        "about": "Η πεζογέφυρα ξεχωρίζει χάρη στο άγαλμα του Ασκληπιού, θεού της ίασης που συνδέεται με την αρχαία Τρίκκη. Από την Κεντρική Γέφυρα βλέπετε μαζί το άγαλμα, τη γέφυρα και το νερό.",
+        "access": "Περπατήστε δίπλα στον Ληθαίο από την κεντρική πλατεία, με σημείο αναφοράς το άγαλμα.",
+        "route": [
+          "Από την Κεντρική Γέφυρα εντοπίστε το άγαλμα απέναντι.",
+          "Πηγαίνετε δίπλα στην όχθη ως την πεζογέφυρα και κοιτάξτε πίσω προς την κεντρική διάβαση."
+        ],
+        "photo": "Φωτογραφίστε από την όχθη με το άγαλμα πάνω από τη γραμμή του κιγκλιδώματος.",
+        "faq": {
+          "q": "Από πού φαίνεται καθαρότερα το άγαλμα;",
+          "a": "Κοιτάξτε πρώτα από την Κεντρική Γέφυρα. Από απέναντι διακρίνονται μαζί το άγαλμα και το νερό."
+        }
+      },
+      "zh": {
+        "about": "这座桥因医神阿斯克勒庇俄斯雕像而好认。医神与古特里刻的传说相连，从旁边中央桥望过来，能同时看到雕像、人行桥和下方河水。",
+        "access": "由中央广场沿利泰奥斯河步行，以医神雕像辨认要去的那座桥。",
+        "route": [
+          "先在中央桥上找对岸的雕像。",
+          "沿河走到雕像所在的人行桥，再回望中央桥。"
+        ],
+        "photo": "从岸边侧拍，让雕像露在栏杆线以上，保留水面的层次。",
+        "faq": {
+          "q": "从哪里最容易看清雕像？",
+          "a": "先站在中央桥上朝这座桥望过来，对岸视角能同时看清雕像和河水。"
+        }
+      }
+    }
   },
   {
     "slug": "kalambaka-dormition-church",
@@ -391,6 +1252,47 @@
       "en": "Find the Byzantine church in upper Kalambaka below the rocks. Inside, look toward the central marble pulpit and take time to see how the church sits against the cliff backdrop from outside.",
       "el": "Βρείτε τον βυζαντινό ναό στην πάνω Καλαμπάκα, κάτω από τους βράχους. Στο εσωτερικό προσέξτε τον κεντρικό μαρμάρινο άμβωνα και έξω δείτε πώς στέκεται ο ναός μπροστά στους βράχους.",
       "zh": "到卡兰巴卡上城区的岩壁下找拜占庭教堂。入内留意中央大理石讲坛，出门再看看教堂与身后崖壁的层次。"
+    },
+    "guide": {
+      "en": {
+        "about": "The Byzantine church predates the large monasteries on the Meteora rocks. Its basilica interior centres on a marble pulpit, a striking feature to look for as soon as you enter the nave.",
+        "access": "Walk uphill from central Kalambaka into the old town. Use the Dormition church in Kalambaka as your destination and check access around services.",
+        "route": [
+          "Approach through the old streets and pause by the exterior masonry.",
+          "Inside, look along the nave toward the pulpit, then return by the old-town lanes."
+        ],
+        "photo": "Use the public approach to frame the low church and tall rock wall together.",
+        "faq": {
+          "q": "Do I need to go up the monastery road?",
+          "a": "The church is in the upper streets of Kalambaka. Leave the monastery road for a separate visit above town."
+        }
+      },
+      "el": {
+        "about": "Ο βυζαντινός ναός προϋπήρχε των μεγάλων μονών στους βράχους. Στο εσωτερικό της βασιλικής ξεχωρίζει ο μαρμάρινος άμβωνας στον κύριο χώρο.",
+        "access": "Ανηφορίστε από το κέντρο στην παλιά Καλαμπάκα. Χρησιμοποιήστε την πινέζα της Κοίμησης στην Καλαμπάκα και ελέγξτε την πρόσβαση όταν έχει ακολουθία.",
+        "route": [
+          "Περάστε από τα παλιά στενά και δείτε την εξωτερική τοιχοποιία.",
+          "Στο εσωτερικό κοιτάξτε κατά μήκος του ναού προς τον άμβωνα και γυρίστε από τα στενά."
+        ],
+        "photo": "Από τη δημόσια πρόσβαση φωτογραφίστε μαζί τον χαμηλό ναό και τον ψηλό βράχο.",
+        "faq": {
+          "q": "Χρειάζεται να ανεβώ στον δρόμο των μονών;",
+          "a": "Ο ναός είναι στα ψηλά στενά της Καλαμπάκας. Ο δρόμος των μονών είναι χωριστή επίσκεψη πάνω από την πόλη."
+        }
+      },
+      "zh": {
+        "about": "这座拜占庭教堂早于岩柱上几座大修道院。走进巴西利卡式教堂中殿，先看居中的大理石讲坛，再留意它怎样与两侧空间相接。",
+        "access": "从卡兰巴卡市中心往老城上坡。导航选城内这座圣母安息教堂，礼拜期间留意入口安排。",
+        "route": [
+          "由老巷走到教堂，先停一下看外墙砌石。",
+          "入内沿中殿看讲坛，出来从老城巷道返回。"
+        ],
+        "photo": "从公共入口方向同时拍低矮教堂和身后的高岩壁。",
+        "faq": {
+          "q": "要开上修道院公路吗？",
+          "a": "这座教堂在卡兰巴卡上城区的街巷里。山上岩柱修道院可以另排一段行程。"
+        }
+      }
     }
   },
   {
@@ -409,7 +1311,48 @@
       "el": "Ξεκινήστε νωρίς για τη μεγαλύτερη μονή των Μετεώρων, που ίδρυσε ο Αθανάσιος ο Μετεωρίτης. Υπολογίστε χρόνο για τα σκαλιά, τον ναό και τις συλλογές πριν επιστρέψετε στον δρόμο.",
       "zh": "早点出发去阿塔纳西奥斯创建的梅黛奥拉最大修道院。给进门台阶和教堂、馆藏都留时间，看完再回山脊公路。"
     },
-    "credit": "sasogorjanc"
+    "credit": "sasogorjanc",
+    "guide": {
+      "en": {
+        "about": "Athanasios established Great Meteoron on the broad rock plateau in the fourteenth century. The compound’s church, former working spaces and large terraces show how a community lived on the summit.",
+        "access": "Start from Kalambaka or Kastraki and follow the ridge road to the signed entrance. Budget for a long stair approach in both directions.",
+        "route": [
+          "Follow the steps from the road and pause on the wider landings as needed.",
+          "Give the church precinct and collections separate time before retracing the stairs."
+        ],
+        "photo": "From a designated roadside viewpoint, use a wide frame to show the size of the compound above the cliff.",
+        "faq": {
+          "q": "Can I visit from the Varlaam entrance?",
+          "a": "Use Great Meteoron’s own signed approach. Each monastery has its own entry and schedule."
+        }
+      },
+      "el": {
+        "about": "Ο Αθανάσιος ίδρυσε το Μεγάλο Μετέωρο στο πλατύ πλάτωμα του βράχου τον 14ο αιώνα. Ο ναός, οι παλιοί χώροι εργασίας και οι αυλές δείχνουν πώς ζούσε η κοινότητα στην κορυφή.",
+        "access": "Από Καλαμπάκα ή Καστράκι ακολουθήστε τον δρόμο των μονών ως την είσοδο. Υπολογίστε πολλά σκαλιά στην άνοδο και στην επιστροφή.",
+        "route": [
+          "Ακολουθήστε τα σκαλιά και σταθείτε στα πλατύτερα πλατύσκαλα όταν χρειαστεί.",
+          "Αφιερώστε χωριστό χρόνο στον ναό και τις συλλογές πριν επιστρέψετε από τη σκάλα."
+        ],
+        "photo": "Από καθορισμένο σημείο θέας τραβήξτε γενικό πλάνο του συγκροτήματος πάνω από τον γκρεμό.",
+        "faq": {
+          "q": "Μπαίνω από την είσοδο του Βαρλαάμ;",
+          "a": "Χρησιμοποιήστε τη χωριστή σηματοδοτημένη πρόσβαση του Μεγάλου Μετεώρου. Κάθε μονή έχει δική της είσοδο και ωράριο."
+        }
+      },
+      "zh": {
+        "about": "阿塔纳西奥斯在14世纪于宽阔岩顶创建大梅黛奥拉。主教堂、旧作业空间和院落连成一片，比单看崖顶外观更能理解修道团体怎样在山上生活。",
+        "access": "从卡兰巴卡或卡斯特拉基沿修道院公路到指定入口。去程和回程都留出长阶梯所需时间。",
+        "route": [
+          "从公路走台阶，需要休息时停在较宽的平台。",
+          "分别给教堂和馆藏留时间，再原路走台阶返回。"
+        ],
+        "photo": "从设置好的公路观景点用平视广角拍岩顶建筑群，保留崖壁高度。",
+        "faq": {
+          "q": "可以从瓦尔拉姆入口走进去吗？",
+          "a": "走大梅黛奥拉自己有标识的入口。两座院各有入口和开放安排。"
+        }
+      }
+    }
   },
   {
     "slug": "meteora-holy-trinity",
@@ -427,7 +1370,48 @@
       "el": "Η Αγία Τριάδα βρίσκεται σε απομονωμένο βράχο πάνω από την Καλαμπάκα. Από τον δρόμο κατεβείτε στο μονοπάτι και έπειτα ανεβείτε τα λαξευμένα σκαλιά. Κρατήστε χρόνο για την επιστροφή στον δρόμο.",
       "zh": "圣三一修道院坐落在卡兰巴卡上方一根独立岩柱上。从公路先下到步道，再走凿出的台阶上去，回到公路还有一段上坡。"
     },
-    "credit": "evanpossley"
+    "credit": "evanpossley",
+    "guide": {
+      "en": {
+        "about": "The monastery occupies one of the most sharply separated rock pillars above Kalambaka. Its masonry follows the summit edge, making the narrow available building space apparent from across the ravine.",
+        "access": "From the designated roadside start, descend the approach path first. Save energy for the stairs up to the monastery and the uphill return to the road.",
+        "route": [
+          "Walk down to the foot of the rock and look up at the walls.",
+          "Climb the cut stairway to the entrance. Return by the same path."
+        ],
+        "photo": "Use an established viewpoint across the ravine to isolate the pillar, with the gorge visible below.",
+        "faq": {
+          "q": "Is there still a climb on the way back?",
+          "a": "Yes. After coming down the monastery stairs you regain height on the path to the roadside."
+        }
+      },
+      "el": {
+        "about": "Η μονή βρίσκεται σε έναν από τους πιο απομονωμένους βράχους πάνω από την Καλαμπάκα. Οι τοίχοι ακολουθούν την άκρη της κορυφής και δείχνουν πόσο περιορισμένος ήταν ο χώρος.",
+        "access": "Από το καθορισμένο σημείο στον δρόμο κατεβείτε πρώτα στο μονοπάτι. Κρατήστε δυνάμεις για τα σκαλιά και την ανηφορική επιστροφή.",
+        "route": [
+          "Κατεβείτε στη βάση του βράχου και κοιτάξτε ψηλά τα τείχη.",
+          "Ανεβείτε τα λαξευμένα σκαλιά ως την είσοδο και επιστρέψτε από την ίδια διαδρομή."
+        ],
+        "photo": "Από οργανωμένο σημείο απέναντι απομονώστε τον βράχο και κρατήστε τη χαράδρα στο κάδρο.",
+        "faq": {
+          "q": "Έχει ανηφόρα και στην επιστροφή;",
+          "a": "Ναι. Αφού κατεβείτε τα σκαλιά της μονής, το μονοπάτι ξανανεβαίνει προς τον δρόμο."
+        }
+      },
+      "zh": {
+        "about": "圣三一修道院占据卡兰巴卡上方一根独立岩柱，墙体顺着岩顶边缘收紧。从峡谷对面看过去，就能明白当初可拿来造院的地面有多窄。",
+        "access": "从公路入口先下到步道，再爬入院阶梯。回公路还要再走一段上坡，安排体力和时间时把这一段也算进去。",
+        "route": [
+          "先下到岩柱脚，抬头看墙体。",
+          "沿凿出的台阶上至院门，再从原路返回。"
+        ],
+        "photo": "在峡谷对侧现成的观景点拍单独岩柱，让下方峡谷也入镜。",
+        "faq": {
+          "q": "回程还有上坡吗？",
+          "a": "有。下完修道院的台阶后，要沿步道上坡才能回到公路。"
+        }
+      }
+    }
   },
   {
     "slug": "meteora-st-stephen",
@@ -445,7 +1429,48 @@
       "el": "Μια σύντομη γέφυρα από τον δρόμο οδηγεί στον Άγιο Στέφανο. Επιλέξτε τον αν η παρέα θέλει να αποφύγει τις μεγάλες σκάλες άλλων μονών των Μετεώρων.",
       "zh": "从公路跨过短桥就到圣斯德望修道院。同行者想少走长台阶时，可以优先安排这一站。"
     },
-    "credit": "Stratos Patsakis"
+    "credit": "Stratos Patsakis",
+    "guide": {
+      "en": {
+        "about": "St Stephen stands above Kalambaka at the eastern end of the main monastery circuit. A short bridge links road level to the compound, which makes the approach easier than the longer stair routes elsewhere on the ridge.",
+        "access": "Drive up from Kalambaka and follow the St Stephen signs to the end of the circuit road. Check the day's service and visiting hours before you start.",
+        "route": [
+          "Walk from the road over the short bridge.",
+          "Visit the open courtyard and look toward the plain before retracing the bridge."
+        ],
+        "photo": "From the public approach use the bridge as the foreground and the walls as the backdrop.",
+        "faq": {
+          "q": "Which monastery approach has fewer stairs?",
+          "a": "St Stephen is reached across a short bridge at road level. Check the interior route with the monastery if step-free access matters."
+        }
+      },
+      "el": {
+        "about": "Ο Άγιος Στέφανος βρίσκεται πάνω από την Καλαμπάκα στο ανατολικό άκρο της διαδρομής. Μια σύντομη γέφυρα ενώνει τον δρόμο με τη μονή και κάνει την προσέγγιση ευκολότερη από τις μεγάλες σκάλες άλλων μονών.",
+        "access": "Οδηγήστε από την Καλαμπάκα και ακολουθήστε τις πινακίδες μέχρι το τέλος του δρόμου. Ελέγξτε ακολουθίες και ωράριο πριν ξεκινήσετε.",
+        "route": [
+          "Περάστε από τον δρόμο στη σύντομη γέφυρα.",
+          "Δείτε την ανοιχτή αυλή και τον κάμπο και γυρίστε από την ίδια γέφυρα."
+        ],
+        "photo": "Από τη δημόσια πρόσβαση βάλτε τη γέφυρα μπροστά και τους τοίχους πίσω.",
+        "faq": {
+          "q": "Ποια πρόσβαση έχει λιγότερα σκαλιά;",
+          "a": "Ο Άγιος Στέφανος προσεγγίζεται με σύντομη γέφυρα από τον δρόμο. Για πρόσβαση χωρίς σκαλιά στο εσωτερικό ρωτήστε τη μονή."
+        }
+      },
+      "zh": {
+        "about": "圣斯德望在主要修道院线路的东端，脚下就是卡兰巴卡。路面与院落通过短桥相接，想少走几段山地阶梯，可以优先安排这一站。",
+        "access": "从卡兰巴卡上山后沿圣斯德望标识走到路尽头。出发前看当天开放时间和礼拜安排。",
+        "route": [
+          "由公路步行过短桥。",
+          "在开放院落中望一望平原，再从同一座桥返回。"
+        ],
+        "photo": "从公路入口取景，把短桥放在前景，以院墙作后景。",
+        "faq": {
+          "q": "想少走台阶，可以优先选这里吗？",
+          "a": "圣斯德望从公路过短桥即可到入口。需要全程无台阶时，另外向院方了解内部通道。"
+        }
+      }
+    }
   },
   {
     "slug": "varlaam-monastery",
@@ -463,7 +1488,48 @@
       "el": "Ανεβείτε στη Μονή Βαρλαάμ από τη δική της είσοδο στον δρόμο. Δείτε πώς ανέβαζαν άλλοτε εφόδια στον βράχο και αφιερώστε χρόνο τόσο στον ναό όσο και στα εκθέματα.",
       "zh": "由瓦尔拉姆自己的公路入口上行。进去看看以前怎样把物资运上岩柱，并分别给教堂和展览留时间。"
     },
-    "credit": "sotirisfamissis"
+    "credit": "sotirisfamissis",
+    "guide": {
+      "en": {
+        "about": "Varlaam developed around the rock where the hermit Varlaam settled. The old hoisting arrangements help explain how people and supplies reached the monastery before the modern stair approach.",
+        "access": "Use Varlaam’s own entrance off the ridge road. Allow time and secure footing on the stepped approach, even when combining it with Great Meteoron.",
+        "route": [
+          "At the road entrance identify Varlaam’s stair approach.",
+          "Inside, visit the church and look for the hoist and storage exhibits before returning."
+        ],
+        "photo": "From a signed viewpoint frame the monastery directly above the column of rock.",
+        "faq": {
+          "q": "Where is the old lifting system best understood?",
+          "a": "Look for it alongside the monastery’s storage and supply exhibits. It makes more sense after seeing the height of the rock outside."
+        }
+      },
+      "el": {
+        "about": "Η Μονή Βαρλαάμ αναπτύχθηκε στον βράχο όπου ασκήτεψε ο Βαρλαάμ. Οι παλιοί μηχανισμοί ανύψωσης εξηγούν πώς έφταναν άνθρωποι και εφόδια πριν από τη σημερινή σκάλα.",
+        "access": "Χρησιμοποιήστε τη χωριστή είσοδο της μονής στον δρόμο. Προβλέψτε χρόνο και σταθερό πάτημα, ακόμη κι αν συνεχίσετε στο Μεγάλο Μετέωρο.",
+        "route": [
+          "Στην είσοδο εντοπίστε τη σκάλα της Μονής Βαρλαάμ.",
+          "Δείτε τον ναό και αναζητήστε τον μηχανισμό ανύψωσης και τα εκθέματα αποθήκευσης."
+        ],
+        "photo": "Από σηματοδοτημένο σημείο βάλτε τη μονή ακριβώς πάνω από τη στήλη του βράχου.",
+        "faq": {
+          "q": "Πού καταλαβαίνω καλύτερα τον παλιό μηχανισμό ανύψωσης;",
+          "a": "Δείτε τον μαζί με τα εκθέματα αποθήκευσης και ανεφοδιασμού, αφού παρατηρήσετε πρώτα το ύψος του βράχου."
+        }
+      },
+      "zh": {
+        "about": "修道院围绕隐修者瓦尔拉姆曾居住的岩柱发展。看到旧吊运装置，就容易想象现代台阶出现以前，人和补给怎样送到岩顶。",
+        "access": "用瓦尔拉姆自己在山脊公路上的入口。即使打算连游大梅黛奥拉，也要给这里的阶梯单独留时间。",
+        "route": [
+          "在公路旁找到瓦尔拉姆的阶梯入口。",
+          "入院先看教堂，再找吊运和储藏相关展陈。"
+        ],
+        "photo": "在标识清楚的观景点取景，让修道院正好压在岩柱上方。",
+        "faq": {
+          "q": "怎样看懂过去的吊运设施？",
+          "a": "先在院外看清岩柱高度，再进院把吊运装置和补给、储藏展品一起看。"
+        }
+      }
+    }
   },
   {
     "slug": "agios-nikolaos-anapafsas",
@@ -481,7 +1547,48 @@
       "el": "Πάνω από το Καστράκι, ο στενός βράχος στηρίζει τη μονή που αναπτύσσεται σε επίπεδα. Ανεβείτε για τις τοιχογραφίες του Θεοφάνη του Κρητός και κατεβείτε προς την πλευρά του χωριού.",
       "zh": "卡斯特拉基上方这座狭窄岩柱托着多层修道院。登上去看克里特画家塞奥法尼斯的壁画，再往村庄一侧下山。"
     },
-    "credit": "alexandrostravelerphotographer"
+    "credit": "alexandrostravelerphotographer",
+    "guide": {
+      "en": {
+        "about": "The narrow summit forced the monastery to grow upwards. In its church, murals by Theophanes the Cretan are the focus, while the close-stacked floors show the constraints of the rock.",
+        "access": "Approach from the Kastraki side of the monastery road. The uphill approach and stairs require time even though the monastery is close to the village.",
+        "route": [
+          "Follow the approach above Kastraki toward the base of the rock.",
+          "Climb through the public levels to the church, then descend the same way."
+        ],
+        "photo": "From a marked roadside stop use a vertical frame to show the stacked floors and the rock underneath.",
+        "faq": {
+          "q": "What if I am mainly here for the murals?",
+          "a": "Prioritise the church once inside. Check the photography rules and allow time for the steep approach back down."
+        }
+      },
+      "el": {
+        "about": "Η στενή κορυφή ανάγκασε τη μονή να αναπτυχθεί καθ’ ύψος. Στον ναό ξεχωρίζουν οι τοιχογραφίες του Θεοφάνη του Κρητός, ενώ τα επίπεδα δείχνουν πόσο στενός είναι ο βράχος.",
+        "access": "Προσεγγίστε από την πλευρά του Καστρακίου. Υπολογίστε χρόνο για ανηφορικό μονοπάτι και σκαλοπάτια.",
+        "route": [
+          "Από το Καστράκι κινηθείτε προς τη βάση του βράχου.",
+          "Ανεβείτε από τα επισκέψιμα επίπεδα στον ναό και κατεβείτε από την ίδια διαδρομή."
+        ],
+        "photo": "Από σηματοδοτημένη στάση χρησιμοποιήστε κάθετο κάδρο για τα επίπεδα και τον βράχο.",
+        "faq": {
+          "q": "Τι να κάνω αν με ενδιαφέρουν κυρίως οι τοιχογραφίες;",
+          "a": "Δώστε προτεραιότητα στον ναό, δείτε τους κανόνες φωτογράφισης και κρατήστε χρόνο για την απότομη κατάβαση."
+        }
+      },
+      "zh": {
+        "about": "岩顶太窄，圣尼古拉斯阿纳帕夫萨斯修道院只好向上分层。看教堂里克里特画家塞奥法尼斯的壁画时，也可以想想各层空间为什么叠得这样紧。",
+        "access": "从卡斯特拉基一侧沿修道院公路前往。它离村庄近，上坡和台阶依然需要预留时间。",
+        "route": [
+          "由靠卡斯特拉基的一侧走到岩柱下。",
+          "经开放楼层到教堂，再走原线路下山。"
+        ],
+        "photo": "在有标识的公路停靠点用竖构图拍多层院落与下方岩柱。",
+        "faq": {
+          "q": "主要为壁画来，怎样安排？",
+          "a": "入院后先到教堂，按标识拍照，并留够时间走陡坡下山。"
+        }
+      }
+    }
   },
   {
     "slug": "rousanou-monastery",
@@ -499,7 +1606,48 @@
       "el": "Η Μονή Ρουσάνου καταλαμβάνει την κορυφή ενός στενού βράχου. Δείτε πρώτα το περίγραμμά της από σημείο θέας στον δρόμο και συνεχίστε από τα σκαλιά και το γεφυράκι.",
       "zh": "鲁萨努修道院几乎占满狭窄的岩柱顶端。先在公路观景处拍完整轮廓，再沿台阶和小桥入院。"
     },
-    "credit": "byvladis"
+    "credit": "byvladis",
+    "guide": {
+      "en": {
+        "about": "Rousanou occupies almost the entire crest of a narrow pillar. The bridge, rock and exterior walls meet at a tight junction, a good place to understand how the compound was fitted to the site.",
+        "access": "Pick the signed Rousanou approach on the ridge road. Expect steps and a footbridge in the last stretch.",
+        "route": [
+          "Use a roadside viewpoint first to see both faces of the pillar.",
+          "Take the stepped approach and footbridge, then retrace them to the road."
+        ],
+        "photo": "Photograph the profile from a designated viewpoint with enough space below the walls for the full rock column.",
+        "faq": {
+          "q": "Can I see the whole pillar without going in?",
+          "a": "Yes. Choose a marked roadside viewpoint and save the stairs and bridge for a separate interior visit."
+        }
+      },
+      "el": {
+        "about": "Η Μονή Ρουσάνου καταλαμβάνει σχεδόν όλη την κορυφή ενός στενού βράχου. Το γεφυράκι, ο βράχος και οι τοίχοι συναντιούνται σε μικρό χώρο και δείχνουν πώς προσαρμόστηκε το κτίριο.",
+        "access": "Διαλέξτε τη σηματοδοτημένη πρόσβαση στον δρόμο των μονών. Στο τελευταίο τμήμα υπάρχουν σκαλιά και γεφυράκι.",
+        "route": [
+          "Ξεκινήστε από σημείο θέας στον δρόμο για τις δύο όψεις του βράχου.",
+          "Ακολουθήστε τα σκαλιά και το γεφυράκι και επιστρέψτε από εκεί."
+        ],
+        "photo": "Από οργανωμένο σημείο φωτογραφίστε το περίγραμμα μαζί με όλο το ύψος του βράχου.",
+        "faq": {
+          "q": "Βλέπω όλο τον βράχο χωρίς να μπω;",
+          "a": "Ναι. Διαλέξτε σηματοδοτημένο σημείο θέας και κρατήστε τα σκαλιά και το γεφυράκι για την επίσκεψη στο εσωτερικό."
+        }
+      },
+      "zh": {
+        "about": "鲁萨努修道院几乎占满细岩柱的顶面。小桥、崖面和外墙在很小的地方交汇，走到近处便能看清建筑怎样利用岩柱留下的空间。",
+        "access": "在山脊公路上认准鲁萨努的入口标识，最后一段有台阶和小桥。",
+        "route": [
+          "先在公路观景点看岩柱两侧的轮廓。",
+          "由台阶和小桥进院，再走原路回到公路。"
+        ],
+        "photo": "在认可的观景点拍侧面，给院墙下的岩柱留足画幅。",
+        "faq": {
+          "q": "可以只看完整岩柱、不入院吗？",
+          "a": "可以在公路标设的观景点看轮廓。想入院再另外走台阶和小桥。"
+        }
+      }
+    }
   },
   {
     "slug": "meteora-natural-history-museum",
@@ -517,7 +1665,48 @@
       "el": "Συνδυάστε τα διοράματα ζώων με τα εκθέματα μανιταριών, που παρουσιάζουν στάδια ανάπτυξης των μυκήτων. Οι στεγασμένες συλλογές προσφέρονται για επίσκεψη όταν τα σύννεφα κρύβουν τους βράχους.",
       "zh": "先看动物生态展景，再看展示不同生长阶段的蘑菇陈列。低云遮住岩柱时，这两项室内展览很适合排进当天行程。"
     },
-    "credit": "katerinademetropoulou"
+    "credit": "katerinademetropoulou",
+    "guide": {
+      "en": {
+        "about": "The museum pairs animal habitat dioramas with a specialist fungi collection. The mushroom displays present different growth stages, while the animal scenes show how each group fits into a habitat.",
+        "access": "Use the museum pin in Kalambaka itself. This is an indoor town stop and works before or after a drive up to the rock monasteries.",
+        "route": [
+          "Begin with the animal dioramas and compare how the habitats are recreated.",
+          "Continue to the fungi displays and compare the same species at different stages."
+        ],
+        "photo": "Ask about photography and, where allowed, shoot through glass at a slight angle to avoid reflections.",
+        "faq": {
+          "q": "Are the mushrooms only a seasonal exhibit?",
+          "a": "The indoor fungi displays depict growth stages, so the visit does not depend on finding wild mushrooms in the forest."
+        }
+      },
+      "el": {
+        "about": "Το μουσείο συνδυάζει διοράματα ζώων και εξειδικευμένη συλλογή μυκήτων. Τα μανιτάρια παρουσιάζονται σε στάδια ανάπτυξης, ενώ οι ζωικές σκηνές δείχνουν τον κάθε βιότοπο.",
+        "access": "Χρησιμοποιήστε την πινέζα στην Καλαμπάκα. Η στεγασμένη επίσκεψη ταιριάζει πριν ή μετά την ανάβαση στους βράχους.",
+        "route": [
+          "Ξεκινήστε από τα διοράματα και συγκρίνετε τις αναπαραστάσεις των βιοτόπων.",
+          "Περάστε στους μύκητες και δείτε διαφορετικά στάδια του ίδιου είδους."
+        ],
+        "photo": "Ρωτήστε για φωτογραφίες και, όπου επιτρέπεται, τραβήξτε υπό γωνία στο γυαλί για λιγότερες αντανακλάσεις.",
+        "faq": {
+          "q": "Είναι εποχική η έκθεση μανιταριών;",
+          "a": "Οι εσωτερικές προθήκες δείχνουν στάδια ανάπτυξης και η επίσκεψη δεν εξαρτάται από τα άγρια μανιτάρια στο δάσος."
+        }
+      },
+      "zh": {
+        "about": "馆里一边是动物栖地场景，一边是专门的真菌展。动物展还原不同栖地，蘑菇展则把同一种真菌的生长阶段放在一起，值得停下来比较。",
+        "access": "导航到卡兰巴卡市内的馆址。它是室内停留点，适合排在开车上梅黛奥拉之前或之后。",
+        "route": [
+          "先看动物场景，比较展柜怎样还原不同栖地。",
+          "再去真菌展，辨认同一物种在不同生长阶段的样子。"
+        ],
+        "photo": "先问拍照规则。可以拍时，把镜头略斜对展柜玻璃以减少反光。",
+        "faq": {
+          "q": "蘑菇展只能在采菇季看吗？",
+          "a": "室内展柜呈现不同生长阶段，参观无需等到山林野生蘑菇生长的季节。"
+        }
+      }
+    }
   },
   {
     "slug": "hellenic-culture-museum",
@@ -535,7 +1724,48 @@
       "el": "Στο κέντρο της Καλαμπάκας δείτε παλιά σχολικά βιβλία και υλικό διδασκαλίας. Παρακολουθήστε πώς άλλαξε το μάθημα και συγκρίνετε τα εκθέματα με την αναπαράσταση της παραδοσιακής τάξης.",
       "zh": "在卡兰巴卡中心看旧课本与教学用具。循着展品看教学方式的变化，再到复原课堂对照课桌、黑板和教具。"
     },
-    "credit": "mouseio_ellhnikhspaideias"
+    "credit": "mouseio_ellhnikhspaideias",
+    "guide": {
+      "en": {
+        "about": "The Kalambaka collection traces Greek education through schoolbooks and teaching materials. A reconstructed classroom gives those small objects their context and lets you compare earlier school routines with your own.",
+        "access": "Walk to the museum in central Kalambaka and check the day’s arrangements before taking a school group or a family with children.",
+        "route": [
+          "Read a few of the textbook displays before entering the classroom reconstruction.",
+          "Compare desks and teaching aids with what you saw in the cases, then return to the centre on foot."
+        ],
+        "photo": "If photography is allowed, stand at the back of the classroom to show desks and blackboard together.",
+        "faq": {
+          "q": "What can children compare in the classroom?",
+          "a": "Ask them to pick out an old desk, a writing surface and a textbook, then compare them with the things they use at school."
+        }
+      },
+      "el": {
+        "about": "Η συλλογή της Καλαμπάκας παρουσιάζει την ελληνική εκπαίδευση μέσα από σχολικά βιβλία και εποπτικό υλικό. Η αναπαράσταση μιας τάξης δίνει στα μικρά αντικείμενα το πλαίσιό τους.",
+        "access": "Πηγαίνετε με τα πόδια στο κέντρο της Καλαμπάκας. Για σχολική ομάδα ή οικογένεια δείτε πρώτα τις ρυθμίσεις της ημέρας.",
+        "route": [
+          "Διαβάστε μερικά σχολικά βιβλία στις προθήκες πριν μπείτε στην αναπαράσταση της τάξης.",
+          "Συγκρίνετε θρανία και εποπτικά μέσα και επιστρέψτε στο κέντρο με τα πόδια."
+        ],
+        "photo": "Αν επιτρέπεται, φωτογραφίστε από το πίσω μέρος της αίθουσας για να φαίνονται θρανία και πίνακας.",
+        "faq": {
+          "q": "Τι μπορούν να συγκρίνουν τα παιδιά στην τάξη;",
+          "a": "Ζητήστε να βρουν ένα θρανίο, μια επιφάνεια γραφής και ένα βιβλίο, και να τα συγκρίνουν με όσα χρησιμοποιούν στο σχολείο."
+        }
+      },
+      "zh": {
+        "about": "卡兰巴卡这座馆用旧课本和教学用具串起希腊教育史。复原课室让这些小件展品回到原本的场景，可以对照过去和现在的课堂。",
+        "access": "从卡兰巴卡市中心步行前往。带孩子或学校团体前先看当天接待安排。",
+        "route": [
+          "先挑几册课本展读，再进复原课室。",
+          "对照课桌、教具和刚看的课本，出馆步行回中心。"
+        ],
+        "photo": "允许拍照时从教室后排拍，把课桌和黑板都留在画面内。",
+        "faq": {
+          "q": "带孩子看复原课室，可以让他们找什么？",
+          "a": "先找旧课桌、书写用具和课本，再和自己在学校用的物品比一比。"
+        }
+      }
+    }
   },
   {
     "slug": "meteora-geology-museum",
@@ -553,6 +1783,47 @@
       "el": "Ξεκινήστε στο Καστράκι συνδέοντας τα πετρώματα του μουσείου με τους βράχους πάνω από το χωριό. Βγαίνοντας, αναζητήστε στα βράχια τα ιζηματογενή στρώματα που μόλις είδατε.",
       "zh": "从卡斯特拉基村内的岩石展开始，对照村上方的岩柱。出馆再看峭壁，辨认刚刚了解的沉积层。"
     },
-    "credit": "Μουσείο Γεωλογικών Σχηματισμών Μετεώρων"
+    "credit": "Μουσείο Γεωλογικών Σχηματισμών Μετεώρων",
+    "guide": {
+      "en": {
+        "about": "The museum in Kastraki explains the sedimentary rock and erosion behind Meteora’s shapes. The village setting lets you connect samples and diagrams inside with the cliffs visible just outside.",
+        "access": "Begin in Kastraki village and use the geological museum pin. It makes a useful first stop before the western approach to the monastery road.",
+        "route": [
+          "Start with rock samples and the explanation of the pillars.",
+          "Step outside and compare the visible layers of the nearest cliff with the displays."
+        ],
+        "photo": "From the public village space frame the museum building with the rock formations behind it.",
+        "faq": {
+          "q": "Should I do the museum before the monasteries?",
+          "a": "If rock formations are your main interest, start at the Kastraki museum and look for the same layering on the ridge drive."
+        }
+      },
+      "el": {
+        "about": "Το μουσείο στο Καστράκι εξηγεί τα ιζηματογενή πετρώματα και τη διάβρωση που διαμόρφωσαν τα Μετέωρα. Τα δείγματα και τα διαγράμματα αντιστοιχούν με τους βράχους που φαίνονται έξω από το κτίριο.",
+        "access": "Ξεκινήστε από το χωριό Καστράκι με την πινέζα του μουσείου. Η στάση ταιριάζει πριν ανεβείτε στον δρόμο των μονών από δυτικά.",
+        "route": [
+          "Ξεκινήστε από τα δείγματα και την εξήγηση για τις στήλες.",
+          "Βγείτε και συγκρίνετε τα στρώματα του κοντινού βράχου με τα εκθέματα."
+        ],
+        "photo": "Από δημόσιο σημείο του χωριού φωτογραφίστε το μουσείο με τους βράχους στο βάθος.",
+        "faq": {
+          "q": "Να δω το μουσείο πριν τις μονές;",
+          "a": "Αν σας ενδιαφέρουν οι σχηματισμοί, αρχίστε από το Καστράκι και αναζητήστε τις ίδιες στρώσεις στην ανάβαση."
+        }
+      },
+      "zh": {
+        "about": "卡斯特拉基地质博物馆讲沉积岩和侵蚀怎样塑造梅黛奥拉。馆内看岩石标本和图解，出门就能用村后的崖壁做对照。",
+        "access": "先去卡斯特拉基村内的地质馆。这站适合排在由西侧上修道院公路之前。",
+        "route": [
+          "从标本和岩柱的形成图解看起。",
+          "出馆对比最近一处崖壁的层纹与馆内图解。"
+        ],
+        "photo": "在村内公共空间拍展馆正面，将背后岩柱一同纳入画面。",
+        "faq": {
+          "q": "地质馆适合排在上山前吗？",
+          "a": "对岩柱成因有兴趣，可以先看卡斯特拉基馆内的岩层，再上山找实际崖壁的层纹。"
+        }
+      }
+    }
   }
 ]

@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { getPlaceDetails, type GuideLocale } from '@/data/nearby';
-import { PlaceBasics, PlaceReviews, placeLabels } from './PlacePanel';
+import { PlaceAbout, PlaceBasics, PlaceReviews, placeLabels } from './PlacePanel';
 import { MAPS_URL } from '@/lib/site';
 import Header from './Header';
 import Footer from './Footer';
@@ -73,7 +73,7 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
           </nav>
           <h1 className="text-3xl font-bold">{c.h1}</h1>
           <p className="mt-4 text-lg leading-relaxed">{c.intro}</p>
-          {place && <a className="inline-block underline mt-3" href={place.map}>{labels.map}</a>}
+          {place && <a className="inline-block underline mt-3" href={place.map}>{labels.navigation} {place.names[lang]}</a>}
           {place?.image && (
             <figure className="mt-4">
               <div className="relative aspect-video overflow-hidden rounded-lg">
@@ -84,6 +84,7 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
           )}
         </section>
 
+        {place?.guide && <PlaceAbout place={place} locale={lang} />}
         {place && <PlaceBasics place={place} locale={lang} />}
         {bridgeGuide && (
           <section className="max-w-3xl mx-auto px-4 py-6">
@@ -103,11 +104,11 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
           ))}
         </section>
 
-        {place?.route && (
+        {place?.guide && (
           <section className="max-w-3xl mx-auto px-4 py-6" id="visiting-route">
             <h2 className="text-2xl font-semibold mb-3">{labels.route}</h2>
             <ol className="list-decimal pl-6 space-y-2">
-              {(place.route.match(/[^.!?。！？]+[.!?。！？]*/gu) ?? [place.route]).map((step) => <li key={step}>{step.trim()}</li>)}
+              {place.guide.route.map((step) => <li key={step}>{step}</li>)}
             </ol>
           </section>
         )}
@@ -157,7 +158,7 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
           <a href={`/${locale}/nearby-attractions`} className="underline">{CATEGORY_LABELS.nearby[lang]}</a>
         </section>}
 
-        {!place?.route && <section className="max-w-3xl mx-auto px-4 py-6">
+        {!place?.guide && <section className="max-w-3xl mx-auto px-4 py-6">
           <p className="text-sm text-[color:var(--text-secondary,#555)]">
             {locale === 'el' ? (
               <>

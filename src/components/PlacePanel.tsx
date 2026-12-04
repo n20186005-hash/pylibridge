@@ -1,8 +1,10 @@
+import { getPlaceAuthority } from '@/data/place-authorities';
 import type { GuideLocale, getPlaceDetails } from '@/data/nearby';
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, MAPS_URL, FORMAT_LOCALE } from '@/lib/site';
 
 export const placeLabels = {
   en: {
+    navigation: 'Directions to', contactLink: 'Visitor contact',
     basics: 'Basic information', location: 'Location', map: 'Open in Google Maps',
     management: 'Management and visitor contacts', visitInfo: 'Visitor information',
     reviews: 'Visitor ratings and reviews', readReviews: 'See current ratings and visitor reviews on Google Maps',
@@ -15,6 +17,7 @@ export const placeLabels = {
     photo: 'Photo', municipality: 'Municipality of Trikala', jewish: 'Jewish Community of Trikala', university: 'Aristotle University of Thessaloniki (Pertouli University Forest)',
   },
   el: {
+    navigation: 'Οδηγίες προς', contactLink: 'Επικοινωνία για επίσκεψη',
     basics: 'Βασικές πληροφορίες', location: 'Τοποθεσία', map: 'Άνοιγμα στους Χάρτες Google',
     management: 'Διαχείριση και επικοινωνία', visitInfo: 'Πληροφορίες επίσκεψης',
     reviews: 'Αξιολογήσεις επισκεπτών', readReviews: 'Δείτε τη βαθμολογία και τις κριτικές στους Χάρτες Google',
@@ -27,6 +30,7 @@ export const placeLabels = {
     photo: 'Φωτογραφία', municipality: 'Δήμος Τρικκαίων', jewish: 'Ισραηλιτική Κοινότητα Τρικάλων', university: 'Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (Πανεπιστημιακό Δάσος Περτουλίου)',
   },
   zh: {
+    navigation: '导航前往', contactLink: '游览联络',
     basics: '基础信息', location: '景点位置', map: '打开 Google 地图',
     management: '管理主体与游览联络', visitInfo: '游览信息',
     reviews: '游客评分与评价', readReviews: '在 Google 地图查看实时评分和游客评价',
@@ -41,6 +45,23 @@ export const placeLabels = {
 };
 
 type Details = NonNullable<ReturnType<typeof getPlaceDetails>>;
+
+export function PlaceAbout({ place, locale }: { place: Details; locale: GuideLocale }) {
+  const authority = getPlaceAuthority(place.slug);
+  if (!place.guide || !authority) return null;
+  const name = place.names[locale];
+  const title = locale === 'zh' ? `关于${name}` : locale === 'el' ? `Σχετικά με: ${name}` : `About ${name}`;
+  return (
+    <section className="max-w-3xl mx-auto px-4 py-6" id="about-attraction">
+      <h2 className="text-2xl font-semibold mb-3">{title}</h2>
+      <div className="border rounded-lg p-4 space-y-3">
+        <p className="leading-relaxed">{authority.role[locale]}</p>
+        <p className="leading-relaxed">{place.guide.about}</p>
+        <a className="inline-block underline" href={authority.url}>{placeLabels[locale].contactLink}</a>
+      </div>
+    </section>
+  );
+}
 
 export function PlaceBasics({ place, locale }: { place: Details; locale: GuideLocale }) {
   const t = placeLabels[locale];
@@ -58,7 +79,7 @@ export function PlaceBasics({ place, locale }: { place: Details; locale: GuideLo
       <h2 className="text-2xl font-semibold mb-3">{t.basics}</h2>
       <dl className="space-y-2 border rounded-lg p-4">
         <div><dt className="font-semibold">{t.location}</dt><dd>{place.names[locale]} · {place.area[locale]}</dd></div>
-        <div><dt className="font-semibold">{t.management}</dt><dd>{manager}</dd></div>
+        {!place.guide && <div><dt className="font-semibold">{t.management}</dt><dd>{manager}</dd></div>}
       </dl>
       {place.source && <a className="inline-block mt-3 underline" href={place.source}>{t.visitInfo}</a>}
     </section>
