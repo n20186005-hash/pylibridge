@@ -1,24 +1,12 @@
 import { setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { routing } from '@/i18n/routing';
-import { getTopic, topicSlugs, topicAlternates } from '@/data/topics';
+import { getTopic, topicAlternates } from '@/data/topics';
 import { getPlaceDetails, type GuideLocale } from '@/data/nearby';
 import TopicPage from '@/components/TopicPage';
 
-export function generateStaticParams() {
-  const params: { locale: string; topic: string[] }[] = [];
-  // Topic pages are published for Greek (el), English (en) and Chinese (zh).
-  const topicLocales = routing.locales.filter((l) => l === 'el' || l === 'en' || l === 'zh');
-  for (const locale of topicLocales) {
-    for (const slug of topicSlugs()) {
-      params.push({ locale, topic: slug.split('/') });
-    }
-  }
-  return params;
-}
-
-export const dynamicParams = false;
+// Render the registered topic directly on the Worker. Unknown slugs still use notFound().
+export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({
   params,
