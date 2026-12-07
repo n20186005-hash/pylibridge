@@ -1825,5 +1825,156 @@
         }
       }
     }
+  },
+  {
+    "slug": "agia-paraskevi-neraidochori",
+    "kind": "faith",
+    "area": "Neraidochori",
+    "source": "https://www.meteorapyligeopark.gr/en/item/church-of-agia-paraskevi-neraidochori/",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:123_%CE%91%CE%93%CE%99%CE%91_%CE%A0%CE%91%CE%A1%CE%91%CE%A3%CE%9A%CE%95%CE%A5%CE%97%2C_%CE%95%CE%9E%CE%A9_%CE%91%CE%A0%CE%9F_%CE%A4%CE%9F_%CE%9D%CE%95%CE%A1%CE%91%CE%AA%CE%94%CE%9F%CE%A7%CE%A9%CE%A1%CE%99_7.2018.jpg",
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Draizis · CC BY-SA 4.0 · 2018, display cropped",
+    "image": "/nearby/agia-paraskevi-neraidochori.jpg",
+    "names": {
+      "en": "Church of Agia Paraskevi, Neraidochori",
+      "el": "Ναός Αγίας Παρασκευής Νεραϊδοχωρίου",
+      "zh": "奈赖多霍里圣帕拉斯凯维教堂"
+    },
+    "lead": {
+      "en": "Explore a former monastery church outside Neraidochori. Check interior access before travelling.",
+      "el": "Γνωρίστε τον ναό παλαιάς μονής έξω από το Νεραϊδοχώρι. Ελέγξτε την πρόσβαση στο εσωτερικό πριν ξεκινήσετε.",
+      "zh": "在奈赖多霍里村外认识一座旧修道院教堂。出发前确认室内是否接待。"
+    },
+    "guide": {
+      "en": {
+        "about": "Outside Neraidochori on the road towards Pyrra, the Church of Agia Paraskevi was the main church of a former monastery. An inscription above its entrance records its construction in 1792. Its dome, projecting side apses and spacious narthex illustrate a church plan associated with the Athonite tradition.",
+        "access": "At Tsouka outside Neraidochori on the road towards Pyrra. Check weather, road conditions and access before travelling. Ask about step-free access if needed.",
+        "route": [
+          "Only from a place where public entry is permitted observe the stone walls and dome.",
+          "If entry is permitted, notice the narthex and interior plan."
+        ],
+        "photo": "Ask about photography and follow on-site signs.",
+        "faq": {
+          "q": "Where is it?",
+          "a": "At Tsouka outside Neraidochori, on the road towards Pyrra; use the geopark's location and directions."
+        },
+        "faqs": [
+          {
+            "q": "Where is it?",
+            "a": "At Tsouka outside Neraidochori, on the road towards Pyrra; use the geopark's location and directions."
+          },
+          {
+            "q": "Is it the same attraction as the village?",
+            "a": "The church is a specific building outside the village; Neraidochori is the wider settlement."
+          },
+          {
+            "q": "Can I enter without arranging a visit?",
+            "a": "Current opening arrangements were not confirmed. Check before travelling and do not assume interior access."
+          },
+          {
+            "q": "What can I see?",
+            "a": "Only from a place where public entry is permitted, look at the stone walls, dome and roof. If admitted, notice the narthex and interior plan."
+          },
+          {
+            "q": "What is its history?",
+            "a": "The geopark reports that an inscription above the entrance records a 1792 construction date and that it was the main church of a former monastery."
+          },
+          {
+            "q": "What about rain or snow?",
+            "a": "Mountain road conditions can change. Check weather and access before setting out and adjust plans if necessary."
+          },
+          {
+            "q": "Is wheelchair access or photography available?",
+            "a": "Neither has been confirmed in the sources checked. Ask ahead and follow on-site signs."
+          }
+        ]
+      },
+      "el": {
+        "about": "Έξω από το Νεραϊδοχώρι, στον δρόμο προς την Πύρρα, ο ναός της Αγίας Παρασκευής υπήρξε καθολικό παλαιάς μονής. Λίθινη επιγραφή πάνω από την είσοδο αναφέρει την κατασκευή του το 1792. Ο τρούλος, οι πλευρικές κόγχες και η ευρύχωρη λιτή φανερώνουν διάταξη συνδεδεμένη με την αθωνική παράδοση.",
+        "access": "Στη θέση Τσούκα έξω από το Νεραϊδοχώρι, στον δρόμο προς την Πύρρα. Ελέγξτε καιρό, δρόμο και δυνατότητα πρόσβασης πριν ξεκινήσετε. Ρωτήστε για πρόσβαση χωρίς σκαλιά αν χρειάζεται.",
+        "route": [
+          "Μόνο από σημείο όπου επιτρέπεται η πρόσβαση του κοινού παρατηρήστε τους πέτρινους τοίχους και τον τρούλο.",
+          "Αν επιτρέπεται η είσοδος, προσέξτε τη λιτή και την εσωτερική διάταξη."
+        ],
+        "photo": "Ρωτήστε για τη φωτογράφιση και ακολουθήστε τη σήμανση.",
+        "faq": {
+          "q": "Πού βρίσκεται;",
+          "a": "Στη θέση Τσούκα έξω από το Νεραϊδοχώρι, στον δρόμο προς Πύρρα· χρησιμοποιήστε τον χάρτη του γεωπάρκου."
+        },
+        "faqs": [
+          {
+            "q": "Πού βρίσκεται;",
+            "a": "Στη θέση Τσούκα έξω από το Νεραϊδοχώρι, στον δρόμο προς Πύρρα· χρησιμοποιήστε τον χάρτη του γεωπάρκου."
+          },
+          {
+            "q": "Είναι το ίδιο αξιοθέατο με το χωριό;",
+            "a": "Ο ναός είναι συγκεκριμένο κτίριο έξω από το χωριό· το Νεραϊδοχώρι είναι ο ευρύτερος οικισμός."
+          },
+          {
+            "q": "Μπορώ να μπω χωρίς συνεννόηση;",
+            "a": "Το τρέχον καθεστώς δεν επιβεβαιώθηκε. Ελέγξτε πριν ξεκινήσετε χωρίς να θεωρήσετε δεδομένη την είσοδο."
+          },
+          {
+            "q": "Τι μπορώ να παρατηρήσω;",
+            "a": "Μόνο από σημείο όπου επιτρέπεται η πρόσβαση του κοινού δείτε την πέτρα, τον τρούλο και τη στέγη. Αν επιτραπεί η είσοδος, προσέξτε τη λιτή και τη διάταξη."
+          },
+          {
+            "q": "Ποια είναι η ιστορία του;",
+            "a": "Το γεωπάρκο αναφέρει ότι η επιγραφή πάνω από την είσοδο χρονολογεί την κατασκευή στο 1792 και ότι ο ναός ήταν καθολικό παλαιάς μονής."
+          },
+          {
+            "q": "Τι γίνεται με βροχή ή χιόνι;",
+            "a": "Οι συνθήκες των ορεινών δρόμων αλλάζουν. Ελέγξτε καιρό και πρόσβαση και προσαρμόστε το πρόγραμμα αν χρειάζεται."
+          },
+          {
+            "q": "Υπάρχει πρόσβαση για αμαξίδιο ή επιτρέπεται φωτογράφιση;",
+            "a": "Οι πηγές που ελέγχθηκαν δεν το επιβεβαιώνουν. Ρωτήστε εκ των προτέρων και ακολουθήστε τη σήμανση."
+          }
+        ]
+      },
+      "zh": {
+        "about": "在奈赖多霍里村外、通往皮拉的路旁，圣帕拉斯凯维教堂曾是旧修道院的主教堂。入口上方的石刻记载其建于 1792 年。教堂的圆顶、侧面突出的半圆形部分和宽阔门廊，展示了与阿索斯传统有关的教堂布局。",
+        "access": "位于奈赖多霍里村外 Tsouka，通往 Pyrra 的路上。出发前确认天气、路况和现场接待；有无障碍需求时先询问。",
+        "route": [
+          "仅在允许公众进入的位置观察石墙与圆顶。",
+          "如获准入内，再观察门廊与内部布局。"
+        ],
+        "photo": "拍照前询问并遵守现场标识。",
+        "faq": {
+          "q": "教堂在哪里？",
+          "a": "在 Neraidochori 村外 Tsouka 地点，通往 Pyrra 的路上；使用地质公园的专属地图定位。"
+        },
+        "faqs": [
+          {
+            "q": "教堂在哪里？",
+            "a": "在 Neraidochori 村外 Tsouka 地点，通往 Pyrra 的路上；使用地质公园的专属地图定位。"
+          },
+          {
+            "q": "教堂和村庄是同一景点吗？",
+            "a": "教堂是一座村外具体建筑，村庄是更大的聚落，可分别安排行程。"
+          },
+          {
+            "q": "可以直接进教堂吗？",
+            "a": "已查资料未确认当前开放安排；行前核实，不假定可入内。"
+          },
+          {
+            "q": "能看到什么？",
+            "a": "仅在允许公众进入的位置观察石砌外墙、圆顶和屋顶；室内若获准进入，可留意门廊及布局。"
+          },
+          {
+            "q": "它有怎样的历史？",
+            "a": "地质公园称入口石刻记载建于 1792 年，曾是旧修道院主教堂。"
+          },
+          {
+            "q": "下雨或下雪适合去吗？",
+            "a": "山区道路条件会改变，出发前查看天气和通行情况，必要时更改计划。"
+          },
+          {
+            "q": "适合轮椅使用者或拍照吗？",
+            "a": "无障碍与拍摄细节未核实；请提前询问并遵守现场告示。"
+          }
+        ]
+      }
+    }
   }
 ]

@@ -398,5 +398,15 @@
       "en": "From fir forest to the open slopes of Koziakas",
       "el": "Από τα έλατα στις ανοιχτές πλαγιές του Κόζιακα"
     }
+  },
+  "agia-paraskevi-neraidochori": {
+    "kind": "church",
+    "policy": "paraskevi",
+    "duration": "",
+    "tagline": {
+      "en": "A former monastery church and its stone architecture",
+      "el": "Ναός παλαιάς μονής και πέτρινη αρχιτεκτονική",
+      "zh": "旧修道院教堂与石砌建筑"
+    }
   }
 }

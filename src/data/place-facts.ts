@@ -36,6 +36,11 @@ const policies = {
     hours: text('Plan the outdoor visit in daylight and follow access signs.', 'Οργανώστε την υπαίθρια επίσκεψη με φως ημέρας και ακολουθήστε τη σήμανση.', '户外游览安排在白天，出入口按现场标识通行。'),
     tickets: free,
   },
+  paraskevi: {
+    hours: text('Check current access before travelling.', 'Ελέγξτε την πρόσβαση πριν ξεκινήσετε.', '出发前确认现场接待安排。'),
+    tickets: askTickets,
+    url: 'https://www.meteorapyligeopark.gr/en/item/church-of-agia-paraskevi-neraidochori/',
+  },
   service: {
     hours: text('Arrange your visit with the monastery around its services.', 'Κανονίστε την επίσκεψη με τη μονή γύρω από τις ακολουθίες.', '入院参观按修道院的接待与礼拜时段安排。'),
     tickets: askTickets,
@@ -153,7 +158,7 @@ export function getVisitFacts(slug: string, locale: GuideLocale) {
   return {
     kind: placeTypes[fact.kind][locale],
     tagline: fact.tagline[locale],
-    duration: fact.duration + units[locale],
+    duration: slug === 'agia-paraskevi-neraidochori' && !fact.duration ? undefined : fact.duration + units[locale],
     address: addresses[slug]?.[locale],
     hours: policy.hours[locale],
     phone: phones[slug],

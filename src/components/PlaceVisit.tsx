@@ -95,7 +95,7 @@ export function PlaceVisit({ place, content, locale }: { place: Place; content: 
       <Section id="visitor-notices" title={t.notices}><p className="leading-relaxed">{notices}</p></Section>
       <Section id="photo-spots" title={t.photography}><p className="leading-relaxed">{itinerary.photo}</p></Section>
       <Section id="where-to-stay" title={t.stay}><p className="leading-relaxed">{place.guide ? byId.stay : t.valleyBase}</p></Section>
-      <PlaceReviews place={place} locale={locale} />
+      {place.slug !== "agia-paraskevi-neraidochori" && <PlaceReviews place={place} locale={locale} />}
       <Section id="traffic-guide" title={t.location}>
         <p>{address}</p>
         <a className="underline" href={place.map}>{p.navigation} {place.names[locale]}</a>

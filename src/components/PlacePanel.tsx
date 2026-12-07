@@ -70,7 +70,7 @@ export function PlaceBasics({ place, locale }: { place: Details; locale: GuideLo
           <tbody className="divide-y">
             <tr><th scope="row" className="p-3 font-semibold">{t.location}</th><td className="p-3">{address}</td></tr>
             {facts && <tr><th scope="row" className="p-3 font-semibold">{t.kind}</th><td className="p-3">{facts.kind}</td></tr>}
-            {facts && <tr><th scope="row" className="p-3 font-semibold">{t.duration}</th><td className="p-3">{facts.duration}</td></tr>}
+            {facts && (place.slug !== "agia-paraskevi-neraidochori" || facts.duration) && <tr><th scope="row" className="p-3 font-semibold">{t.duration}</th><td className="p-3">{facts.duration}</td></tr>}
             {facts?.phone && (
               <tr><th scope="row" className="p-3 font-semibold">{t.phone}</th>
                 <td className="p-3"><a className="underline" href={`tel:${facts.phone.replaceAll(' ', '')}`}>{facts.phone}</a></td></tr>

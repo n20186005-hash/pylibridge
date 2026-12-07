@@ -68,7 +68,7 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
       />
       <Header />
       <main>
-        <section className="max-w-3xl mx-auto px-4 pt-8 pb-4">
+        <section className={`max-w-3xl mx-auto px-4 pb-4 ${place?.slug === "agia-paraskevi-neraidochori" ? "pt-24" : "pt-8"}`}>
           <nav aria-label="Breadcrumb" className="text-sm text-[color:var(--text-secondary, #555)] mb-4">
             {breadcrumb.map((b, i) => (
               <span key={b.url}>
@@ -86,14 +86,14 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
           <h1 className="text-3xl font-bold">{c.h1}</h1>
           <p className="mt-4 text-lg leading-relaxed">{facts?.tagline ?? c.intro}</p>
           {facts && <p className="mt-3 leading-relaxed">{facts.hours}</p>}
-          {place && <a className="block mt-3 underline" href={place.map}>{labels.readReviews}</a>}
+          {place && place.slug !== "agia-paraskevi-neraidochori" && <a className="block mt-3 underline" href={place.map}>{labels.readReviews}</a>}
           {place && <a className="inline-block underline mt-3" href={place.map}>{labels.navigation} {place.names[lang]}</a>}
           {place?.image && (
             <figure className="mt-4">
               <div className="relative aspect-video overflow-hidden rounded-lg">
                 <Image src={place.image} alt={place.names[lang]} fill sizes="(max-width: 768px) 100vw, 736px" className="object-cover" />
               </div>
-              {place.source && <figcaption className="mt-2 text-sm"><a href={place.photoSource ?? place.source} className="underline">{labels.photo} · {place.credit ?? "Ela Meteora Trikala"}</a></figcaption>}
+              {place.source && <figcaption className="mt-2 text-sm"><a href={place.photoSource ?? place.source} className="underline">{labels.photo} · {place.credit ?? "Ela Meteora Trikala"}</a>{place.photoLicense && <> · <a className="underline" href={place.photoLicense}>CC BY-SA 4.0</a></>}</figcaption>}
             </figure>
           )}
         </section>

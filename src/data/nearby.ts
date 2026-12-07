@@ -5,7 +5,7 @@ import legacyVisits from './legacy-visits.json';
 
 export type GuideLocale = 'en' | 'el' | 'zh';
 type Translation = Record<GuideLocale, string>;
-type VisitGuide = { about: string; access: string; route: string[]; photo: string; faq: TopicFaq };
+type VisitGuide = { about: string; access: string; route: string[]; photo: string; faq: TopicFaq; faqs?: TopicFaq[] };
 type Place = {
   slug: string;
   kind: string;
@@ -15,6 +15,7 @@ type Place = {
   guide: Record<GuideLocale, VisitGuide>;
   source?: string;
   photoSource?: string;
+  photoLicense?: string;
   credit?: string;
   image?: string;
 };
@@ -93,7 +94,7 @@ function content(place: Place, locale: GuideLocale): TopicContent {
       { id: 'photography', title: t.photography, body: guide.photo },
       { id: 'stay', title: t.stay, body: stay },
     ],
-    faq: [
+    faq: guide.faqs ?? [
       { q: locale === 'zh' ? t.focusQ : `${t.focusQ} ${name}${locale === 'el' ? ';' : '?'}`, a: guide.route[0] },
       { q: t.accessQ, a: guide.access },
       { q: t.timeQ, a: visit },
@@ -123,6 +124,7 @@ type PlaceDetails = {
   map: string;
   source?: string;
   photoSource?: string;
+  photoLicense?: string;
   credit?: string;
   image?: string;
   guide?: VisitGuide;
@@ -159,7 +161,7 @@ export function getPlaceDetails(topic: Topic, locale: GuideLocale): PlaceDetails
     'koziakas-refuge': 'Καταφύγιο Κόζιακα Χριστόδουλος Χατζηπέτρος, Μπακόλα',
   };
   const query = `${mapNames[slug] ?? pin}, ${location}, Thessaly, Greece`;
-  const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+  const map = slug === 'agia-paraskevi-neraidochori' ? 'https://www.google.com/maps/dir/?api=1&destination=39.539120951235%2C21.414644854761' : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
   return {
     ...(place ?? (existingMedia as Record<string, Pick<Place, 'image' | 'source' | 'credit' | 'photoSource'>>)[slug]),
     slug, names, area, map, kind,
