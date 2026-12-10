@@ -6,6 +6,14 @@ type Authority = {
 };
 
 const authorities = {
+  kraniaMuseum: {
+    url: 'https://krania.gr/laografiko-mouseio/',
+    role: {
+      en: 'The Cultural Association of Krania founded and supports the museum. Arrange visits through the museum’s published telephone number.',
+      el: 'Ο Πολιτιστικός Σύλλογος Κρανιάς δημιούργησε και στηρίζει το μουσείο. Για επίσκεψη καλέστε στον δημοσιευμένο αριθμό του μουσείου.',
+      zh: '博物馆由克拉尼亚文化协会创办并支持。参观可拨打博物馆公布的预约电话。',
+    },
+  },
   doliana: {
     url: 'https://www.meteorapyligeopark.gr/en/item/holy-monastery-of-the-holy-cross-in-doliana/',
     role: {
@@ -154,6 +162,7 @@ const authorities = {
 
 const group: Record<string, keyof typeof authorities> = {
   'doliana-holy-cross': 'doliana',
+  'krania-folk-museum': 'kraniaMuseum',
   'porta-panagia': 'porta',
   'dousiko-monastery': 'dousiko',
   'palaiokarya-bridge': 'pyli',

@@ -2035,5 +2035,123 @@
         }
       }
     }
+  },
+  {
+    "slug": "krania-folk-museum",
+    "kind": "museum",
+    "area": "Krania",
+    "source": "https://www.meteorapyligeopark.gr/en/item/the-folk-museum-of-krania",
+    "image": "/nearby/krania-folk-museum.jpg",
+    "credit": "Meteora–Pyli Geopark",
+    "names": {
+      "en": "Krania Folk Museum",
+      "el": "Λαογραφικό Μουσείο Κρανιάς",
+      "zh": "克拉尼亚民俗博物馆"
+    },
+    "lead": {
+      "en": "See the textiles and household objects of Aspropotamos in Krania’s former primary school. Arrange entry before driving into the village.",
+      "el": "Δείτε υφαντά και οικιακά αντικείμενα του Ασπροποτάμου στο παλιό δημοτικό σχολείο της Κρανιάς. Κανονίστε την είσοδο πριν οδηγήσετε στο χωριό.",
+      "zh": "在克拉尼亚旧小学里看阿斯普罗波塔莫斯的织物和家用器具。开车进村前先约好入馆时间。"
+    },
+    "guide": {
+      "en": {
+        "about": "The school dates to 1870. The Cultural Association of Krania created the museum here with support from residents and the Ministry of Culture. A loom, wool-working tools and family photographs explain everyday Vlach life in the valley.",
+        "access": "Follow the museum pin in Krania and call +30 698 431 1241 to arrange entry.",
+        "route": [
+          "Start with the loom and compare the woven patterns.",
+          "Look at the bridal bed and household utensils, then finish with the photo archive."
+        ],
+        "photo": "Frame the former school from outside and ask before photographing the exhibits.",
+        "faq": {
+          "q": "Can I visit outside summer?",
+          "a": "Visits can be arranged by telephone throughout the year."
+        }
+      },
+      "el": {
+        "about": "Το σχολείο χρονολογείται από το 1870. Ο Πολιτιστικός Σύλλογος Κρανιάς δημιούργησε εδώ το μουσείο με τη στήριξη των κατοίκων και του Υπουργείου Πολιτισμού. Ο αργαλειός, τα εργαλεία επεξεργασίας μαλλιού και οι οικογενειακές φωτογραφίες δείχνουν την καθημερινή ζωή των Βλάχων.",
+        "access": "Ακολουθήστε τη σήμανση για το μουσείο στην Κρανιά και καλέστε στο +30 698 431 1241 για την είσοδο.",
+        "route": [
+          "Ξεκινήστε από τον αργαλειό και συγκρίνετε τα σχέδια των υφαντών.",
+          "Δείτε το νυφικό κρεβάτι και τα οικιακά σκεύη και ολοκληρώστε με το φωτογραφικό αρχείο."
+        ],
+        "photo": "Φωτογραφίστε το παλιό σχολείο από έξω και ρωτήστε πριν φωτογραφίσετε τα εκθέματα.",
+        "faq": {
+          "q": "Μπορώ να το επισκεφθώ εκτός καλοκαιριού;",
+          "a": "Οι επισκέψεις γίνονται όλο τον χρόνο κατόπιν τηλεφωνικής συνεννόησης."
+        }
+      },
+      "zh": {
+        "about": "校舍建于 1870 年。克拉尼亚文化协会在居民和希腊文化部的支持下创办了博物馆。织机、羊毛加工工具和家庭照片记录了河谷里弗拉赫人的日常生活。",
+        "access": "导航至克拉尼亚村内的博物馆，致电 +30 698 431 1241 约定入馆时间。",
+        "route": [
+          "从织机看起，对照几件织物的图案。",
+          "看过婚床和家用器具后，再去看照片档案。"
+        ],
+        "photo": "可在校舍外取景，拍摄展品前先问馆方。",
+        "faq": {
+          "q": "夏季以外也能参观吗？",
+          "a": "全年可以电话预约参观。"
+        }
+      }
+    }
+  },
+  {
+    "slug": "michos-bridge",
+    "kind": "walk",
+    "area": "Anthousa",
+    "source": "https://www.meteorapyligeopark.gr/en/item/stone-bridge-of-anthoussa-michos",
+    "image": "/nearby/michos-bridge.jpg",
+    "credit": "Meteora–Pyli Geopark",
+    "names": {
+      "en": "Michos Stone Bridge in Anthousa",
+      "el": "Πέτρινο Γεφύρι του Μίχου στην Ανθούσα",
+      "zh": "安苏萨米霍斯石桥"
+    },
+    "lead": {
+      "en": "Look for the twin stone arches over the upper Acheloos near Anthousa. Visit as a separate stop from the nearby Galaktotrophousa monastery.",
+      "el": "Αναζητήστε τα δύο πέτρινα τόξα στον άνω Αχελώο, κοντά στην Ανθούσα. Κάντε ξεχωριστή στάση από τη γειτονική Μονή Γαλακτοτροφούσας.",
+      "zh": "在安苏萨附近的阿赫洛奥斯河上游找这座双拱石桥。把它与附近的圣母修道院安排为两个停靠点。"
+    },
+    "guide": {
+      "en": {
+        "about": "The bridge stood on a mule route linking the Aspropotamos villages with Tzoumerka. Local tradition connects its construction with access between Anthousa and the monastery founded in 1799. One opening spans 12.5 metres.",
+        "access": "Use the bridge pin near the Tria Potamia–Chaliki road before the Anthousa and Baros turnoff. Stop only where there is room clear of traffic.",
+        "route": [
+          "From the approach, find a safe position with a view of both arches.",
+          "Look for the smaller opening, then return to the road before continuing towards Anthousa."
+        ],
+        "photo": "Use a side view to show both arches and the slope of the crossing.",
+        "faq": {
+          "q": "Should I navigate to the monastery first?",
+          "a": "The bridge has its own map pin. It sits north of the monastery and can be paired with it as a separate stop."
+        }
+      },
+      "el": {
+        "about": "Το γεφύρι βρισκόταν στο μονοπάτι των υποζυγίων που ένωνε τα χωριά του Ασπροποτάμου με τα Τζουμέρκα. Η παράδοση συνδέει την κατασκευή του με την πρόσβαση από την Ανθούσα στη μονή του 1799. Το ένα άνοιγμα έχει πλάτος 12,5 μέτρα.",
+        "access": "Χρησιμοποιήστε τη θέση του γεφυριού κοντά στον δρόμο Τρία Ποτάμια–Χαλίκι, πριν από τη διακλάδωση για Ανθούσα και Μπάρο. Σταματήστε μόνο σε χώρο εκτός της κυκλοφορίας.",
+        "route": [
+          "Από την πρόσβαση βρείτε ασφαλές σημείο με θέα και στα δύο τόξα.",
+          "Εντοπίστε το μικρότερο άνοιγμα και επιστρέψτε στον δρόμο πριν συνεχίσετε προς την Ανθούσα."
+        ],
+        "photo": "Φωτογραφίστε από το πλάι ώστε να φαίνονται τα δύο τόξα και η κλίση του καταστρώματος.",
+        "faq": {
+          "q": "Να βάλω πρώτα τη μονή στην πλοήγηση;",
+          "a": "Το γεφύρι έχει δικό του σημείο στον χάρτη. Βρίσκεται βόρεια της μονής και συνδυάζεται μαζί της ως ξεχωριστή στάση."
+        }
+      },
+      "zh": {
+        "about": "石桥位于从阿斯普罗波塔莫斯村落通往祖迈尔卡的旧骡道上。当地传说建桥是为了方便安苏萨村与 1799 年创建的修道院往来。其中一个拱洞跨度为 12.5 米。",
+        "access": "沿三河镇至哈利基公路行驶，在通往安苏萨与巴罗斯的岔口前按石桥坐标导航。只在离开行车道且允许停车的地方停靠。",
+        "route": [
+          "从入口找一个能同时看见两孔石拱的安全位置。",
+          "看过较小的拱洞后折返公路，再往安苏萨方向走。"
+        ],
+        "photo": "从侧面把双拱和桥面坡度一起拍进去。",
+        "faq": {
+          "q": "需要先导航到修道院吗？",
+          "a": "石桥有独立地图落点，位于修道院北边，可以在同一程分别停靠。"
+        }
+      }
+    }
   }
 ]

@@ -21,6 +21,7 @@ type Place = {
 };
 
 const areas: Record<string, Translation> = {
+  Anthousa: { en: "Anthousa, Aspropotamos", el: "Ανθούσα Ασπροποτάμου", zh: "阿斯普罗波塔莫斯安苏萨" },
   Krania: { en: 'Krania, Aspropotamos', el: 'Κρανιά Ασπροποτάμου', zh: '阿斯普罗波塔莫斯克拉尼亚' },
   Pyli: { en: 'Pyli', el: 'Πύλη', zh: '皮利' },
   'Agios Vissarion': { en: 'Agios Vissarion', el: 'Άγιος Βησσαρίων', zh: '圣维萨里翁' },
@@ -106,12 +107,19 @@ function content(place: Place, locale: GuideLocale): TopicContent {
   };
 }
 
+const mountainStops: Record<string, string[]> = {
+  'agia-paraskevi-neraidochori': ['krania-folk-museum'],
+  'krania-folk-museum': ['agia-paraskevi-neraidochori', 'doliana-holy-cross'],
+  'doliana-holy-cross': ['krania-folk-museum', 'michos-bridge'],
+  'michos-bridge': ['doliana-holy-cross'],
+};
+
 export const NEARBY_TOPICS: Topic[] = places.map((place, index) => {
   const neighbor = places.find((other, i) => i !== index && other.area === place.area);
   return {
     slug: `nearby/${place.slug}`,
     category: 'nearby',
-    related: ['nearby-attractions', neighbor ? `nearby/${neighbor.slug}` : 'nearby/porta-panagia'],
+    related: ['nearby-attractions', ...(mountainStops[place.slug] ?? [neighbor?.slug ?? 'porta-panagia']).map((slug) => `nearby/${slug}`)],
     en: content(place, 'en'),
     el: content(place, 'el'),
     zh: content(place, 'zh'),
@@ -167,8 +175,14 @@ export function getPlaceDetails(topic: Topic, locale: GuideLocale): PlaceDetails
   const map = slug === 'agia-paraskevi-neraidochori'
     ? 'https://www.google.com/maps/dir/?api=1&destination=39.539120951235%2C21.414644854761'
     : search;
-  const directions = slug === 'doliana-holy-cross'
-    ? 'https://www.google.com/maps/dir/?api=1&destination=39.630346735259%2C21.341878592598'
+  const coordinates: Record<string, string> = {
+    'doliana-holy-cross': '39.630346735259,21.341878592598',
+    'krania-folk-museum': '39.619950456516,21.348726153374',
+    'michos-bridge': '39.654910087692,21.204982256671',
+  };
+  const destination = coordinates[slug];
+  const directions = destination
+    ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(destination)}`
     : map;
   return {
     ...(place ?? (existingMedia as Record<string, Pick<Place, 'image' | 'source' | 'credit' | 'photoSource'>>)[slug]),
