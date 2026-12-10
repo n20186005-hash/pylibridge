@@ -1976,5 +1976,64 @@
         ]
       }
     }
+  },
+  {
+    "slug": "doliana-holy-cross",
+    "kind": "faith",
+    "area": "Krania",
+    "source": "https://www.meteorapyligeopark.gr/en/item/holy-monastery-of-the-holy-cross-in-doliana/",
+    "image": "/nearby/doliana-holy-cross.jpg",
+    "credit": "Meteora–Pyli Geopark",
+    "names": {
+      "en": "Holy Cross Monastery at Doliana",
+      "el": "Ιερά Μονή Τιμίου Σταυρού Δολιανών",
+      "zh": "多利亚纳圣十字修道院"
+    },
+    "lead": {
+      "en": "Follow the road between Krania and Doliana to a stone church rising among the firs of Aspropotamos. Allow time to circle the building and look up at the domes from more than one side.",
+      "el": "Στον δρόμο ανάμεσα στην Κρανιά και τα Δολιανά, ένας πέτρινος ναός ξεπροβάλλει μέσα στα έλατα του Ασπροποτάμου. Αφιερώστε χρόνο στον περίβολο για να δείτε τους τρούλους από διαφορετικές πλευρές.",
+      "zh": "沿克拉尼亚与多利亚纳之间的山路走，一座石砌教堂从阿斯普罗波塔莫斯的冷杉林中露出来。留点时间绕教堂一周，从不同方向看屋顶的圆顶。"
+    },
+    "guide": {
+      "en": {
+        "about": "The surviving church of the eighteenth-century monastery is a three-aisled basilica. Some of the small domes on the slate roof are decorative, so the roofline is more elaborate than the interior suggests. The central dome collapsed after wartime damage in 1943, and residents helped launch restoration in the 1950s.",
+        "access": "Use the monastery pin between Krania and Doliana and allow time for the mountain road. Confirm the visit before leaving the valley, especially if the monastery is your main stop.",
+        "route": [
+          "Begin outside and look for carved reliefs in the stonework.",
+          "Walk around to the east side for the apses and roofline. Enter the church if it is receiving visitors."
+        ],
+        "photo": "From the edge of the courtyard, use a wide frame to include the stone roof, its domes and the firs.",
+        "faq": {
+          "q": "Why are there more domes visible outside?",
+          "a": "Several of the small rooftop domes are decorative and do not open into the church."
+        }
+      },
+      "el": {
+        "about": "Ο σωζόμενος ναός της μονής του 18ου αιώνα είναι τρίκλιτη βασιλική. Μερικοί από τους μικρούς τρούλους στη στέγη από σχιστόπλακες είναι διακοσμητικοί. Ο κεντρικός τρούλος κατέρρευσε μετά τις καταστροφές του 1943 και οι κάτοικοι συνέβαλαν στην έναρξη της αποκατάστασης τη δεκαετία του 1950.",
+        "access": "Ακολουθήστε το σημείο της μονής ανάμεσα στην Κρανιά και τα Δολιανά και υπολογίστε χρόνο για τον ορεινό δρόμο. Επιβεβαιώστε τη δυνατότητα επίσκεψης πριν ανεβείτε, ιδίως αν η μονή είναι ο κύριος προορισμός σας.",
+        "route": [
+          "Ξεκινήστε έξω και αναζητήστε τα ανάγλυφα στη λιθοδομή.",
+          "Περάστε στην ανατολική πλευρά για τις κόγχες και τη στέγη. Μπείτε στον ναό εφόσον δέχεται επισκέπτες."
+        ],
+        "photo": "Από την άκρη της αυλής, χωρέστε στο ίδιο κάδρο τη στέγη, τους τρούλους και τα έλατα.",
+        "faq": {
+          "q": "Γιατί φαίνονται περισσότεροι τρούλοι απ’ έξω;",
+          "a": "Μερικοί μικροί τρούλοι είναι διακοσμητικοί και δεν έχουν άνοιγμα προς το εσωτερικό του ναού."
+        }
+      },
+      "zh": {
+        "about": "这座三廊式教堂是十八世纪修道院现存的建筑。石板屋顶上有些小圆顶用于装饰，从外面看到的圆顶比从室内看到的多。中央圆顶在 1943 年的战争破坏后倒塌，当地居民于二十世纪五十年代协助启动修复。",
+        "access": "导航到克拉尼亚与多利亚纳之间的修道院，给山路留出时间。若修道院是此行的主要目的地，上山前先确认参观安排。",
+        "route": [
+          "从外墙看起，找一找石砌墙面上的浮雕。",
+          "绕到东侧看半圆形后殿和屋顶轮廓。教堂接待游客时再入内。"
+        ],
+        "photo": "从院子边缘用广角把石板屋顶、圆顶和冷杉一起拍进去。",
+        "faq": {
+          "q": "为什么从外面看到的圆顶更多？",
+          "a": "部分小圆顶是屋顶装饰，底下没有通到教堂内部的开口。"
+        }
+      }
+    }
   }
 ]

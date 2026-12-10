@@ -32,6 +32,14 @@ const ticketsUrl = 'https://meteora.travel/guides/meteora-monasteries-tickets/';
 const monastery = (hours: Translation, url = mountainHours): Policy => ({ hours, tickets: monasticTickets, url, ticketsUrl });
 
 const policies = {
+  doliana: {
+    hours: text(
+      'April to October, 10:00–18:00 except Wednesdays. Check the monastery’s arrangements for holidays and Easter week.',
+      'Απρίλιο έως Οκτώβριο, 10:00–18:00 εκτός Τετάρτης. Δείτε τις ρυθμίσεις της μονής για τις αργίες και την εβδομάδα μετά το Πάσχα.',
+      '4 月至 10 月 10:00–18:00，周三除外。节假日和复活节后一周的接待安排见修道院资料。'),
+    tickets: askTickets,
+    url: 'https://www.meteorapyligeopark.gr/en/item/holy-monastery-of-the-holy-cross-in-doliana/',
+  },
   open: {
     hours: text('Plan the outdoor visit in daylight and follow access signs.', 'Οργανώστε την υπαίθρια επίσκεψη με φως ημέρας και ακολουθήστε τη σήμανση.', '户外游览安排在白天，出入口按现场标识通行。'),
     tickets: free,

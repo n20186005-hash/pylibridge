@@ -6,6 +6,14 @@ type Authority = {
 };
 
 const authorities = {
+  doliana: {
+    url: 'https://www.meteorapyligeopark.gr/en/item/holy-monastery-of-the-holy-cross-in-doliana/',
+    role: {
+      en: 'The Monastery of St Stephen in Meteora runs the site. The Ephorate of Antiquities of Trikala works with the monastery on conservation.',
+      el: 'Η Ιερά Μονή Αγίου Στεφάνου Μετεώρων έχει την ευθύνη λειτουργίας. Η Εφορεία Αρχαιοτήτων Τρικάλων συνεργάζεται με τη μονή για τη συντήρηση.',
+      zh: '梅黛奥拉圣斯蒂芬修道院负责这里的日常运营，并与特里卡拉古物局合作维护古迹。',
+    },
+  },
   pyli: {
     url: 'https://dimospylis.gr/',
     role: {
@@ -145,6 +153,7 @@ const authorities = {
 } satisfies Record<string, Authority>;
 
 const group: Record<string, keyof typeof authorities> = {
+  'doliana-holy-cross': 'doliana',
   'porta-panagia': 'porta',
   'dousiko-monastery': 'dousiko',
   'palaiokarya-bridge': 'pyli',

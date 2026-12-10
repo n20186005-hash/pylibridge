@@ -408,5 +408,15 @@
       "el": "Ναός παλαιάς μονής και πέτρινη αρχιτεκτονική",
       "zh": "旧修道院教堂与石砌建筑"
     }
+  },
+  "doliana-holy-cross": {
+    "kind": "church",
+    "policy": "doliana",
+    "duration": "30–45",
+    "tagline": {
+      "en": "Stone domes above the firs of Aspropotamos",
+      "el": "Πέτρινοι τρούλοι ανάμεσα στα έλατα του Ασπροποτάμου",
+      "zh": "冷杉林中的多圆顶石教堂"
+    }
   }
 }

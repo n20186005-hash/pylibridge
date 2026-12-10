@@ -21,6 +21,7 @@ type Place = {
 };
 
 const areas: Record<string, Translation> = {
+  Krania: { en: 'Krania, Aspropotamos', el: 'Κρανιά Ασπροποτάμου', zh: '阿斯普罗波塔莫斯克拉尼亚' },
   Pyli: { en: 'Pyli', el: 'Πύλη', zh: '皮利' },
   'Agios Vissarion': { en: 'Agios Vissarion', el: 'Άγιος Βησσαρίων', zh: '圣维萨里翁' },
   'Kato Palaiokarya': { en: 'Kato Palaiokarya', el: 'Κάτω Παλαιοκαρυά', zh: '下帕莱奥卡里亚' },
@@ -122,6 +123,7 @@ type PlaceDetails = {
   names: Translation;
   area: Translation;
   map: string;
+  directions?: string;
   source?: string;
   photoSource?: string;
   photoLicense?: string;
@@ -160,11 +162,17 @@ export function getPlaceDetails(topic: Topic, locale: GuideLocale): PlaceDetails
     'meteora-geology-museum': 'Μουσείο Γεωλογικών Σχηματισμών Μετεώρων, Πλατεία Καστρακίου',
     'koziakas-refuge': 'Καταφύγιο Κόζιακα Χριστόδουλος Χατζηπέτρος, Μπακόλα',
   };
-  const query = `${mapNames[slug] ?? pin}, ${location}, Thessaly, Greece`;
-  const map = slug === 'agia-paraskevi-neraidochori' ? 'https://www.google.com/maps/dir/?api=1&destination=39.539120951235%2C21.414644854761' : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+  const query = `${mapNames[slug] ?? pin}, ${area.en}, Thessaly, Greece`;
+  const search = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+  const map = slug === 'agia-paraskevi-neraidochori'
+    ? 'https://www.google.com/maps/dir/?api=1&destination=39.539120951235%2C21.414644854761'
+    : search;
+  const directions = slug === 'doliana-holy-cross'
+    ? 'https://www.google.com/maps/dir/?api=1&destination=39.630346735259%2C21.341878592598'
+    : map;
   return {
     ...(place ?? (existingMedia as Record<string, Pick<Place, 'image' | 'source' | 'credit' | 'photoSource'>>)[slug]),
-    slug, names, area, map, kind,
+    slug, names, area, map, directions, kind,
     guide: place?.guide[locale],
     legacy: legacyVisits[slug as keyof typeof legacyVisits]?.[locale],
   };

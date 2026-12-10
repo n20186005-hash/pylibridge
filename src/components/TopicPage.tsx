@@ -87,7 +87,7 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
           <p className="mt-4 text-lg leading-relaxed">{facts?.tagline ?? c.intro}</p>
           {facts && <p className="mt-3 leading-relaxed">{facts.hours}</p>}
           {place && place.slug !== "agia-paraskevi-neraidochori" && <a className="block mt-3 underline" href={place.map}>{labels.readReviews}</a>}
-          {place && <a className="inline-block underline mt-3" href={place.map}>{labels.navigation} {place.names[lang]}</a>}
+          {place && <a className="inline-block underline mt-3" href={place.directions ?? place.map}>{labels.navigation} {place.names[lang]}</a>}
           {place?.image && (
             <figure className="mt-4">
               <div className="relative aspect-video overflow-hidden rounded-lg">
