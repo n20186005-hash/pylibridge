@@ -77,7 +77,7 @@ export function PlaceBasics({ place, locale }: { place: Details; locale: GuideLo
             )}
             {authority && (
               <tr><th scope="row" className="p-3 font-semibold">{t.management}</th>
-                <td className="p-3"><a className="underline" href={authority.url}>{t.contactLink}</a></td></tr>
+                <td className="p-3"><a className="underline" href={authority.url}>{authority.role[locale]}</a></td></tr>
             )}
           </tbody>
         </table>
