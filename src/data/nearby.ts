@@ -5,7 +5,7 @@ import legacyVisits from './legacy-visits.json';
 
 export type GuideLocale = 'en' | 'el' | 'zh';
 type Translation = Record<GuideLocale, string>;
-type VisitGuide = { about: string; access: string; route: string[]; photo: string; faq: TopicFaq; faqs?: TopicFaq[] };
+type VisitGuide = { about: string; access: string; route: string[]; photo: string; faq: TopicFaq; extraFaq?: TopicFaq; faqs?: TopicFaq[] };
 type Place = {
   slug: string;
   kind: string;
@@ -100,9 +100,10 @@ function content(place: Place, locale: GuideLocale): TopicContent {
       { q: locale === 'zh' ? t.focusQ : `${t.focusQ} ${name}${locale === 'el' ? ';' : '?'}`, a: guide.route[0] },
       { q: t.accessQ, a: guide.access },
       { q: t.timeQ, a: visit },
-      { q: t.finishQ, a: guide.route[1] },
+      { q: t.finishQ, a: guide.route[guide.route.length - 1] },
       { q: t.photoQ, a: guide.photo },
       guide.faq,
+      ...(guide.extraFaq ? [guide.extraFaq] : []),
     ],
   };
 }
@@ -163,6 +164,9 @@ export function getPlaceDetails(topic: Topic, locale: GuideLocale): PlaceDetails
   const names = place?.names ?? { en: topic.en.h1, el: topic.el.h1, zh: topic.zh.h1 };
   const area = areas[location];
   const mapNames: Record<string, string> = {
+    'krania-folk-museum': 'Λαογραφικό Μουσείο Κρανιάς, Κρανιά 420 36',
+    'doliana-holy-cross': 'Ιερά Μονή Τιμίου Σταυρού Δολιανών, Δολιανά Κρανιάς',
+    'michos-bridge': 'Πέτρινο Γεφύρι του Μίχου, Ανθούσα Ασπροποτάμου 420 36',
     'trikala-synagogue': 'Kal Kadosh Yavanim Synagogue, Athanasiou Diakou',
     'trikala-sports-museum': 'Δημοτικό Ιστορικό Αθλητικό Μουσείο, Καστρακίδειο, Καποδιστρίου',
     'trikala-central-bridge': 'Κεντρική Γέφυρα Τρικάλων, Πλατεία Ηρώων Πολυτεχνείου',

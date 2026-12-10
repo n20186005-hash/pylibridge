@@ -3,6 +3,9 @@ import { NEARBY_TOPICS } from '@/data/nearby';
 import type { TopicCategory } from '@/data/types';
 
 const FEATURED_NEARBY = [
+  'nearby/krania-folk-museum',
+  'nearby/doliana-holy-cross',
+  'nearby/michos-bridge',
   'nearby/suspension-footbridge',
   'nearby/goura-monastery',
   'nearby/pertouli-ski-centre',
