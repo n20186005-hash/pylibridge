@@ -5,7 +5,7 @@ import legacyVisits from './legacy-visits.json';
 
 export type GuideLocale = 'en' | 'el' | 'zh';
 type Translation = Record<GuideLocale, string>;
-type VisitGuide = { about: string; access: string; route: string[]; photo: string; faq: TopicFaq; faqs?: TopicFaq[] };
+type VisitGuide = { about: string; access: string; route: string[]; photo: string; faq: TopicFaq; extraFaq?: TopicFaq; faqs?: TopicFaq[] };
 type Place = {
   slug: string;
   kind: string;
@@ -21,6 +21,8 @@ type Place = {
 };
 
 const areas: Record<string, Translation> = {
+  Anthousa: { en: "Anthousa, Aspropotamos", el: "Ανθούσα Ασπροποτάμου", zh: "阿斯普罗波塔莫斯安苏萨" },
+  Krania: { en: 'Krania, Aspropotamos', el: 'Κρανιά Ασπροποτάμου', zh: '阿斯普罗波塔莫斯克拉尼亚' },
   Pyli: { en: 'Pyli', el: 'Πύλη', zh: '皮利' },
   'Agios Vissarion': { en: 'Agios Vissarion', el: 'Άγιος Βησσαρίων', zh: '圣维萨里翁' },
   'Kato Palaiokarya': { en: 'Kato Palaiokarya', el: 'Κάτω Παλαιοκαρυά', zh: '下帕莱奥卡里亚' },
@@ -98,19 +100,27 @@ function content(place: Place, locale: GuideLocale): TopicContent {
       { q: locale === 'zh' ? t.focusQ : `${t.focusQ} ${name}${locale === 'el' ? ';' : '?'}`, a: guide.route[0] },
       { q: t.accessQ, a: guide.access },
       { q: t.timeQ, a: visit },
-      { q: t.finishQ, a: guide.route[1] },
+      { q: t.finishQ, a: guide.route[guide.route.length - 1] },
       { q: t.photoQ, a: guide.photo },
       guide.faq,
+      ...(guide.extraFaq ? [guide.extraFaq] : []),
     ],
   };
 }
+
+const mountainStops: Record<string, string[]> = {
+  'agia-paraskevi-neraidochori': ['krania-folk-museum'],
+  'krania-folk-museum': ['agia-paraskevi-neraidochori', 'doliana-holy-cross'],
+  'doliana-holy-cross': ['krania-folk-museum', 'michos-bridge'],
+  'michos-bridge': ['doliana-holy-cross'],
+};
 
 export const NEARBY_TOPICS: Topic[] = places.map((place, index) => {
   const neighbor = places.find((other, i) => i !== index && other.area === place.area);
   return {
     slug: `nearby/${place.slug}`,
     category: 'nearby',
-    related: ['nearby-attractions', neighbor ? `nearby/${neighbor.slug}` : 'nearby/porta-panagia'],
+    related: ['nearby-attractions', ...(mountainStops[place.slug] ?? [neighbor?.slug ?? 'porta-panagia']).map((slug) => `nearby/${slug}`)],
     en: content(place, 'en'),
     el: content(place, 'el'),
     zh: content(place, 'zh'),
@@ -122,6 +132,7 @@ type PlaceDetails = {
   names: Translation;
   area: Translation;
   map: string;
+  directions?: string;
   source?: string;
   photoSource?: string;
   photoLicense?: string;
@@ -153,6 +164,9 @@ export function getPlaceDetails(topic: Topic, locale: GuideLocale): PlaceDetails
   const names = place?.names ?? { en: topic.en.h1, el: topic.el.h1, zh: topic.zh.h1 };
   const area = areas[location];
   const mapNames: Record<string, string> = {
+    'krania-folk-museum': 'Λαογραφικό Μουσείο Κρανιάς, Κρανιά 420 36',
+    'doliana-holy-cross': 'Ιερά Μονή Τιμίου Σταυρού Δολιανών, Δολιανά Κρανιάς',
+    'michos-bridge': 'Πέτρινο Γεφύρι του Μίχου, Ανθούσα Ασπροποτάμου 420 36',
     'trikala-synagogue': 'Kal Kadosh Yavanim Synagogue, Athanasiou Diakou',
     'trikala-sports-museum': 'Δημοτικό Ιστορικό Αθλητικό Μουσείο, Καστρακίδειο, Καποδιστρίου',
     'trikala-central-bridge': 'Κεντρική Γέφυρα Τρικάλων, Πλατεία Ηρώων Πολυτεχνείου',
@@ -160,11 +174,23 @@ export function getPlaceDetails(topic: Topic, locale: GuideLocale): PlaceDetails
     'meteora-geology-museum': 'Μουσείο Γεωλογικών Σχηματισμών Μετεώρων, Πλατεία Καστρακίου',
     'koziakas-refuge': 'Καταφύγιο Κόζιακα Χριστόδουλος Χατζηπέτρος, Μπακόλα',
   };
-  const query = `${mapNames[slug] ?? pin}, ${location}, Thessaly, Greece`;
-  const map = slug === 'agia-paraskevi-neraidochori' ? 'https://www.google.com/maps/dir/?api=1&destination=39.539120951235%2C21.414644854761' : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+  const query = `${mapNames[slug] ?? pin}, ${area.en}, Thessaly, Greece`;
+  const search = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+  const map = slug === 'agia-paraskevi-neraidochori'
+    ? 'https://www.google.com/maps/dir/?api=1&destination=39.539120951235%2C21.414644854761'
+    : search;
+  const coordinates: Record<string, string> = {
+    'doliana-holy-cross': '39.630346735259,21.341878592598',
+    'krania-folk-museum': '39.619950456516,21.348726153374',
+    'michos-bridge': '39.654910087692,21.204982256671',
+  };
+  const destination = coordinates[slug];
+  const directions = destination
+    ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(destination)}`
+    : map;
   return {
     ...(place ?? (existingMedia as Record<string, Pick<Place, 'image' | 'source' | 'credit' | 'photoSource'>>)[slug]),
-    slug, names, area, map, kind,
+    slug, names, area, map, directions, kind,
     guide: place?.guide[locale],
     legacy: legacyVisits[slug as keyof typeof legacyVisits]?.[locale],
   };

@@ -408,5 +408,35 @@
       "el": "Ναός παλαιάς μονής και πέτρινη αρχιτεκτονική",
       "zh": "旧修道院教堂与石砌建筑"
     }
+  },
+  "doliana-holy-cross": {
+    "kind": "church",
+    "policy": "doliana",
+    "duration": "30–45",
+    "tagline": {
+      "en": "Stone domes above the firs of Aspropotamos",
+      "el": "Πέτρινοι τρούλοι ανάμεσα στα έλατα του Ασπροποτάμου",
+      "zh": "冷杉林中的多圆顶石教堂"
+    }
+  },
+  "krania-folk-museum": {
+    "kind": "museum",
+    "policy": "kraniaMuseum",
+    "duration": "30–45",
+    "tagline": {
+      "en": "Vlach textiles in Krania’s former village school",
+      "el": "Βλάχικα υφαντά στο παλιό σχολείο της Κρανιάς",
+      "zh": "旧校舍里的弗拉赫织物与生活史"
+    }
+  },
+  "michos-bridge": {
+    "kind": "bridge",
+    "policy": "michos",
+    "duration": "15–25",
+    "tagline": {
+      "en": "Twin stone arches over the upper Acheloos",
+      "el": "Δύο πέτρινα τόξα στον άνω Αχελώο",
+      "zh": "阿赫洛奥斯河上游的双拱石桥"
+    }
   }
 }

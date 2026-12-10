@@ -6,6 +6,30 @@ type Authority = {
 };
 
 const authorities = {
+  michos: {
+    url: 'https://www.dimosmeteoron.com/',
+    role: {
+      en: 'Ask the Municipality of Meteora about local access to Michos Bridge. Its municipal plan lists the bridge near the Anthousa turnoff, where the old mule route crossed the Acheloos.',
+      el: 'Για την τοπική πρόσβαση στο γεφύρι του Μίχου απευθυνθείτε στον Δήμο Μετεώρων. Το δημοτικό σχέδιο καταγράφει το γεφύρι κοντά στη διακλάδωση της Ανθούσας, όπου το παλιό μονοπάτι των υποζυγίων περνούσε τον Αχελώο.',
+      zh: '米霍斯石桥的当地通行情况可向梅黛奥拉市政府查询。市政规划将这座桥列在安苏萨岔口附近，旧时驮队由此跨过阿赫洛奥斯河。',
+    },
+  },
+  kraniaMuseum: {
+    url: 'https://krania.gr/laografiko-mouseio/',
+    role: {
+      en: 'The Cultural Association of Krania founded and supports the museum. Arrange visits through the museum’s published telephone number. The collection occupies the former village school, where textiles and tools trace everyday life in the upper valley.',
+      el: 'Ο Πολιτιστικός Σύλλογος Κρανιάς δημιούργησε και στηρίζει το μουσείο. Για επίσκεψη καλέστε στον δημοσιευμένο αριθμό του μουσείου. Η συλλογή στεγάζεται στο παλιό σχολείο του χωριού και παρουσιάζει υφαντά και εργαλεία της καθημερινής ζωής στην κοιλάδα.',
+      zh: '博物馆由克拉尼亚文化协会创办并支持。参观可拨打博物馆公布的预约电话。馆舍由旧小学改成，织物和工具记录了河谷居民的日常生活。',
+    },
+  },
+  doliana: {
+    url: 'https://www.meteorapyligeopark.gr/en/item/holy-monastery-of-the-holy-cross-in-doliana/',
+    role: {
+      en: 'The Monastery of St Stephen in Meteora runs the site. The Ephorate of Antiquities of Trikala works with the monastery on conservation. The church’s slate roof and clustered domes stand above the firs between Krania and Doliana.',
+      el: 'Η Ιερά Μονή Αγίου Στεφάνου Μετεώρων έχει την ευθύνη λειτουργίας. Η Εφορεία Αρχαιοτήτων Τρικάλων συνεργάζεται με τη μονή για τη συντήρηση. Η στέγη με σχιστόπλακες και οι τρούλοι του ναού ξεπροβάλλουν μέσα στα έλατα ανάμεσα στην Κρανιά και τα Δολιανά.',
+      zh: '梅黛奥拉圣斯蒂芬修道院负责这里的日常运营，并与特里卡拉古物局合作维护古迹。教堂坐落在克拉尼亚与多利亚纳之间，石板屋面上的圆顶从冷杉林中露出来。',
+    },
+  },
   pyli: {
     url: 'https://dimospylis.gr/',
     role: {
@@ -145,6 +169,9 @@ const authorities = {
 } satisfies Record<string, Authority>;
 
 const group: Record<string, keyof typeof authorities> = {
+  'doliana-holy-cross': 'doliana',
+  'krania-folk-museum': 'kraniaMuseum',
+  'michos-bridge': 'michos',
   'porta-panagia': 'porta',
   'dousiko-monastery': 'dousiko',
   'palaiokarya-bridge': 'pyli',

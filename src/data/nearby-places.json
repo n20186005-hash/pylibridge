@@ -1976,5 +1976,227 @@
         ]
       }
     }
+  },
+  {
+    "slug": "doliana-holy-cross",
+    "kind": "faith",
+    "area": "Krania",
+    "source": "https://www.meteorapyligeopark.gr/en/item/holy-monastery-of-the-holy-cross-in-doliana/",
+    "image": "/nearby/doliana-holy-cross.jpg",
+    "credit": "Meteora–Pyli Geopark",
+    "names": {
+      "en": "Holy Cross Monastery at Doliana",
+      "el": "Ιερά Μονή Τιμίου Σταυρού Δολιανών",
+      "zh": "多利亚纳圣十字修道院"
+    },
+    "lead": {
+      "en": "Follow the road between Krania and Doliana to a stone church rising among the firs of Aspropotamos. Allow time to circle the building and look up at the domes from more than one side.",
+      "el": "Στον δρόμο ανάμεσα στην Κρανιά και τα Δολιανά, ένας πέτρινος ναός ξεπροβάλλει μέσα στα έλατα του Ασπροποτάμου. Αφιερώστε χρόνο στον περίβολο για να δείτε τους τρούλους από διαφορετικές πλευρές.",
+      "zh": "沿克拉尼亚与多利亚纳之间的山路走，一座石砌教堂从阿斯普罗波塔莫斯的冷杉林中露出来。留点时间绕教堂一周，从不同方向看屋顶的圆顶。"
+    },
+    "guide": {
+      "en": {
+        "about": "The surviving church of the eighteenth-century monastery is a three-aisled basilica. Some of the small domes on the slate roof are decorative, so the roofline is more elaborate than the interior suggests. The central dome collapsed after wartime damage in 1943, and residents helped launch restoration in the 1950s. Compare the semicircular apses with the roof above them. From the east you can see how the smaller domes step down towards the outer walls.",
+        "access": "Use the monastery pin between Krania and Doliana and allow time for the mountain road. Confirm the visit before leaving the valley, especially if the monastery is your main stop.",
+        "route": [
+          "Begin outside and look for carved reliefs in the stonework.",
+          "Walk around to the east side for the apses and roofline. Enter the church if it is receiving visitors.",
+          "Pause by the north side to look for the relief carving before returning to the entrance."
+        ],
+        "photo": "From the edge of the courtyard, use a wide frame to include the stone roof, its domes and the firs.",
+        "faq": {
+          "q": "Why are there more domes visible outside?",
+          "a": "Several of the small rooftop domes are decorative and do not open into the church."
+        },
+        "extraFaq": {
+          "q": "Can I combine the church with the folk museum?",
+          "a": "Yes. Book the museum first, then fit the church around its seasonal visiting hours. Each has its own map pin."
+        }
+      },
+      "el": {
+        "about": "Ο σωζόμενος ναός της μονής του 18ου αιώνα είναι τρίκλιτη βασιλική. Μερικοί από τους μικρούς τρούλους στη στέγη από σχιστόπλακες είναι διακοσμητικοί. Ο κεντρικός τρούλος κατέρρευσε μετά τις καταστροφές του 1943 και οι κάτοικοι συνέβαλαν στην έναρξη της αποκατάστασης τη δεκαετία του 1950. Συγκρίνετε τις ημικυκλικές αψίδες με τη στέγη. Από τα ανατολικά φαίνεται πώς οι μικρότεροι τρούλοι κατεβαίνουν προς τους εξωτερικούς τοίχους.",
+        "access": "Ακολουθήστε το σημείο της μονής ανάμεσα στην Κρανιά και τα Δολιανά και υπολογίστε χρόνο για τον ορεινό δρόμο. Επιβεβαιώστε τη δυνατότητα επίσκεψης πριν ανεβείτε, ιδίως αν η μονή είναι ο κύριος προορισμός σας.",
+        "route": [
+          "Ξεκινήστε έξω και αναζητήστε τα ανάγλυφα στη λιθοδομή.",
+          "Περάστε στην ανατολική πλευρά για τις κόγχες και τη στέγη. Μπείτε στον ναό εφόσον δέχεται επισκέπτες.",
+          "Σταθείτε στη βόρεια πλευρά για να δείτε τα ανάγλυφα πριν γυρίσετε στην είσοδο."
+        ],
+        "photo": "Από την άκρη της αυλής, χωρέστε στο ίδιο κάδρο τη στέγη, τους τρούλους και τα έλατα.",
+        "faq": {
+          "q": "Γιατί φαίνονται περισσότεροι τρούλοι απ’ έξω;",
+          "a": "Μερικοί μικροί τρούλοι είναι διακοσμητικοί και δεν έχουν άνοιγμα προς το εσωτερικό του ναού."
+        },
+        "extraFaq": {
+          "q": "Μπορώ να το συνδυάσω με το λαογραφικό μουσείο;",
+          "a": "Ναι. Κλείστε πρώτα την επίσκεψη στο μουσείο και προγραμματίστε τον ναό σύμφωνα με το εποχικό ωράριό του. Κάθε σημείο έχει δικό του χάρτη."
+        }
+      },
+      "zh": {
+        "about": "这座三廊式教堂是十八世纪修道院现存的建筑。石板屋顶上有些小圆顶用于装饰，从外面看到的圆顶比从室内看到的多。中央圆顶在 1943 年的战争破坏后倒塌，当地居民于二十世纪五十年代协助启动修复。 先看东侧半圆形后殿，再抬头看上方屋顶。站在东侧尤其容易看出小圆顶怎样一层层降向外墙。",
+        "access": "导航到克拉尼亚与多利亚纳之间的修道院，给山路留出时间。若修道院是此行的主要目的地，上山前先确认参观安排。",
+        "route": [
+          "从外墙看起，找一找石砌墙面上的浮雕。",
+          "绕到东侧看半圆形后殿和屋顶轮廓。教堂接待游客时再入内。",
+          "返程前到北侧看看石墙上的浮雕，再走回入口。"
+        ],
+        "photo": "从院子边缘用广角把石板屋顶、圆顶和冷杉一起拍进去。",
+        "faq": {
+          "q": "为什么从外面看到的圆顶更多？",
+          "a": "部分小圆顶是屋顶装饰，底下没有通到教堂内部的开口。"
+        },
+        "extraFaq": {
+          "q": "可以和民俗博物馆安排在同一天吗？",
+          "a": "可以。先约定博物馆入场时间，再按教堂的季节开放安排排顺序。两处有各自的地图入口。"
+        }
+      }
+    }
+  },
+  {
+    "slug": "krania-folk-museum",
+    "kind": "museum",
+    "area": "Krania",
+    "source": "https://www.meteorapyligeopark.gr/en/item/the-folk-museum-of-krania",
+    "image": "/nearby/krania-folk-museum.jpg",
+    "credit": "Meteora–Pyli Geopark",
+    "names": {
+      "en": "Krania Folk Museum",
+      "el": "Λαογραφικό Μουσείο Κρανιάς",
+      "zh": "克拉尼亚民俗博物馆"
+    },
+    "lead": {
+      "en": "See the textiles and household objects of Aspropotamos in Krania’s former primary school. Arrange entry before driving into the village.",
+      "el": "Δείτε υφαντά και οικιακά αντικείμενα του Ασπροποτάμου στο παλιό δημοτικό σχολείο της Κρανιάς. Κανονίστε την είσοδο πριν οδηγήσετε στο χωριό.",
+      "zh": "在克拉尼亚旧小学里看阿斯普罗波塔莫斯的织物和家用器具。开车进村前先约好入馆时间。"
+    },
+    "guide": {
+      "en": {
+        "about": "The school dates to 1870. The Cultural Association of Krania created the museum here with support from residents and the Ministry of Culture. A loom, wool-working tools and family photographs explain everyday Vlach life in the valley. Before entering, look for the row of tall windows in the former school’s stone exterior. Inside, compare the loom with the finished cloth, then look at the costume patterns and family photographs for how the objects were used.",
+        "access": "Follow the museum pin in Krania and call +30 698 431 1241 to arrange entry.",
+        "route": [
+          "Start with the loom and compare the woven patterns.",
+          "Look at the bridal bed and household utensils, then finish with the photo archive.",
+          "On the way out, look back at the long classroom windows from the lane."
+        ],
+        "photo": "Frame the former school from outside and ask before photographing the exhibits.",
+        "faq": {
+          "q": "Can I visit outside summer?",
+          "a": "Visits can be arranged by telephone throughout the year."
+        },
+        "extraFaq": {
+          "q": "What should I look for if I only have half an hour?",
+          "a": "Start with the loom and textiles, then use the family photographs to put the costumes and household objects in context."
+        }
+      },
+      "el": {
+        "about": "Το σχολείο χρονολογείται από το 1870. Ο Πολιτιστικός Σύλλογος Κρανιάς δημιούργησε εδώ το μουσείο με τη στήριξη των κατοίκων και του Υπουργείου Πολιτισμού. Ο αργαλειός, τα εργαλεία επεξεργασίας μαλλιού και οι οικογενειακές φωτογραφίες δείχνουν την καθημερινή ζωή των Βλάχων. Πριν μπείτε, προσέξτε τη σειρά των ψηλών παραθύρων στην πέτρινη όψη του παλιού σχολείου. Μέσα, συγκρίνετε τον αργαλειό με τα έτοιμα υφαντά και αναζητήστε στις φωτογραφίες πώς χρησιμοποιούνταν οι φορεσιές και τα αντικείμενα.",
+        "access": "Ακολουθήστε τη σήμανση για το μουσείο στην Κρανιά και καλέστε στο +30 698 431 1241 για την είσοδο.",
+        "route": [
+          "Ξεκινήστε από τον αργαλειό και συγκρίνετε τα σχέδια των υφαντών.",
+          "Δείτε το νυφικό κρεβάτι και τα οικιακά σκεύη και ολοκληρώστε με το φωτογραφικό αρχείο.",
+          "Βγαίνοντας, κοιτάξτε από τον δρόμο τη σειρά των ψηλών παραθύρων του σχολείου."
+        ],
+        "photo": "Φωτογραφίστε το παλιό σχολείο από έξω και ρωτήστε πριν φωτογραφίσετε τα εκθέματα.",
+        "faq": {
+          "q": "Μπορώ να το επισκεφθώ εκτός καλοκαιριού;",
+          "a": "Οι επισκέψεις γίνονται όλο τον χρόνο κατόπιν τηλεφωνικής συνεννόησης."
+        },
+        "extraFaq": {
+          "q": "Τι αξίζει να δω αν έχω μόνο μισή ώρα;",
+          "a": "Ξεκινήστε από τον αργαλειό και τα υφαντά. Οι οικογενειακές φωτογραφίες δείχνουν πώς χρησιμοποιούνταν οι φορεσιές και τα οικιακά αντικείμενα."
+        }
+      },
+      "zh": {
+        "about": "校舍建于 1870 年。克拉尼亚文化协会在居民和希腊文化部的支持下创办了博物馆。织机、羊毛加工工具和家庭照片记录了河谷里弗拉赫人的日常生活。 进门前留意石砌校舍外墙那一排高窗。入内后把织机和成品织物对照着看，再从服饰纹样和家庭照片中找这些物件在日常生活中的用途。",
+        "access": "导航至克拉尼亚村内的博物馆，致电 +30 698 431 1241 约定入馆时间。",
+        "route": [
+          "从织机看起，对照几件织物的图案。",
+          "看过婚床和家用器具后，再去看照片档案。",
+          "出馆后在巷道上回望校舍立面，看高窗怎样沿墙排列。"
+        ],
+        "photo": "可在校舍外取景，拍摄展品前先问馆方。",
+        "faq": {
+          "q": "夏季以外也能参观吗？",
+          "a": "全年可以电话预约参观。"
+        },
+        "extraFaq": {
+          "q": "只有半小时，优先看什么？",
+          "a": "先看织机和织物，再看家庭照片，从中辨认服饰和家用物件的使用场景。"
+        }
+      }
+    }
+  },
+  {
+    "slug": "michos-bridge",
+    "kind": "walk",
+    "area": "Anthousa",
+    "source": "https://www.meteorapyligeopark.gr/en/item/stone-bridge-of-anthoussa-michos",
+    "image": "/nearby/michos-bridge.jpg",
+    "credit": "Meteora–Pyli Geopark",
+    "names": {
+      "en": "Michos Stone Bridge in Anthousa",
+      "el": "Πέτρινο Γεφύρι του Μίχου στην Ανθούσα",
+      "zh": "安苏萨米霍斯石桥"
+    },
+    "lead": {
+      "en": "Look for the twin stone arches over the upper Acheloos near Anthousa. Visit as a separate stop from the nearby Galaktotrophousa monastery.",
+      "el": "Αναζητήστε τα δύο πέτρινα τόξα στον άνω Αχελώο, κοντά στην Ανθούσα. Κάντε ξεχωριστή στάση από τη γειτονική Μονή Γαλακτοτροφούσας.",
+      "zh": "在安苏萨附近的阿赫洛奥斯河上游找这座双拱石桥。把它与附近的圣母修道院安排为两个停靠点。"
+    },
+    "guide": {
+      "en": {
+        "about": "The bridge stood on a mule route linking the Aspropotamos villages with Tzoumerka. Local tradition connects its construction with access between Anthousa and the monastery founded in 1799. One opening spans 12.5 metres. Viewed side-on, the large arch clears the main channel and the smaller opening sits beside it. Look at how the deck rises above the main span and drops towards either bank.",
+        "access": "Use the bridge pin near the Tria Potamia–Chaliki road before the Anthousa and Baros turnoff. Stop only where there is room clear of traffic.",
+        "route": [
+          "From the approach, find a safe position with a view of both arches.",
+          "Look for the smaller opening, then return to the road before continuing towards Anthousa.",
+          "Before leaving, look back from the approach to see the deck profile without descending to the riverbed."
+        ],
+        "photo": "Use a side view to show both arches and the slope of the crossing.",
+        "faq": {
+          "q": "Should I navigate to the monastery first?",
+          "a": "The bridge has its own map pin. It sits north of the monastery and can be paired with it as a separate stop."
+        },
+        "extraFaq": {
+          "q": "Do I need to go down to the water for a photograph?",
+          "a": "Use a clear view from the approach. The two openings and the shape of the deck are visible from the side."
+        }
+      },
+      "el": {
+        "about": "Το γεφύρι βρισκόταν στο μονοπάτι των υποζυγίων που ένωνε τα χωριά του Ασπροποτάμου με τα Τζουμέρκα. Η παράδοση συνδέει την κατασκευή του με την πρόσβαση από την Ανθούσα στη μονή του 1799. Το ένα άνοιγμα έχει πλάτος 12,5 μέτρα. Από το πλάι, το μεγάλο τόξο γεφυρώνει την κύρια κοίτη και το μικρότερο άνοιγμα βρίσκεται δίπλα του. Προσέξτε πώς το κατάστρωμα ανεβαίνει πάνω από το μεγάλο τόξο και κατεβαίνει προς τις όχθες.",
+        "access": "Χρησιμοποιήστε τη θέση του γεφυριού κοντά στον δρόμο Τρία Ποτάμια–Χαλίκι, πριν από τη διακλάδωση για Ανθούσα και Μπάρο. Σταματήστε μόνο σε χώρο εκτός της κυκλοφορίας.",
+        "route": [
+          "Από την πρόσβαση βρείτε ασφαλές σημείο με θέα και στα δύο τόξα.",
+          "Εντοπίστε το μικρότερο άνοιγμα και επιστρέψτε στον δρόμο πριν συνεχίσετε προς την Ανθούσα.",
+          "Πριν φύγετε, κοιτάξτε το περίγραμμα του καταστρώματος από την πρόσβαση χωρίς να κατεβείτε στην κοίτη."
+        ],
+        "photo": "Φωτογραφίστε από το πλάι ώστε να φαίνονται τα δύο τόξα και η κλίση του καταστρώματος.",
+        "faq": {
+          "q": "Να βάλω πρώτα τη μονή στην πλοήγηση;",
+          "a": "Το γεφύρι έχει δικό του σημείο στον χάρτη. Βρίσκεται βόρεια της μονής και συνδυάζεται μαζί της ως ξεχωριστή στάση."
+        },
+        "extraFaq": {
+          "q": "Πρέπει να κατέβω στο νερό για φωτογραφία;",
+          "a": "Διαλέξτε σημείο με καθαρή θέα από την πρόσβαση. Από το πλάι φαίνονται τα δύο ανοίγματα και το σχήμα του καταστρώματος."
+        }
+      },
+      "zh": {
+        "about": "石桥位于从阿斯普罗波塔莫斯村落通往祖迈尔卡的旧骡道上。当地传说建桥是为了方便安苏萨村与 1799 年创建的修道院往来。其中一个拱洞跨度为 12.5 米。 从侧面能看见大拱跨过主河道，小拱紧邻一侧。沿桥身看，桥面从两岸逐步抬高，在主跨上方达到高处。",
+        "access": "沿三河镇至哈利基公路行驶，在通往安苏萨与巴罗斯的岔口前按石桥坐标导航。只在离开行车道且允许停车的地方停靠。",
+        "route": [
+          "从入口找一个能同时看见两孔石拱的安全位置。",
+          "看过较小的拱洞后折返公路，再往安苏萨方向走。",
+          "离开前从入口回望桥面的轮廓，无需走下河床。"
+        ],
+        "photo": "从侧面把双拱和桥面坡度一起拍进去。",
+        "faq": {
+          "q": "需要先导航到修道院吗？",
+          "a": "石桥有独立地图落点，位于修道院北边，可以在同一程分别停靠。"
+        },
+        "extraFaq": {
+          "q": "拍照一定要走到水边吗？",
+          "a": "在入口一侧找无遮挡的角度即可。从侧面能看清两孔石拱及桥面的起伏。"
+        }
+      }
+    }
   }
 ]

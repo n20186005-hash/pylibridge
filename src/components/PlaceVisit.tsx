@@ -65,10 +65,10 @@ export function PlaceVisit({ place, content, locale }: { place: Place; content: 
   const address = facts.address ?? `${place.names[locale]} · ${place.area[locale]}`;
   return (
     <>
+      <PlaceAbout place={place} locale={locale} />
       <Section id="explore" title={t.explore}><p className="leading-relaxed">{content.intro}</p></Section>
       <Section id="visit-tips" title={t.tips}><p className="leading-relaxed">{place.guide ? byId.visit : itinerary.route[0]}</p></Section>
       <Section id="attraction-highlights" title={t.features}><p className="leading-relaxed">{facts.tagline}</p></Section>
-      <PlaceAbout place={place} locale={locale} />
       <PlaceBasics place={place} locale={locale} />
       <Section id="opening-hours" title={t.hours}>
         <p className="leading-relaxed">{facts.hours}</p>
@@ -98,7 +98,7 @@ export function PlaceVisit({ place, content, locale }: { place: Place; content: 
       {place.slug !== "agia-paraskevi-neraidochori" && <PlaceReviews place={place} locale={locale} />}
       <Section id="traffic-guide" title={t.location}>
         <p>{address}</p>
-        <a className="underline" href={place.map}>{p.navigation} {place.names[locale]}</a>
+        <a className="underline" href={place.directions ?? place.map}>{p.navigation} {place.names[locale]}</a>
       </Section>
     </>
   );
