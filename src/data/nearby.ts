@@ -5,7 +5,7 @@ import legacyVisits from './legacy-visits.json';
 
 export type GuideLocale = 'en' | 'el' | 'zh';
 type Translation = Record<GuideLocale, string>;
-type VisitGuide = { about: string; access: string; route: string[]; photo: string; faq: TopicFaq; extraFaq?: TopicFaq; faqs?: TopicFaq[] };
+type VisitGuide = { highlights?: string; tips?: string; practicalFaq?: TopicFaq; about: string; access: string; route: string[]; photo: string; faq: TopicFaq; extraFaq?: TopicFaq; faqs?: TopicFaq[] };
 type Place = {
   slug: string;
   kind: string;
@@ -104,6 +104,7 @@ function content(place: Place, locale: GuideLocale): TopicContent {
       { q: t.photoQ, a: guide.photo },
       guide.faq,
       ...(guide.extraFaq ? [guide.extraFaq] : []),
+      ...(guide.practicalFaq ? [guide.practicalFaq] : []),
     ],
   };
 }

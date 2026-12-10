@@ -150,6 +150,9 @@ const policies = {
 } satisfies Record<string, Policy>;
 
 const addresses: Record<string, Translation> = {
+  'doliana-holy-cross': text('Doliana–Krania, Aspropotamos, Kalambaka 422 00', 'Δολιανά–Κρανιά Ασπροποτάμου, Καλαμπάκα 422 00', '阿斯普罗波塔莫斯，多利亚纳–克拉尼亚，卡兰巴卡 422 00'),
+  'krania-folk-museum': text('Former primary school, Krania 420 36', 'Παλιό δημοτικό σχολείο, Κρανιά 420 36', '克拉尼亚旧小学，420 36'),
+  'michos-bridge': text('Tria Potamia–Chaliki road, near the Anthousa junction, Aspropotamos 420 36', 'Επαρχιακή οδός Τρία Ποτάμια–Χαλίκι, κοντά στη διακλάδωση Ανθούσας, Ασπροπόταμος 420 36', '三河镇至哈利基公路，安苏萨岔口附近，阿斯普罗波塔莫斯 420 36'),
   'tsitsanis-museum': text('1 Karditsis Street, Trikala 421 00', 'Καρδίτσης 1, Τρίκαλα 421 00', '卡尔季齐斯街 1 号，特里卡拉 421 00'),
   'meteora-natural-history-museum': text('46 Pindou Street, Kalambaka 422 00', 'Πίνδου 46, Καλαμπάκα 422 00', '平都街 46 号，卡兰巴卡 422 00'),
   'trikala-sports-museum': text('Kastrakideio, Kapodistriou Street, Trikala', 'Καστρακίδειο, Καποδιστρίου, Τρίκαλα', '卡波迪斯特里乌街卡斯特拉基迪奥楼，特里卡拉'),
