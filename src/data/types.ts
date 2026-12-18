@@ -1,4 +1,9 @@
-export type TopicSection = { id: string; title: string; body: string };
+export type TopicSection = {
+  id: string;
+  title: string;
+  body: string;
+  source?: { href: string; label: string };
+};
 export type TopicFaq = { q: string; a: string };
 export type TopicContent = {
   metaTitle: string;

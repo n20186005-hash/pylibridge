@@ -45,17 +45,17 @@ function PhotoSpotCard({ title, description, location, index }: { title: string;
       </div>
       
       <div className="relative z-10">
-        <div className="flex items-start justify-between gap-4 mb-3">
-          <h3 className="font-semibold text-lg" style={{ color: 'var(--text-primary)' }}>
+        <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2 mb-3">
+          <h3 className="min-w-0 font-semibold text-lg [overflow-wrap:anywhere]" style={{ color: 'var(--text-primary)' }}>
             {title}
           </h3>
           {location && (
-            <div className="flex-shrink-0 bg-black/5 dark:bg-white/10 px-2.5 py-1 rounded-full flex items-center gap-1.5">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" style={{ color: 'var(--accent)' }}>
+            <div className="min-w-0 max-w-full bg-black/5 dark:bg-white/10 px-2.5 py-1 rounded-full flex items-center gap-1.5">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="shrink-0" style={{ color: 'var(--accent)' }}>
                 <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                 <circle cx="12" cy="10" r="3" />
               </svg>
-              <span className="text-xs font-medium" style={{ color: 'var(--text-secondary)' }}>{location}</span>
+              <span className="min-w-0 text-xs font-medium [overflow-wrap:anywhere]" style={{ color: 'var(--text-secondary)' }}>{location}</span>
             </div>
           )}
         </div>

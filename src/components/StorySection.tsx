@@ -179,7 +179,7 @@ export default function StorySection() {
                   {item.year}
                 </div>
                 <div
-                  className="flex-1 rounded-xl p-4"
+                  className="min-w-0 flex-1 rounded-xl p-4 [overflow-wrap:anywhere]"
                   style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}
                 >
                   <h4 className="font-semibold mb-1" style={{ color: 'var(--text-primary)' }}>
@@ -202,7 +202,7 @@ export default function StorySection() {
           {facts.map((fact, i) => (
             <div
               key={i}
-              className="rounded-xl p-5 text-center"
+              className="min-w-0 rounded-xl p-5 text-center [overflow-wrap:anywhere]"
               style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}
             >
               <p className="text-xl font-bold mb-1" style={{ color: 'var(--accent)' }}>

@@ -9,7 +9,13 @@ import Footer from './Footer';
 import { getTopic, CATEGORY_LABELS } from '@/data/topics';
 import type { TopicCategory } from '@/data/types';
 import { notFound } from 'next/navigation';
-import { buildWebPageJsonLd, buildBreadcrumbJsonLd, buildFaqJsonLd, SITE_URL } from '@/lib/site';
+import {
+  BRIDGE_ACCESS_REVIEWED_DATE,
+  buildWebPageJsonLd,
+  buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
+  SITE_URL,
+} from '@/lib/site';
 
 export default function TopicPage({ slug, locale }: { slug: string; locale: string }) {
   const topic = getTopic(slug);
@@ -29,6 +35,7 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
     },
   ] : c.faq;
   const bridgeGuide = slug === 'history/pyli-bridge' || topic.category === 'transport';
+  const arrivalGuide = slug === 'getting-there';
   const cat = CATEGORY_LABELS[topic.category as TopicCategory];
   const catLabel = cat?.[locale as 'el' | 'en' | 'zh'] ?? '';
 
@@ -40,7 +47,13 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
     { name: c.h1, url: self },
   ];
 
-  const pageData = buildWebPageJsonLd({ locale, url: self, title: c.metaTitle, description: c.intro });
+  const pageData = buildWebPageJsonLd({
+    locale,
+    url: self,
+    title: c.metaTitle,
+    description: c.intro,
+    reviewedDate: arrivalGuide ? BRIDGE_ACCESS_REVIEWED_DATE : undefined,
+  });
   if (place) {
     delete pageData.datePublished;
     delete pageData.dateModified;
@@ -66,9 +79,9 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <Header />
+      <Header solid={arrivalGuide} />
       <main>
-        <section className={`max-w-3xl mx-auto px-4 pb-4 ${place?.slug === "agia-paraskevi-neraidochori" ? "pt-24" : "pt-8"}`}>
+        <section className={`max-w-3xl mx-auto px-4 pb-4 ${arrivalGuide || place?.slug === "agia-paraskevi-neraidochori" ? "pt-24" : "pt-8"}`}>
           <nav aria-label="Breadcrumb" className="text-sm text-[color:var(--text-secondary, #555)] mb-4">
             {breadcrumb.map((b, i) => (
               <span key={b.url}>
@@ -113,6 +126,11 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
             <article key={s.id} id={s.id}>
               <h2 className="text-2xl font-semibold mb-2">{s.title}</h2>
               <p className="leading-relaxed">{s.body}</p>
+              {s.source && (
+                <a href={s.source.href} className="mt-2 inline-block underline">
+                  {s.source.label}
+                </a>
+              )}
             </article>
           ))}
         </section>}
@@ -164,7 +182,9 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
 
         {!place && <section className="max-w-3xl mx-auto px-4 py-6">
           <p className="text-sm text-[color:var(--text-secondary,#555)]">
-            {locale === 'el' ? (
+            {arrivalGuide ? (
+              <a href={`/${locale}`} className="underline">{breadcrumb[0].name}</a>
+            ) : locale === 'el' ? (
               <>
                 Ανεξάρτητος, μη κερδοσκοπικός οδηγός ταξιδιού. Πληροφορίες επαληθεύτηκαν τον Οκτώβριο 2026 από
                 δημόσιες πηγές (Γεώπαρκο Μετεώρων–Πύλης, Visit Thessaly). Ώρες, μενού και τιμές μπορεί να αλλάζουν —

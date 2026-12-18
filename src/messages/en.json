@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Pyli Stone Bridge: Directions, Parking & Nearby Attractions",
-    "description": "Historic 16th-century stone bridge over the Portaikos River at Pyli, Trikala. Free entry, free parking, how to get from Trikala, best time to visit and map."
+    "title": "Pyli Stone Bridge near Trikala | Directions and Parking",
+    "description": "Visit the historic stone arch over the Portaikos in Pyli. Find the route from Trikala, where to park, how to connect by bus and what free access means."
   },
   "header": {
     "home": "Home",
@@ -72,7 +72,7 @@
     }
   },
   "entity": {
-    "statement": "Welcome to the Arched Bridge of Portaikos River at Pyli, widely recognized as the historic Arched Bridge of Portaikos River. Located at the 22nd km of the Trikala-Arta national road in the town of Pyli, Thessaly, Greece, this 16th-century single-arch stone bridge is one of the region's most treasured landmarks.",
+    "statement": "Pyli Bridge is the stone arch built in 1514 over the Portaikos River at Pyli, in the Trikala region of Thessaly. It stands west of Pyli town at the 22 km marker on the Trikala–Arta national road.",
     "nearby": "When visiting the Arched Bridge of Portaikos River at Pyli, visitors can easily explore surrounding historical landmarks and points of interest, including the 13th-century Byzantine monastery of Porta Panagia and the scenic mountain villages of Elati and Pertouli.",
     "hierarchy": [
       "Arched Bridge of Portaikos River at Pyli",
@@ -221,13 +221,13 @@
   "hours": {
     "title": "Visiting Information",
     "park": "Access",
-    "parkTime": "Open 24 hours, outdoor monument",
+    "parkTime": "Open-air monument with free access",
     "bestTime": "Best Time to Visit",
     "bestTimeSpring": "Spring: Mild weather, surrounding nature in bloom",
     "bestTimeSummer": "Summer: Early morning or evening to avoid heat",
     "bestTimeAutumn": "Autumn: Pleasant temperatures, beautiful foliage",
     "bestTimeWinter": "Winter: Fewer visitors, peaceful atmosphere",
-    "tip": "The bridge is freely accessible at any time. No entrance fee required."
+    "tip": "The Greek Government Gazette lists free access without specifying visiting hours. Plan your visit in daylight and follow any site notices."
   },
   "tickets": {
     "title": "Admission Information",
@@ -240,14 +240,15 @@
   },
   "transport": {
     "title": "How to Get Here",
-    "subtitle": "Whether you drive, take a taxi, arrive by coach or fly in, here is the full route to the bridge by travel mode — with journey times, reference costs and things to watch for. All times and distances are typical values; check live road conditions and official timetables on the day.",
+    "subtitle": "Drive along the Trikala–Arta road to the stone arch. By bus, plan the last leg from your stop in Pyli and confirm the return service before you set out.",
+    "guideLink": "Detailed directions from Trikala and Pyli town",
     "labelDuration": "Journey time",
     "labelDistance": "Distance",
     "labelCost": "Indicative cost",
     "facts": [
-      { "label": "From Trikala centre", "value": "approx. 22 km" },
+      { "label": "From Trikala", "value": "National road towards Pyli" },
       { "label": "From Pyli town centre", "value": "approx. 2 km" },
-      { "label": "Nearest airport", "value": "Ioannina (IOA), approx. 85 km" },
+      { "label": "KTEL bus route", "value": "Trikala–Pyli–Mouzaki" },
       { "label": "Road marker", "value": "22nd km, Trikala–Arta national road" }
     ],
     "modes": [
@@ -255,21 +256,21 @@
         "id": "driving",
         "title": "By car",
         "duration": "approx. 25–35 min from Trikala",
-        "distance": "approx. 22 km",
+        "distance": "",
         "cost": "Fuel; free parking by the bridge",
-        "detail": "Driving is the most flexible way to reach the bridge. Follow the kilometre markers along the Trikala–Arta national road and pull into the parking area at the bridge head at the 22nd km. The road is in good condition throughout.",
+        "detail": "From Trikala, follow the national road towards Arta and Pyli. Navigate to the stone bridge pin at the 22 km marker and use the parking area near the bridge.",
         "steps": [
-          "Search for “Pyli Bridge” in your maps app, or enter the Plus Code FJ62+65",
-          "Follow the national road and watch for the 22nd km marker",
-          "Park in the free roadside area — spaces are limited, so arrive before midday",
-          "Walk a few dozen metres from the parking area to the bridge head"
+          "Open the map pin for “Arched Bridge of Portaikos River at Pyli”.",
+          "Follow the Trikala–Arta national road towards Pyli.",
+          "Use the parking area near the bridge.",
+          "Continue to the stone arch on foot."
         ]
       },
       {
         "id": "taxi",
         "title": "By taxi",
         "duration": "approx. 25–35 min each way",
-        "distance": "approx. 22 km",
+        "distance": "",
         "cost": "approx. €30–€45 each way",
         "detail": "Taxis can be found in Trikala and in Pyli town, and can drop you right at the bridge head. The bridge area is not a regular taxi rank, so returning vehicles are rare and the return leg needs planning.",
         "steps": [
@@ -310,15 +311,14 @@
       {
         "id": "bus",
         "title": "Regional bus & local connection",
-        "duration": "Trikala–Pyli approx. 30–40 minutes",
-        "distance": "approx. 22 km",
+        "duration": "",
+        "distance": "roughly 2 km after Pyli",
         "cost": "Low regional fare — check station notices",
-        "detail": "Regional buses run between Trikala and Pyli, but services are limited and usually reduced at weekends. From Pyli town centre it is about 2 km to the bridge, walkable or a short taxi ride.",
+        "detail": "KTEL Trikala publishes a Trikala–Pyli–Mouzaki route. From your stop in Pyli, continue by taxi or use a walking route you have checked in advance.",
         "steps": [
-          "Check the day's departures to Pyli (Πύλη) at Trikala bus station",
-          "From Pyli town centre, walk roughly 25–30 minutes along local roads to the bridge",
-          "In poor weather or with limited mobility, take a taxi for the last 2 km",
-          "Confirm the time of the last return service before you set off"
+          "Ask KTEL which stop to use in Pyli and check the last return bus.",
+          "Plan the final leg from your stop to the historic bridge pin.",
+          "If a suitable walking route is unavailable, arrange a taxi and a return pickup."
         ]
       },
       {
@@ -337,22 +337,21 @@
       },
       {
         "id": "walk",
-        "title": "On foot or by bike",
+        "title": "Walking from Pyli",
         "duration": "approx. 25–30 min walk from Pyli",
         "distance": "approx. 2 km",
         "cost": "None",
-        "detail": "From Pyli town centre it is about 2 km of local road to the bridge, mixing asphalt with country lanes. Cycling works too, but traffic on the national road is fast, so take care.",
+        "detail": "It is roughly 2 km from the centre of Pyli to the bridge. Check the route from your starting point and arrange a taxi if the walking section is unsuitable.",
         "steps": [
-          "Leave Pyli town centre on the road leading towards the national road",
-          "Watch for vehicles; some sections of country lane have no footway",
-          "The 22nd km marker brings you to the bridge head parking area",
-          "In summer, walk early or late to avoid the midday sun"
+          "Use the stone bridge pin to plan the final approach.",
+          "Allow for road traffic where there is no footway.",
+          "At the bridge, continue on foot and take care on uneven stone."
         ]
       }
     ],
     "tipsTitle": "General transport tips",
     "tips": [
-      "The most reliable waypoint for the last leg is “22nd km of the Trikala–Arta national road”; the Plus Code FJ62+65 also works in most map apps.",
+      "Use the map pin for the stone arch built in 1514. The 22 km marker identifies its location on the national road.",
       "Free parking by the bridge is limited — arrive before midday at weekends and on public holidays.",
       "Public transport is limited and often reduced at weekends: check the day's timetable and allow a buffer.",
       "Returning vehicles are rare, so agree a waiting time with your driver or pre-book the return trip.",
@@ -882,12 +881,6 @@
         "rating": 4,
         "date": "2025-11-18",
         "text": "Historic and picturesque. The access is easy from the main road. Would recommend combining with a visit to Pyli town."
-      },
-      {
-        "name": "Anna M.",
-        "rating": 5,
-        "date": "2025-10-22",
-        "text": "Love the architecture and history. It's free to visit and open anytime. Perfect for a quick historical stop."
       }
     ]
   },
@@ -899,8 +892,8 @@
         "a": "The Arched Bridge of Portaikos River is located at the 22nd km of the Trikala-Arta national road, in the town of Pyli, Thessaly, Greece (Plus Code FJ62+65, Pili 420 32)."
       },
       {
-        "q": "Is the Arched Bridge of Portaikos River free to visit?",
-        "a": "Yes. The Arched Bridge of Portaikos River is a public open-air monument and is free to visit at any time, year-round. No entrance ticket is required."
+        "q": "Do I need a ticket to visit Pyli Bridge?",
+        "a": "The Greek Government Gazette lists the bridge as freely accessible and gives no visiting hours for it. Plan to visit in daylight and follow any notices at the site."
       },
       {
         "q": "What is the history of the Pyli bridge?",
@@ -924,7 +917,7 @@
       },
       {
         "q": "How do I get to the bridge from Athens or Thessaloniki?",
-        "a": "Both cities have KTEL coaches to Trikala (around 4.5–5 hours from Athens, 2.5–3 hours from Thessaloniki); from there take a regional service to Pyli or a taxi. Trains require a change at Palaiofarsalos. Driving or hiring a car is the most flexible option, and the nearest airport is Ioannina (IOA), about 85 km away."
+        "a": "Check KTEL coach timetables from Athens or Thessaloniki to Trikala, then arrange the local bus to Pyli or a taxi. If you are taking the local bus, check the last return from Pyli before leaving."
       },
       {
         "q": "Is it still worth visiting in rain or when the river is high?",
@@ -935,12 +928,12 @@
         "a": "The deck is about 2.1 m wide with an uneven stone surface, and the short path from the road is cobbled with no ramps or handrails, so pushchairs and wheelchairs struggle — a child carrier or the roadside viewpoint works better. Cycling is fine on the national road and local lanes as far as the parking area, but the deck is narrow, so walk your bike across."
       },
       {
-        "q": "Is the bridge open 24 hours, and is there an entrance fee?",
-        "a": "Yes. It is an open-air monument with no gate or ticket office, and admission is free, so you can visit at any hour. There is no lighting at night, so plan to finish before dark."
+        "q": "Is the stone bridge the same as the suspension footbridge?",
+        "a": "Pyli Bridge, also called the Arched Bridge of the Portaikos River, is the single stone arch built in 1514. The suspension footbridge is a separate crossing. Use the pin on this page for the stone bridge."
       },
       {
         "q": "How do I get to the bridge from Trikala?",
-        "a": "It is about 22 km from Trikala city centre, roughly 25–35 minutes by car along the Trikala–Arta national road: follow the kilometre markers and pull in at the 22nd km. Parking by the bridge head is free but limited, so arrive before midday. A taxi costs about €30–45 each way; the bridge is not a regular taxi rank, so pre-book your return."
+        "a": "Drive towards Pyli on the Trikala–Arta national road. The stone arch is at the 22 km marker, west of the town. If you take the KTEL bus, get off in Pyli and plan the last leg separately."
       },
       {
         "q": "What else is worth seeing near the bridge?",
@@ -962,6 +955,11 @@
     "subtitle": "This is an independent, non-profit educational website. The information presented here is compiled from the official public sources listed below.",
     "legendNote": "Note on sources: the bridge's construction year (1514) and the name of its founder are recorded on a marble inscription set into the bridge itself. Stories about Saint Vissarion's life draw on local tradition and hagiography; where historical and legendary accounts differ, this is noted in the text.",
     "items": [
+      {
+        "name": "Greek Government Gazette, issue B 6405",
+        "url": "https://www.mydocman.gr/document/wVkl7A7b5Ap/download#page=25",
+        "desc": "Entry 47.9 lists free access to the arched bridge of the Portaikos River."
+      },
       {
         "name": "Greek National Tourism Organization (GNTO)",
         "url": "https://www.visitgreece.gr/",
@@ -998,7 +996,7 @@
         "desc": "The official meteorological service of Greece; national forecasts and weather warnings."
       }
     ],
-    "dateNote": "Data and content last reviewed: 20 September 2026."
+    "dateNote": "Bridge access information reviewed on 17 December 2026."
   },
   "footer": {
     "brandName": "Arched Bridge of Portaikos River",

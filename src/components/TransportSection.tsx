@@ -1,4 +1,5 @@
-import { useTranslations, useMessages } from 'next-intl';
+import Link from 'next/link';
+import { useLocale, useTranslations, useMessages } from 'next-intl';
 
 type TransportMode = {
   id: string;
@@ -11,6 +12,7 @@ type TransportMode = {
 };
 
 export default function TransportSection() {
+  const locale = useLocale();
   const t = useTranslations('transport');
   const messages = useMessages() as any;
   const modes = (messages?.transport?.modes || []) as TransportMode[];
@@ -27,9 +29,16 @@ export default function TransportSection() {
           {t('title')}
         </h2>
         <div className="w-12 h-0.5 mb-4" style={{ background: 'var(--accent)' }} />
-        <p className="text-sm mb-10 max-w-3xl leading-relaxed" style={{ color: 'var(--text-muted)' }}>
+        <p className="text-sm max-w-3xl leading-relaxed" style={{ color: 'var(--text-muted)' }}>
           {t('subtitle')}
         </p>
+        <Link
+          href={`/${locale}/getting-there`}
+          className="mt-2 mb-10 inline-block text-sm underline"
+          style={{ color: 'var(--text-secondary)' }}
+        >
+          {t('guideLink')}
+        </Link>
 
         {facts.length > 0 && (
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-12">

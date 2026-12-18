@@ -23,6 +23,7 @@ export const GOVT_TOURISM_URL = 'https://www.visitgreece.gr/';
 export const HERO_IMAGE = `${SITE_URL}/gallery/arched-bridge-of-portaikos-river-at-pyli-1.jpg`;
 export const PUBLISHER_NAME = 'Pyli Bridge Cultural Heritage Project';
 export const CONTENT_REVIEWED_DATE = '2026-10-23';
+export const BRIDGE_ACCESS_REVIEWED_DATE = '2026-12-17';
 
 export const langToHtmlLang: Record<string, string> = { zh: 'zh-CN', en: 'en', el: 'el' };
 
@@ -80,7 +81,6 @@ export function buildAttractionJsonLd(description: string): JsonLd {
     amenityFeature: [
       { '@type': 'LocationFeatureSpecification', name: 'Free admission', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Free roadside parking', value: true },
-      { '@type': 'LocationFeatureSpecification', name: 'Open 24 hours', value: true },
     ],
     aggregateRating: {
       '@type': 'AggregateRating',
@@ -89,14 +89,6 @@ export function buildAttractionJsonLd(description: string): JsonLd {
       bestRating: '5',
       worstRating: '1',
     },
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-        opens: '00:00',
-        closes: '23:59',
-      },
-    ],
   };
 }
 
@@ -131,6 +123,7 @@ export function buildWebPageJsonLd(opts: {
   url: string;
   title: string;
   description: string;
+  reviewedDate?: string;
 }): JsonLd {
   return {
     '@context': 'https://schema.org',
@@ -141,7 +134,7 @@ export function buildWebPageJsonLd(opts: {
     description: opts.description,
     inLanguage: langToHtmlLang[opts.locale] || 'el',
     datePublished: '2026-08-31',
-    dateModified: CONTENT_REVIEWED_DATE,
+    dateModified: opts.reviewedDate ?? CONTENT_REVIEWED_DATE,
     isPartOf: { '@id': `${SITE_URL}/#website` },
     about: { '@id': `${SITE_URL}/#attraction` },
     primaryImageOfPage: HERO_IMAGE,

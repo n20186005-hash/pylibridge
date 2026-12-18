@@ -52,7 +52,7 @@ export default function InfoSection() {
                     {index + 1}
                   </div>
                   <h3
-                    className="font-display text-2xl font-semibold"
+                    className="min-w-0 font-display text-2xl font-semibold [overflow-wrap:anywhere]"
                     style={{ color: 'var(--text-primary)' }}
                   >
                     {section.title}

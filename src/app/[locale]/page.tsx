@@ -29,6 +29,7 @@ import {
   buildWebSiteJsonLd,
   buildWebPageJsonLd,
   buildFaqJsonLd,
+  BRIDGE_ACCESS_REVIEWED_DATE,
   SITE_URL,
 } from '@/lib/site';
 
@@ -54,6 +55,7 @@ export default async function HomePage({
       url: `${SITE_URL}/${locale}`,
       title: messages.meta.title,
       description: messages.meta.description,
+      reviewedDate: BRIDGE_ACCESS_REVIEWED_DATE,
     }),
   ];
 
