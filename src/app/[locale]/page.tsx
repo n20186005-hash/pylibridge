@@ -33,7 +33,7 @@ import {
   SITE_URL,
 } from '@/lib/site';
 
-/** Refresh the server-rendered content (including the weather block) twice an hour. */
+/** Refresh the server-rendered content twice an hour. */
 export const revalidate = 1800;
 
 export default async function HomePage({

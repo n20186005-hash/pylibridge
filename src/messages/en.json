@@ -361,7 +361,7 @@
   },
   "facilities": {
     "title": "Visitor Facilities & Nearby Services",
-    "subtitle": "Neutral, type-based guidance. As a non-profit science-popularization website, we do not endorse any specific businesses.",
+    "subtitle": "Neutral, type-based guidance. We do not endorse any specific businesses.",
     "note": "Please note: the information above describes service types only. Availability may vary by season, so we recommend confirming locally before your visit.",
     "items": [
       {
@@ -752,7 +752,7 @@
       "Lighting is limited after dark; plan to finish your visit around sunset",
       "Keep children, older visitors and companions within sight and contact at all times"
     ],
-    "note": "This is an independent non-profit educational project. The content above is a general introduction and is not professional engineering, meteorological or rescue advice; if conditions on site differ, follow local official notices and signage."
+    "note": "This is an independent educational project. The content above is a general introduction and is not professional engineering, meteorological or rescue advice; if conditions on site differ, follow local official notices and signage."
   },
   "route": {
     "title": "Recommended Visiting Routes",
@@ -905,7 +905,7 @@
       },
       {
         "q": "Are there restaurants or places to eat near the bridge?",
-        "a": "Yes. Traditional Greek tavernas, cafés and bakeries can be found in Pyli town, and small cafés overlooking the river operate a short walk from the bridge. As a non-profit educational website, we describe service types only and do not recommend specific businesses."
+        "a": "Yes. Traditional Greek tavernas, cafés and bakeries can be found in Pyli town, and small cafés overlooking the river operate a short walk from the bridge. We describe service types only and do not recommend specific businesses."
       },
       {
         "q": "Can I charge an electric vehicle near the bridge?",
@@ -952,7 +952,7 @@
   },
   "sources": {
     "title": "Sources & Credits",
-    "subtitle": "This is an independent, non-profit educational website. The information presented here is compiled from the official public sources listed below.",
+    "subtitle": "This is an independent educational website. The information presented here is compiled from the official public sources listed below.",
     "legendNote": "Note on sources: the bridge's construction year (1514) and the name of its founder are recorded on a marble inscription set into the bridge itself. Stories about Saint Vissarion's life draw on local tradition and hagiography; where historical and legendary accounts differ, this is noted in the text.",
     "items": [
       {
@@ -1035,7 +1035,7 @@
       },
       {
         "heading": "Data Security and Protection",
-        "content": "We are committed to protecting the security of your privacy data and will not sell, rent, or trade your browsing data to third-party commercial organizations."
+        "content": "We are committed to protecting the security of your privacy data and will not sell, rent, or trade your browsing data to third-party commercial organizations. This site does not retrieve weather data automatically. The links open the HNMS website."
       }
     ]
   },

@@ -186,7 +186,7 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
               <a href={`/${locale}`} className="underline">{breadcrumb[0].name}</a>
             ) : locale === 'el' ? (
               <>
-                Ανεξάρτητος, μη κερδοσκοπικός οδηγός ταξιδιού. Πληροφορίες επαληθεύτηκαν τον Οκτώβριο 2026 από
+                Ανεξάρτητος οδηγός ταξιδιού. Πληροφορίες επαληθεύτηκαν τον Οκτώβριο 2026 από
                 δημόσιες πηγές (Γεώπαρκο Μετεώρων–Πύλης, Visit Thessaly). Ώρες, μενού και τιμές μπορεί να αλλάζουν —
                 επιβεβαιώστε με την επιχείρηση.{' '}
                 <a href={`/${locale}`} className="underline">
@@ -196,7 +196,7 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
               </>
             ) : locale === 'zh' ? (
               <>
-                本站是独立、非营利的旅行指南。信息于 2026 年 10 月依据公开来源（梅黛奥拉–皮利地质公园、Visit
+                本站是独立旅行指南。信息于 2026 年 10 月依据公开来源（梅黛奥拉–皮利地质公园、Visit
                 Thessaly）核对。开放时间、菜单与价格可能变动，请以商家实际为准。{' '}
                 <a href={`/${locale}`} className="underline">
                   返回首页
@@ -205,7 +205,7 @@ export default function TopicPage({ slug, locale }: { slug: string; locale: stri
               </>
             ) : (
               <>
-                An independent, non-profit travel guide. Information verified October 2026 from public
+                An independent travel guide. Information verified October 2026 from public
                 sources (Meteora–Pyli Geopark, Visit Thessaly). Hours, menus and prices may change — confirm
                 with the venue.{' '}
                 <a href={`/${locale}`} className="underline">

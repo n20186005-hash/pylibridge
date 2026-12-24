@@ -101,7 +101,7 @@ export function buildOrganizationJsonLd(): JsonLd {
     url: SITE_URL,
     logo: `${SITE_URL}/icon.jpg`,
     description:
-      'A non-profit, independent educational website documenting the history and visitor information of the Arched Bridge of Portaikos River at Pyli.',
+      'An independent educational website documenting the history and visitor information of the Arched Bridge of Portaikos River at Pyli.',
     sameAs: [MAPS_URL, GOVT_TOURISM_URL],
   };
 }
